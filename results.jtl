@@ -1,0 +1,15 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1784125584359,2009,/-8,200,OK,Thread Group 1-1,text,true,,2288,666,1,1,https://www.blazedemo.com/,2005,0,1357
+1784125586373,404,/assets/bootstrap-table.css-10,429,Too Many Requests,Thread Group 1-1,text,false,,212,565,1,1,https://www.blazedemo.com/assets/bootstrap-table.css,404,0,0
+1784125586781,430,/assets/bootstrap.min.css-9,200,OK,Thread Group 1-1,text,true,,22056,563,1,1,https://www.blazedemo.com/assets/bootstrap.min.css,368,0,0
+1784125587213,8129,/assets/bootstrap.min.js-11,200,OK,Thread Group 1-1,text,true,,8286,548,1,1,https://www.blazedemo.com/assets/bootstrap.min.js,8126,0,0
+1784125595346,818,/assets/bootstrap-table.js-12,200,OK,Thread Group 1-1,text,true,,8850,550,1,1,https://www.blazedemo.com/assets/bootstrap-table.js,815,0,0
+1784125596166,414,/keen-tracking.min.js-13,200,OK,Thread Group 1-1,text,true,,1164,601,1,1,https://blazemeter.trackinglibrary.prodperfect.com/keen-tracking.min.js,414,0,371
+1784125596582,347,/favicon.ico-14,200,OK,Thread Group 1-1,bin,true,,290,596,1,1,https://www.blazedemo.com/favicon.ico,347,0,0
+1784125584176,12551,TC_01_Launch_Homepage,,"Number of samples in transaction : 7, number of failing samples : 1",Thread Group 1-1,,false,,43146,4089,1,1,null,12479,203,1728
+1784125596931,2402,/reserve.php-18,200,OK,Thread Group 1-1,text,true,,2414,881,1,1,https://www.blazedemo.com/reserve.php,2401,0,0
+1784125596930,2402,TC_02_Select_Departure_Destination,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2414,881,1,1,null,2401,1,0
+1784125599334,540,/purchase.php-19,200,OK,Thread Group 1-1,text,true,,2648,939,1,1,https://www.blazedemo.com/purchase.php,510,0,0
+1784125599333,540,TC_03_Choose,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2648,939,1,1,null,510,1,0
+1784125599875,1719,/confirmation.php-21,200,OK,Thread Group 1-1,text,true,,2365,1040,1,1,https://www.blazedemo.com/confirmation.php,1711,0,0
+1784125599875,1719,TC_04_Confrim_purchase,200,"Number of samples in transaction : 1, number of failing samples : 0",Thread Group 1-1,,true,,2365,1040,1,1,null,1711,0,0
