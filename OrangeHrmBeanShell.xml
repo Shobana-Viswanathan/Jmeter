@@ -1,0 +1,53 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1784789899112,217,/search/warmup.html-1,200,OK,,text,true,,1870,880,0,0,https://www.google.com/search/warmup.html,216,0,89
+1784789909356,613,/-2,302,Found,,text,true,,858,710,0,0,https://opensource-demo.orangehrmlive.com/,613,0,417
+1784789909999,1539,/web/index.php/auth/login-3,200,OK,,text,true,,2273,734,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/auth/login,1538,0,486
+1784789911607,2026,/web/dist/js/chunk-vendors.js-6,200,OK,,text,true,,1711494,699,0,0,https://opensource-demo.orangehrmlive.com/web/dist/js/chunk-vendors.js?v=1783336755185,975,0,332
+1784789911575,4167,/web/dist/css/chunk-vendors.css-4,200,OK,,text,true,,250938,715,0,0,https://opensource-demo.orangehrmlive.com/web/dist/css/chunk-vendors.css?v=1783336755185,1029,0,324
+1784789911588,4315,/web/dist/css/app.css-5,200,OK,,text,true,,168286,705,0,0,https://opensource-demo.orangehrmlive.com/web/dist/css/app.css?v=1783336755185,1007,0,315
+1784789915997,37,/_version_/version.json-9,Non HTTP response code: java.net.UnknownHostException,Non HTTP response message: inputsuggestions.msdxcdn.microsoft.com,,text,false,,1870,0,0,0,https://inputsuggestions.msdxcdn.microsoft.com/_version_/version.json,0,0,37
+1784789915997,37,/_version_/config.json-10,Non HTTP response code: java.net.UnknownHostException,Non HTTP response message: inputsuggestions.msdxcdn.microsoft.com,,text,false,,1870,0,0,0,https://inputsuggestions.msdxcdn.microsoft.com/_version_/config.json,0,0,37
+1784789915992,42,/_version_/config.json-8,Non HTTP response code: java.net.UnknownHostException,Non HTTP response message: No such host is known (inputsuggestions.msdxcdn.microsoft.com),,text,false,,2154,0,0,0,https://inputsuggestions.msdxcdn.microsoft.com/_version_/config.json,0,0,42
+1784789912543,7321,/web/dist/js/app.js-7,200,OK,,text,true,,1544772,689,0,0,https://opensource-demo.orangehrmlive.com/web/dist/js/app.js?v=1783336755185,616,0,321
+1784789920180,598,/web/dist/favicon.ico-12,200,OK,,bin,true,,1544,718,0,0,https://opensource-demo.orangehrmlive.com/web/dist/favicon.ico?v=1783336755185,597,0,411
+1784789920176,1801,/web/index.php/core/i18n/messages-11,200,OK,,text,true,,102816,694,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/core/i18n/messages,1581,0,404
+1784789922089,721,/web/images/ohrm_branding.png-13,200,OK,,bin,true,,31379,726,0,0,https://opensource-demo.orangehrmlive.com/web/images/ohrm_branding.png?v=1783336755185,639,0,333
+1784789928879,223,/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSQQlx0MhB461LMBIPDeeNQA4qCBABGAEgBDgEEg8NzkFMeioIEAIYAiAEOAQh9KXClZfOzHUpncE_NIzhIE4yAiAC-20,200,OK,,text,true,,548,588,0,0,https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSQQlx0MhB461LMBIPDeeNQA4qCBABGAEgBDgEEg8NzkFMeioIEAIYAiAEOAQh9KXClZfOzHUpncE_NIzhIE4yAiAC?alt=proto,222,0,108
+1784789933057,54,/msdownload/update/v3/static/trustedr/en/disallowedcertstl.cab-21,304,Not Modified,,text,true,,263,283,0,0,http://ctldl.windowsupdate.com/msdownload/update/v3/static/trustedr/en/disallowedcertstl.cab?c2ca5ffaa19c90df,0,0,36
+1784789933145,69,/r/r1.crl-22,304,Not Modified,,,true,,242,195,0,0,http://c.pki.goog/r/r1.crl,0,0,43
+1784789933249,55,/r/gsr1.crl-23,304,Not Modified,,,true,,242,197,0,0,http://c.pki.goog/r/gsr1.crl,0,0,27
+1784789933344,50,/r/r4.crl-24,304,Not Modified,,,true,,242,195,0,0,http://c.pki.goog/r/r4.crl,0,0,24
+1784789935022,3335,/web/index.php/auth/validate-25,302,Found,,text,true,,1647,1135,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/auth/validate,3334,0,401
+1784789938389,4299,/web/index.php/dashboard/index-26,200,OK,,text,true,,2712,862,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index,4297,0,358
+1784789942826,2784,/web/index.php/core/i18n/messages-27,304,Not Modified,,,true,,856,788,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/core/i18n/messages,0,0,381
+1784789945805,277,/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSLAmvTyx_rP-tUxINDZFhlU4qBhgBIAU4BSGPPQEGvDq-kSnoTxumKRXRbjIA-34,200,OK,,text,true,,502,560,0,0,https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSLAmvTyx_rP-tUxINDZFhlU4qBhgBIAU4BSGPPQEGvDq-kSnoTxumKRXRbjIA?alt=proto,276,0,138
+1784789945705,679,/web/images/orange.png-28,200,OK,,bin,true,,17527,724,0,0,https://opensource-demo.orangehrmlive.com/web/images/orange.png?v=1783336755185,678,0,340
+1784789945743,2512,/web/index.php/api/v2/dashboard/employees/time-at-work-30,200,OK,,text,true,,2067,830,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/dashboard/employees/time-at-work?timezoneOffset=5.5&currentDate=2026-07-23&currentTime=12%3A29,2511,0,347
+1784789946478,2268,/web/index.php/api/v2/dashboard/employees/leaves-36,200,OK,,text,true,,1277,778,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/dashboard/employees/leaves?date=2026-07-23,2267,0,328
+1784789945741,3568,/web/index.php/api/v2/dashboard/employees/action-summary-29,200,OK,,text,true,,1157,770,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/dashboard/employees/action-summary,3567,0,354
+1784789948755,579,/web/images/orangehrm-logo.png-40,200,OK,,bin,true,,3646,732,0,0,https://opensource-demo.orangehrmlive.com/web/images/orangehrm-logo.png?v=1783336755185,577,0,354
+1784789946487,3511,/web/index.php/api/v2/dashboard/employees/subunit-37,200,OK,,text,true,,1255,763,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/dashboard/employees/subunit,3510,0,329
+1784789946553,4077,/web/index.php/api/v2/dashboard/employees/locations-38,200,OK,,text,true,,1148,765,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/dashboard/employees/locations,4077,0,332
+1784789946397,4640,/web/index.php/api/v2/dashboard/shortcuts-35,200,OK,,text,true,,1112,755,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/dashboard/shortcuts,4640,0,364
+1784789948283,3109,/web/index.php/events/push-39,200,OK,,text,true,,981,773,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/events/push,3108,0,367
+1784789949333,2993,/web/index.php/pim/viewPhoto/empNumber/279-41,200,OK,,bin,true,,5713,728,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPhoto/empNumber/279,2991,0,416
+1784789950022,3017,/web/index.php/pim/viewPhoto/empNumber/46-43,200,OK,,bin,true,,5713,727,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPhoto/empNumber/46,3016,0,377
+1784789953941,1740,/web/index.php/pim/viewMyDetails-44,302,Found,,text,true,,1664,843,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewMyDetails,1739,0,447
+0,0,exo.nel.measure.office.net:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+1784789955698,4707,/web/index.php/pim/viewPersonalDetails/empNumber/279-45,200,OK,,text,true,,5170,863,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/279,4705,0,340
+1784789960509,2570,/web/index.php/core/i18n/messages-46,304,Not Modified,,,true,,856,810,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/core/i18n/messages,0,0,418
+1784789963320,319,/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSlwEJgbFKYjL2rcQSDw1raJpuKggQBxgBIAU4BRIPDTEj1CsqCBAAGAEgATgBEg8NT54n-CoIEAQYASAEOAQSCw2RYZVOKgQYASAHEgsNkWGVTioEGAEgBhILDZFhlU4qBBgBIAUSDQ2RYZVOKgYYASAAOAASDQ2RYZVOKgYYASAAOAAhdU4Ebr80_4MpdU4Ebr80_4MyAiAHEiwJr08sf6z_rVMSDQ2RYZVOKgYYASAFOAUhBLGFp-QnGIgp6E8bpikV0W4yAA==-53,200,OK,,text,true,,576,768,0,0,https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSlwEJgbFKYjL2rcQSDw1raJpuKggQBxgBIAU4BRIPDTEj1CsqCBAAGAEgATgBEg8NT54n-CoIEAQYASAEOAQSCw2RYZVOKgQYASAHEgsNkWGVTioEGAEgBhILDZFhlU4qBBgBIAUSDQ2RYZVOKgYYASAAOAASDQ2RYZVOKgYYASAAOAAhdU4Ebr80_4MpdU4Ebr80_4MyAiAHEiwJr08sf6z_rVMSDQ2RYZVOKgYYASAFOAUhBLGFp-QnGIgp6E8bpikV0W4yAA==?alt=proto,318,0,148
+1784789963221,2116,/web/index.php/api/v2/leave/workweek-50,200,OK,,text,true,,1001,724,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/leave/workweek?model=indexed,2115,0,372
+1784789963228,2458,/web/index.php/api/v2/pim/employees/279/screen/personal/attachments-52,200,OK,,text,true,,1005,821,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees/279/screen/personal/attachments?limit=50&offset=0,2457,0,413
+1784789963212,2696,/web/index.php/api/v2/pim/employees/279-48,200,OK,,text,true,,1066,713,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees/279,2695,0,382
+1784789963212,2766,/web/index.php/api/v2/pim/employees/279/personal-details-49,200,OK,,text,true,,1224,792,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees/279/personal-details,2765,0,382
+1784789963227,3057,/web/index.php/api/v2/pim/employees/279/custom-fields-51,200,OK,,text,true,,1209,805,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees/279/custom-fields?screen=personal,3056,0,382
+1784789963155,3329,/web/index.php/pim/viewPhoto/empNumber/279-47,304,Not Modified,,,true,,874,863,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPhoto/empNumber/279,0,0,383
+1784789965366,1708,/web/index.php/api/v2/leave/holidays-54,200,OK,,text,true,,2780,748,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/leave/holidays?fromDate=2026-01-01&toDate=2026-12-31,1707,0,332
+1784789966013,2298,/web/index.php/api/v2/pim/employees-56,200,OK,,text,true,,6833,709,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees,2297,0,349
+1784789965710,2796,/web/index.php/api/v2/leave/workweek-55,200,OK,,text,true,,1001,724,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/leave/workweek?model=indexed,2795,0,366
+1784789967097,3103,/web/index.php/api/v2/leave/holidays-57,200,OK,,text,true,,2780,748,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/leave/holidays?fromDate=2026-01-01&toDate=2026-12-31,3102,0,437
+1784789988954,2581,/web/index.php/auth/logout-58,302,Found,,text,true,,1622,859,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/auth/logout,2580,0,401
+1784789991550,3418,/web/index.php/auth/login-59,200,OK,,text,true,,2177,858,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/auth/login,3417,0,411
+1784789995052,5855,/web/index.php/core/i18n/messages-60,304,Not Modified,,,true,,856,783,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/core/i18n/messages,0,0,320

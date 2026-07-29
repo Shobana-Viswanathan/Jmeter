@@ -1,0 +1,2796 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testResults version="1.2">
+<httpSample t="627" it="0" lt="625" ct="317" ts="1784781511205" s="true" lb="/search/warmup.html-1" rc="200" rm="OK" tn="" dt="text" de="UTF-8" by="1866" sby="880" sc="1" ec="0" ng="0" na="0" hn="DESKTOP-FUGQNF4">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 OK
+Content-Type: text/html; charset=UTF-8
+Cache-Control: private, max-age=86400
+Content-Security-Policy: object-src &apos;none&apos;;base-uri &apos;self&apos;;script-src &apos;nonce-ERryalcVXEpuuSZUpJMdTA&apos; &apos;strict-dynamic&apos; &apos;report-sample&apos; &apos;unsafe-eval&apos; &apos;unsafe-inline&apos; https: http:;report-uri https://csp.withgoogle.com/csp/gws/other
+Cross-Origin-Opener-Policy: same-origin-allow-popups; report-to=&quot;gws&quot;
+Report-To: {&quot;group&quot;:&quot;gws&quot;,&quot;max_age&quot;:2592000,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://csp.withgoogle.com/csp/report-to/gws/other&quot;}]}
+Accept-CH: Downlink
+Accept-CH: RTT
+Accept-CH: Sec-CH-UA-Form-Factors
+Accept-CH: Sec-CH-UA-Platform
+Accept-CH: Sec-CH-UA-Platform-Version
+Accept-CH: Sec-CH-UA-Full-Version
+Accept-CH: Sec-CH-UA-Arch
+Accept-CH: Sec-CH-UA-Model
+Accept-CH: Sec-CH-UA-Bitness
+Accept-CH: Sec-CH-UA-Full-Version-List
+Accept-CH: Sec-CH-UA-WoW64
+Permissions-Policy: unload=()
+P3P: CP=&quot;This is not a P3P policy! See g.co/p3phelp for more info.&quot;
+Date: Wed, 22 Jul 2026 11:07:54 GMT
+Server: gws
+X-XSS-Protection: 0
+X-Frame-Options: SAMEORIGIN
+Expires: Wed, 22 Jul 2026 11:07:54 GMT
+Transfer-Encoding: chunked
+Set-Cookie: __Secure-STRP=ANmZwa1xu_LBnBDKXtptyI28kcZfI3TGCyZSftCQijxy_uLeKtU1Onx0nUMqQJifsTVdWrcZ09yxfAEgS1TFYrEKXD9a1_PEreO8; expires=Wed, 22-Jul-2026 11:12:54 GMT; path=/; domain=.google.com; Secure; SameSite=strict
+Set-Cookie: NID=533=aZhajSGVNSGKizX9IwseAUvfbXd6sFvOosT50ue2x_1ke8PELXdQaDN2m7IprP_BFvFDHtJ2B67SpcE1mCAfE69jDC3Pe58ACeTElpyE0zFDCjUZzcJMMdAYpeME9KTAA_XHIgxbao2EFFHJBxq2TMqh5eam11VmmuvWju0i4CPZ26vKzhMokZxnP5Th_OXnyr_Tq8KpVPfc9Nez3Fw; expires=Thu, 21-Jan-2027 11:07:54 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=none
+Alt-Svc: h3=&quot;:443&quot;; ma=2592000,h3-29=&quot;:443&quot;; ma=2592000
+Connection: close
+Content-Encoding: br
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: navigate
+X-Browser-Year: 2026
+Sec-Fetch-Site: none
+Accept-Language: en-US,en;q=0.9
+X-Browser-Validation: /OTiq24GrSatLdwoCS01F+6VvMU=
+Sec-Fetch-User: ?1
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+X-Browser-Channel: stable
+sec-ch-ua: &quot;Not;A=Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;150&quot;, &quot;Google Chrome&quot;;v=&quot;150&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: www.google.com
+Upgrade-Insecure-Requests: 1
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Purpose: prefetch;prerender
+X-Browser-Copyright: Copyright 2026 Google LLC. All Rights Reserved.
+Sec-Fetch-Dest: document
+</requestHeader>
+  <responseData class="java.lang.String">&lt;!doctype html&gt;
+&lt;html lang=&quot;en-IN&quot;&gt; &lt;head&gt; &lt;title&gt;Warmup Page&lt;/title&gt;              &lt;/head&gt; &lt;body&gt;   &lt;/body&gt; &lt;/html&gt;</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String"></cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://www.google.com/search/warmup.html</java.net.URL>
+</httpSample>
+<httpSample t="1434" it="0" lt="1430" ct="1112" ts="1784781524087" s="true" lb="/-2" rc="200" rm="" tn="" dt="text" de="" by="1447" sby="665" sc="1" ec="0" ng="0" na="0" hn="DESKTOP-FUGQNF4">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 
+Date: Wed, 22 Jul 2026 11:08:08 GMT
+Content-Type: text/html
+Content-Length: 1156
+Connection: close
+Accept-Ranges: bytes
+ETag: W/&quot;1156-1670877034000&quot;
+Last-Modified: Mon, 12 Dec 2022 20:30:34 GMT
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: navigate
+Sec-Fetch-Site: none
+Accept-Language: en-US,en;q=0.9
+Sec-Fetch-User: ?1
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-ch-ua: &quot;Not;A=Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;150&quot;, &quot;Google Chrome&quot;;v=&quot;150&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: petstore.octoperf.com
+Upgrade-Insecure-Requests: 1
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Fetch-Dest: document
+</requestHeader>
+  <responseData class="java.lang.String">&lt;!--
+
+       Copyright 2010-2022 the original author or authors.
+
+       Licensed under the Apache License, Version 2.0 (the &quot;License&quot;);
+       you may not use this file except in compliance with the License.
+       You may obtain a copy of the License at
+
+          https://www.apache.org/licenses/LICENSE-2.0
+
+       Unless required by applicable law or agreed to in writing, software
+       distributed under the License is distributed on an &quot;AS IS&quot; BASIS,
+       WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+       See the License for the specific language governing permissions and
+       limitations under the License.
+
+--&gt;
+&lt;!DOCTYPE html PUBLIC &quot;-//W3C//DTD XHTML 1.0 Transitional//EN&quot;
+    &quot;http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd&quot;&gt;
+
+&lt;html xmlns=&quot;http://www.w3.org/1999/xhtml&quot;&gt;
+
+&lt;head&gt;
+  &lt;title&gt;JPetStore Demo&lt;/title&gt;
+  &lt;link rel=&quot;StyleSheet&quot; href=&quot;css/jpetstore.css&quot; type=&quot;text/css&quot; media=&quot;screen&quot;/&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+&lt;div id=&quot;Content&quot;&gt;
+  &lt;h2&gt;Welcome to JPetStore 6&lt;/h2&gt;
+
+  &lt;p&gt;&lt;a href=&quot;actions/Catalog.action&quot;&gt;Enter the Store&lt;/a&gt;&lt;/p&gt;
+
+  &lt;p&gt;&lt;sub&gt;Copyright www.mybatis.org &lt;/sub&gt;&lt;/p&gt;
+
+&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String"></cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://petstore.octoperf.com/</java.net.URL>
+</httpSample>
+<httpSample t="1241" it="0" lt="1238" ct="923" ts="1784781529921" s="true" lb="/actions/Catalog.action-4" rc="200" rm="" tn="" dt="text" de="UTF-8" by="5659" sby="735" sc="1" ec="0" ng="0" na="0" hn="DESKTOP-FUGQNF4">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 
+Date: Wed, 22 Jul 2026 11:08:14 GMT
+Content-Type: text/html;charset=UTF-8
+Content-Length: 5352
+Connection: close
+Set-Cookie: JSESSIONID=260767D4434A899BC772B41B8CAC9236; Path=/; HttpOnly
+Content-Language: en-US
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: navigate
+Referer: https://petstore.octoperf.com/
+Sec-Fetch-Site: same-origin
+Accept-Language: en-US,en;q=0.9
+Sec-Fetch-User: ?1
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-ch-ua: &quot;Not;A=Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;150&quot;, &quot;Google Chrome&quot;;v=&quot;150&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: petstore.octoperf.com
+Upgrade-Insecure-Requests: 1
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Fetch-Dest: document
+</requestHeader>
+  <responseData class="java.lang.String">
+
+
+
+
+
+
+&lt;!DOCTYPE html PUBLIC &quot;-//W3C//DTD XHTML 1.0 Transitional//EN&quot;
+&quot;http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd&quot;&gt;
+
+&lt;html xmlns=&quot;http://www.w3.org/1999/xhtml&quot;&gt;
+
+&lt;head&gt;
+&lt;link rel=&quot;StyleSheet&quot; href=&quot;../css/jpetstore.css&quot; type=&quot;text/css&quot;
+	media=&quot;screen&quot; /&gt;
+
+&lt;meta name=&quot;generator&quot;
+	content=&quot;HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org&quot; /&gt;
+&lt;title&gt;JPetStore Demo&lt;/title&gt;
+&lt;meta content=&quot;text/html; charset=windows-1252&quot;
+	http-equiv=&quot;Content-Type&quot; /&gt;
+&lt;meta http-equiv=&quot;Cache-Control&quot; content=&quot;max-age=0&quot; /&gt;
+&lt;meta http-equiv=&quot;Cache-Control&quot; content=&quot;no-cache&quot; /&gt;
+&lt;meta http-equiv=&quot;expires&quot; content=&quot;0&quot; /&gt;
+&lt;meta http-equiv=&quot;Expires&quot; content=&quot;Tue, 01 Jan 1980 1:00:00 GMT&quot; /&gt;
+&lt;meta http-equiv=&quot;Pragma&quot; content=&quot;no-cache&quot; /&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+&lt;div id=&quot;Header&quot;&gt;
+
+&lt;div id=&quot;Logo&quot;&gt;
+&lt;div id=&quot;LogoContent&quot;&gt;
+&amp;nbsp;
+&lt;a href=&quot;/actions/Catalog.action;jsessionid=260767D4434A899BC772B41B8CAC9236&quot;&gt;&lt;img src=&quot;../images/logo-topbar.svg&quot; /&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Menu&quot;&gt;
+&lt;div id=&quot;MenuContent&quot;&gt;&lt;a href=&quot;/actions/Cart.action;jsessionid=260767D4434A899BC772B41B8CAC9236?viewCart=&quot;&gt;&lt;img align=&quot;middle&quot; name=&quot;img_cart&quot; src=&quot;../images/cart.gif&quot; /&gt;&lt;/a&gt; &lt;img align=&quot;middle&quot; src=&quot;../images/separator.gif&quot; /&gt; 
+	&lt;a href=&quot;/actions/Account.action;jsessionid=260767D4434A899BC772B41B8CAC9236?signonForm=&quot;&gt;Sign In&lt;/a&gt;
+   &lt;img align=&quot;middle&quot; src=&quot;../images/separator.gif&quot; /&gt; &lt;a
+	href=&quot;../help.html&quot;&gt;?&lt;/a&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Search&quot;&gt;
+&lt;div id=&quot;SearchContent&quot;&gt;&lt;form method=&quot;post&quot; action=&quot;/actions/Catalog.action;jsessionid=260767D4434A899BC772B41B8CAC9236&quot;&gt;
+	&lt;input size=&quot;14&quot; name=&quot;keyword&quot; type=&quot;text&quot; /&gt;
+	&lt;input name=&quot;searchProducts&quot; type=&quot;submit&quot; value=&quot;Search&quot; /&gt;
+&lt;div style=&quot;display: none;&quot;&gt;&lt;input type=&quot;hidden&quot; name=&quot;_sourcePage&quot; value=&quot;fmdr7JjyuKik5s_KOPFF0i8rSa5usLNNt5JR9ilAjNT7UtdhccLp_IqkQH0qTY2p3FO366IzFcdkP4UNyss27uF4tB4Y8g2U&quot; /&gt;&lt;input type=&quot;hidden&quot; name=&quot;__fp&quot; value=&quot;bkH64InXd3q0DHO_Ee0qeYW1RpcvAyAa8NYI7xfynOIziO24Wv09dG_BerBx5s_x&quot; /&gt;&lt;/div&gt;&lt;/form&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;QuickLinks&quot;&gt;&lt;a href=&quot;/actions/Catalog.action;jsessionid=260767D4434A899BC772B41B8CAC9236?viewCategory=&amp;amp;categoryId=FISH&quot;&gt;&lt;img src=&quot;../images/sm_fish.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action;jsessionid=260767D4434A899BC772B41B8CAC9236?viewCategory=&amp;amp;categoryId=DOGS&quot;&gt;&lt;img src=&quot;../images/sm_dogs.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action;jsessionid=260767D4434A899BC772B41B8CAC9236?viewCategory=&amp;amp;categoryId=REPTILES&quot;&gt;&lt;img src=&quot;../images/sm_reptiles.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action;jsessionid=260767D4434A899BC772B41B8CAC9236?viewCategory=&amp;amp;categoryId=CATS&quot;&gt;&lt;img src=&quot;../images/sm_cats.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action;jsessionid=260767D4434A899BC772B41B8CAC9236?viewCategory=&amp;amp;categoryId=BIRDS&quot;&gt;&lt;img src=&quot;../images/sm_birds.gif&quot; /&gt;&lt;/a&gt;&lt;/div&gt;
+
+&lt;/div&gt;
+
+&lt;div id=&quot;Content&quot;&gt;
+
+
+&lt;div id=&quot;Welcome&quot;&gt;
+&lt;div id=&quot;WelcomeContent&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Main&quot;&gt;
+&lt;div id=&quot;Sidebar&quot;&gt;
+&lt;div id=&quot;SidebarContent&quot;&gt;&lt;a href=&quot;/actions/Catalog.action;jsessionid=260767D4434A899BC772B41B8CAC9236?viewCategory=&amp;amp;categoryId=FISH&quot;&gt;&lt;img src=&quot;../images/fish_icon.gif&quot; /&gt;&lt;/a&gt; &lt;br /&gt;
+Saltwater, Freshwater &lt;br /&gt;
+&lt;a href=&quot;/actions/Catalog.action;jsessionid=260767D4434A899BC772B41B8CAC9236?viewCategory=&amp;amp;categoryId=DOGS&quot;&gt;&lt;img src=&quot;../images/dogs_icon.gif&quot; /&gt;&lt;/a&gt; &lt;br /&gt;
+Various Breeds &lt;br /&gt;
+&lt;a href=&quot;/actions/Catalog.action;jsessionid=260767D4434A899BC772B41B8CAC9236?viewCategory=&amp;amp;categoryId=CATS&quot;&gt;&lt;img src=&quot;../images/cats_icon.gif&quot; /&gt;&lt;/a&gt; &lt;br /&gt;
+Various Breeds, Exotic Varieties &lt;br /&gt;
+&lt;a href=&quot;/actions/Catalog.action;jsessionid=260767D4434A899BC772B41B8CAC9236?viewCategory=&amp;amp;categoryId=REPTILES&quot;&gt;&lt;img src=&quot;../images/reptiles_icon.gif&quot; /&gt;&lt;/a&gt; &lt;br /&gt;
+Lizards, Turtles, Snakes &lt;br /&gt;
+&lt;a href=&quot;/actions/Catalog.action;jsessionid=260767D4434A899BC772B41B8CAC9236?viewCategory=&amp;amp;categoryId=BIRDS&quot;&gt;&lt;img src=&quot;../images/birds_icon.gif&quot; /&gt;&lt;/a&gt; &lt;br /&gt;
+Exotic Varieties&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;MainImage&quot;&gt;
+&lt;div id=&quot;MainImageContent&quot;&gt;
+  &lt;map name=&quot;estoremap&quot;&gt;
+	&lt;area alt=&quot;Birds&quot; coords=&quot;72,2,280,250&quot;
+		href=&quot;Catalog.action?viewCategory=&amp;categoryId=BIRDS&quot; shape=&quot;RECT&quot; /&gt;
+	&lt;area alt=&quot;Fish&quot; coords=&quot;2,180,72,250&quot;
+		href=&quot;Catalog.action?viewCategory=&amp;categoryId=FISH&quot; shape=&quot;RECT&quot; /&gt;
+	&lt;area alt=&quot;Dogs&quot; coords=&quot;60,250,130,320&quot;
+		href=&quot;Catalog.action?viewCategory=&amp;categoryId=DOGS&quot; shape=&quot;RECT&quot; /&gt;
+	&lt;area alt=&quot;Reptiles&quot; coords=&quot;140,270,210,340&quot;
+		href=&quot;Catalog.action?viewCategory=&amp;categoryId=REPTILES&quot; shape=&quot;RECT&quot; /&gt;
+	&lt;area alt=&quot;Cats&quot; coords=&quot;225,240,295,310&quot;
+		href=&quot;Catalog.action?viewCategory=&amp;categoryId=CATS&quot; shape=&quot;RECT&quot; /&gt;
+	&lt;area alt=&quot;Birds&quot; coords=&quot;280,180,350,250&quot;
+		href=&quot;Catalog.action?viewCategory=&amp;categoryId=BIRDS&quot; shape=&quot;RECT&quot; /&gt;
+  &lt;/map&gt;
+  &lt;img height=&quot;355&quot; src=&quot;../images/splash.gif&quot; align=&quot;middle&quot;
+	usemap=&quot;#estoremap&quot; width=&quot;350&quot; /&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Separator&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;/div&gt;
+
+
+&lt;/div&gt;
+
+&lt;div id=&quot;CTA&quot;&gt;
+Elevate you load-testing with &lt;a href=&quot;https://octoperf.com&quot;&gt;OctoPerf&lt;/a&gt;!
+&lt;/div&gt;
+
+&lt;div id=&quot;Footer&quot;&gt;
+
+&lt;div id=&quot;PoweredBy&quot;&gt;
+&amp;nbsp;&amp;nbsp;Hosted by &lt;a href=&quot;https://octoperf.com&quot; target=&quot;_blank&quot;&gt;https://octoperf.com&lt;/a&gt;&amp;nbsp;|&amp;nbsp;Powered by &lt;a href=&quot;https://mybatis.org/&quot; target=&quot;_blank&quot;&gt;www.mybatis.org&lt;/a&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Banner&quot;&gt;&lt;/div&gt;
+
+&lt;/div&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+
+
+</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String"></cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://petstore.octoperf.com/actions/Catalog.action</java.net.URL>
+</httpSample>
+<httpSample t="321" it="0" lt="321" ct="181" ts="1784781533748" s="true" lb="/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSLgnfh7zKjxssDxINDQKP-2gqBhAFGAEgByEGbNZb66Z6aims5yRs3mgtGzICIAU=-11" rc="200" rm="OK" tn="" dt="text" de="" by="502" sby="564" sc="1" ec="0" ng="0" na="0" hn="DESKTOP-FUGQNF4">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 OK
+Cache-Control: private,max-age=604800
+Content-Type: text/plain
+X-Goog-Safety-Encoding: base64
+X-Goog-Safety-Content-Type: application/x-protobuf
+Vary: Origin
+Vary: X-Origin
+Vary: Referer
+Date: Wed, 22 Jul 2026 11:08:17 GMT
+Server: ESF
+X-XSS-Protection: 0
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+Alt-Svc: h3=&quot;:443&quot;; ma=2592000,h3-29=&quot;:443&quot;; ma=2592000
+Connection: close
+Content-Length: 36
+Content-Encoding: gzip
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: no-cors
+X-Goog-Encode-Response-If-Executable: base64
+Sec-Fetch-Site: none
+X-Goog-Api-Key: AIzaSyA2KlwBX3mkFo30om9LUFYQhpqLoa_BNhE
+Accept-Language: en-US,en;q=0.9
+Host: content-autofill.googleapis.com
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Fetch-Dest: empty
+</requestHeader>
+  <responseData class="java.lang.String">CgkKBw0Cj/toGgA=</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String"></cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSLgnfh7zKjxssDxINDQKP-2gqBhAFGAEgByEGbNZb66Z6aims5yRs3mgtGzICIAU=?alt=proto</java.net.URL>
+</httpSample>
+<httpSample t="1777" it="0" lt="1448" ct="1085" ts="1784781535458" s="true" lb="/images/logo-topbar.svg-14" rc="200" rm="" tn="" dt="text" de="" by="16585" sby="685" sc="1" ec="0" ng="0" na="0" hn="DESKTOP-FUGQNF4">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 
+Date: Wed, 22 Jul 2026 11:08:19 GMT
+Content-Type: image/svg+xml
+Content-Length: 16288
+Connection: close
+Accept-Ranges: bytes
+ETag: W/&quot;16288-1670877034000&quot;
+Last-Modified: Mon, 12 Dec 2022 20:30:34 GMT
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: no-cors
+Referer: https://petstore.octoperf.com/actions/Catalog.action
+Sec-Fetch-Site: same-origin
+Accept-Language: en-US,en;q=0.9
+Accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+sec-ch-ua: &quot;Not;A=Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;150&quot;, &quot;Google Chrome&quot;;v=&quot;150&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: petstore.octoperf.com
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Fetch-Dest: image
+</requestHeader>
+  <responseData class="java.lang.String">&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot; standalone=&quot;no&quot;?&gt;
+&lt;svg
+   version=&quot;1.1&quot;
+   id=&quot;Layer_1&quot;
+   x=&quot;0px&quot;
+   y=&quot;0px&quot;
+   viewBox=&quot;0 0 120 40&quot;
+   enable-background=&quot;new 0 0 120 40&quot;
+   xml:space=&quot;preserve&quot;
+   sodipodi:docname=&quot;octoperf-logo-white.svg&quot;
+   inkscape:version=&quot;1.1.2 (0a00cf5339, 2022-02-04)&quot;
+   xmlns:inkscape=&quot;http://www.inkscape.org/namespaces/inkscape&quot;
+   xmlns:sodipodi=&quot;http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd&quot;
+   xmlns=&quot;http://www.w3.org/2000/svg&quot;
+   xmlns:svg=&quot;http://www.w3.org/2000/svg&quot;
+   xmlns:rdf=&quot;http://www.w3.org/1999/02/22-rdf-syntax-ns#&quot;
+   xmlns:cc=&quot;http://creativecommons.org/ns#&quot;
+   xmlns:dc=&quot;http://purl.org/dc/elements/1.1/&quot;&gt;&lt;metadata
+   id=&quot;metadata71&quot;&gt;&lt;rdf:RDF&gt;&lt;cc:Work
+       rdf:about=&quot;&quot;&gt;&lt;dc:format&gt;image/svg+xml&lt;/dc:format&gt;&lt;dc:type
+         rdf:resource=&quot;http://purl.org/dc/dcmitype/StillImage&quot; /&gt;&lt;/cc:Work&gt;&lt;/rdf:RDF&gt;&lt;/metadata&gt;&lt;defs
+   id=&quot;defs69&quot; /&gt;&lt;sodipodi:namedview
+   pagecolor=&quot;#ffffff&quot;
+   bordercolor=&quot;#666666&quot;
+   borderopacity=&quot;1&quot;
+   objecttolerance=&quot;10&quot;
+   gridtolerance=&quot;10&quot;
+   guidetolerance=&quot;10&quot;
+   inkscape:pageopacity=&quot;0&quot;
+   inkscape:pageshadow=&quot;2&quot;
+   inkscape:window-width=&quot;3380&quot;
+   inkscape:window-height=&quot;1371&quot;
+   id=&quot;namedview67&quot;
+   showgrid=&quot;false&quot;
+   inkscape:zoom=&quot;10.333333&quot;
+   inkscape:cx=&quot;83.612904&quot;
+   inkscape:cy=&quot;28.935484&quot;
+   inkscape:window-x=&quot;1140&quot;
+   inkscape:window-y=&quot;32&quot;
+   inkscape:window-maximized=&quot;1&quot;
+   inkscape:current-layer=&quot;g64&quot;
+   inkscape:pagecheckerboard=&quot;true&quot; /&gt;
+&lt;g
+   id=&quot;g64&quot;&gt;
+	&lt;g
+   id=&quot;g22&quot;
+   transform=&quot;matrix(0.81514074,0,0,0.81514074,17.366093,11.49996)&quot;&gt;
+		&lt;g
+   id=&quot;g20&quot;&gt;
+			&lt;path
+   fill=&quot;#2d97d4&quot;
+   d=&quot;m 53,22.6 c 0,4 -3.1,7.2 -7,7.2 -3.8,0 -7,-3.2 -7,-7.2 0,-4 3.1,-7.2 7,-7.2 4,0 7,3.1 7,7.2 z m -1.7,0 C 51.3,19.4 49,17 46,17 c -2.9,0 -5.3,2.4 -5.3,5.6 0,3.1 2.4,5.6 5.3,5.6 3,-0.1 5.3,-2.5 5.3,-5.6 z&quot;
+   id=&quot;path2&quot; /&gt;
+			&lt;path
+   fill=&quot;#2d97d4&quot;
+   d=&quot;m 59.8,29.8 c -2.9,0 -5.2,-2.4 -5.2,-5.3 0,-3 2.3,-5.4 5.2,-5.4 2.3,0 4.1,1.4 4.9,3.4 h -1.8 c -0.6,-1.1 -1.7,-1.8 -3,-1.8 -1.9,0 -3.5,1.7 -3.5,3.8 0,2.1 1.6,3.7 3.5,3.7 1.4,0 2.4,-0.7 3,-1.8 h 1.8 c -0.8,2 -2.6,3.4 -4.9,3.4 z&quot;
+   id=&quot;path4&quot; /&gt;
+			&lt;path
+   fill=&quot;#2d97d4&quot;
+   d=&quot;m 70.6,29.5 c -2.4,0.3 -4.1,-1.1 -4.1,-3.7 v -8.7 h 1.7 v 2.2 h 2.4 v 1.6 h -2.4 v 4.9 c 0,1.8 1.1,2.3 2.4,2.2 z&quot;
+   id=&quot;path6&quot; /&gt;
+			&lt;path
+   fill=&quot;#2d97d4&quot;
+   d=&quot;m 82.2,24.4 c 0,2.9 -2.3,5.3 -5.2,5.3 -3,0 -5.2,-2.4 -5.2,-5.3 0,-3 2.3,-5.4 5.2,-5.4 2.9,0 5.2,2.5 5.2,5.4 z m -1.7,0 c 0,-2.1 -1.6,-3.8 -3.5,-3.8 -1.9,0 -3.5,1.7 -3.5,3.8 0,2 1.6,3.7 3.5,3.7 1.9,0 3.5,-1.6 3.5,-3.7 z&quot;
+   id=&quot;path8&quot; /&gt;
+			&lt;g
+   id=&quot;g18&quot;&gt;
+				&lt;path
+   fill=&quot;#ffffff&quot;
+   d=&quot;m 107.7,23.4 v 6.1 h 1.7 v -6.1 c 0,-2 1.3,-2.9 3.3,-2.7 v -1.6 c -2.8,-0.3 -5,1.2 -5,4.3 z&quot;
+   id=&quot;path10&quot; /&gt;
+				&lt;path
+   fill=&quot;#ffffff&quot;
+   d=&quot;m 116.8,16.8 c 0.4,-0.4 1,-0.5 1.8,-0.5 v -1.5 c -1.2,-0.1 -2.2,0.1 -2.9,0.8 -0.8,0.7 -1.2,1.8 -1.2,3.3 v 10.6 h 1.7 v -8.6 h 2.4 v -1.6 h -2.4 v -0.4 c -0.1,-0.7 0,-1.6 0.6,-2.1 z&quot;
+   id=&quot;path12&quot; /&gt;
+				&lt;path
+   fill=&quot;#ffffff&quot;
+   d=&quot;m 89.3,15.4 h -3.2 -1.7 v 1.6 3.3 9.3 h 1.7 v -5.1 h 3.3 c 3,0 4.8,-1.8 4.8,-4.5 0,-2.6 -2.2,-4.6 -4.9,-4.6 z m 0.1,7.3 H 86.1 V 21 20.2 17 h 3.2 c 1.9,0 3.2,1.3 3.2,2.9 0,1.7 -1.1,2.8 -3.1,2.8 z&quot;
+   id=&quot;path14&quot; /&gt;
+				&lt;path
+   fill=&quot;#ffffff&quot;
+   d=&quot;m 100.5,19 c -3,0 -5.2,2.4 -5.2,5.4 0,2.9 2.3,5.3 5.2,5.3 2.1,0 3.8,-1.2 4.7,-2.9 h -2 c -0.6,0.8 -1.6,1.2 -2.6,1.2 -1.6,0 -3,-1.2 -3.4,-2.8 h 6.8 1.2 0.6 c 0,-0.3 0.1,-0.6 0.1,-0.9 -0.1,-2.8 -2.4,-5.3 -5.4,-5.3 z m -3.4,4.7 c 0.3,-1.8 1.7,-3.1 3.4,-3.1 1.7,0 3.2,1.3 3.5,3.1 z&quot;
+   id=&quot;path16&quot; /&gt;
+			&lt;/g&gt;
+		&lt;/g&gt;
+	&lt;/g&gt;
+	&lt;g
+   id=&quot;g62&quot;&gt;
+		&lt;g
+   id=&quot;g44&quot;&gt;
+			&lt;g
+   id=&quot;g42&quot;&gt;
+				&lt;path
+   fill=&quot;#FFFFFF&quot;
+   d=&quot;M9.2,13.7c2.6-2.6,6.1-3.8,9.5-3.6c0.6-0.5,1.4-0.9,2.1-1.3c-4.5-0.9-9.3,0.4-12.7,3.8      c-4.3,4.3-5.2,10.7-2.7,15.9l1.2-1.2C4.6,22.8,5.5,17.4,9.2,13.7z&quot;
+   id=&quot;path24&quot; /&gt;
+				&lt;path
+   fill=&quot;#FFFFFF&quot;
+   d=&quot;M31.7,19.7c-0.4,0.8-0.9,1.5-1.4,2.1c0.2,3.4-1,6.8-3.6,9.4c-3.7,3.7-9.2,4.6-13.8,2.6L11.7,35      c5.2,2.6,11.8,1.7,16.1-2.6C31.3,29,32.6,24.2,31.7,19.7z&quot;
+   id=&quot;path26&quot; /&gt;
+				&lt;g
+   id=&quot;g40&quot;&gt;
+					&lt;circle
+   fill=&quot;#FFFFFF&quot;
+   cx=&quot;13.2&quot;
+   cy=&quot;24.1&quot;
+   r=&quot;0.9&quot;
+   id=&quot;circle28&quot; /&gt;
+					&lt;circle
+   fill=&quot;#FFFFFF&quot;
+   cx=&quot;16.3&quot;
+   cy=&quot;27.2&quot;
+   r=&quot;0.9&quot;
+   id=&quot;circle30&quot; /&gt;
+					
+						&lt;rect
+   x=&quot;0&quot;
+   y=&quot;29.8&quot;
+   transform=&quot;matrix(0.7071 -0.7071 0.7071 0.7071 -19.5917 13.7069)&quot;
+   fill=&quot;#FFFFFF&quot;
+   width=&quot;13.5&quot;
+   height=&quot;1.4&quot;
+   id=&quot;rect32&quot; /&gt;
+					
+						&lt;rect
+   x=&quot;3.2&quot;
+   y=&quot;33&quot;
+   transform=&quot;matrix(0.7071 -0.7071 0.7071 0.7071 -20.9183 16.9103)&quot;
+   fill=&quot;#FFFFFF&quot;
+   width=&quot;13.5&quot;
+   height=&quot;1.4&quot;
+   id=&quot;rect34&quot; /&gt;
+					&lt;polygon
+   fill=&quot;#FFFFFF&quot;
+   points=&quot;13.6,27.8 12.7,26.8 12.7,26.8 0.4,39 0.4,39.1 1.4,40 1.4,40 13.6,27.8      &quot;
+   id=&quot;polygon36&quot; /&gt;
+					&lt;path
+   fill=&quot;#FFFFFF&quot;
+   d=&quot;M33,10.6c0-0.5,0-0.9,0-1.4c-0.1-0.5-0.2-0.9-0.5-1.2c-0.3-0.3-0.7-0.4-1.2-0.5c-8.3-0.4-14,5.2-15.6,7       l0,0l-0.1,0.1c-2.1,2.4-2.4,3.7-2.8,5.1L12.7,20l-3,1l-0.5,2.9l-3.7,3.7l-0.1,0.1l-1.2,1.2l1,1l1.2-1.2l0,0l4.1-4.1l0.5-2.5       l2.9-0.9l0,0c0.1,0,0.3-0.1,0.4-0.1c0.4,0,0.9,0,1.4,0.6c0,0,1.2,1.2,0.6,2.5l0.5-0.5c0,0,0,0,0,0l0.9-0.9l0,0L31.4,9.1       c0,0,0.2,0.3,0.2,0.5l0,0.2c0,0.4,0,0.8,0,1.2C31.1,18.3,26,23,24.9,23.8l0,0l0,0c-2.8,2.4-5.4,2.8-5.5,2.8l-0.1,0l-1,2.9       L15.8,30l-4,4l-0.1,0.1l-1.2,1.2l1,1l1.2-1.2l0,0l3.8-3.8l2.9-0.5l1-3l0.2-0.1c1.4-0.4,2.8-0.8,5.2-2.9l0.1-0.1       C27.6,23.4,32.8,18.2,33,10.6L33,10.6z&quot;
+   id=&quot;path38&quot; /&gt;
+				&lt;/g&gt;
+			&lt;/g&gt;
+		&lt;/g&gt;
+		&lt;g
+   id=&quot;g56&quot;&gt;
+			&lt;g
+   id=&quot;g54&quot;&gt;
+				&lt;g
+   id=&quot;g48&quot;&gt;
+					&lt;path
+   fill=&quot;#2D97D4&quot;
+   d=&quot;M17.1,32.3l3.2-0.6l1-3c1.2-0.3,2.8-0.8,5.3-3l0.1-0.1c0.5-0.5,1.5-1.4,2.6-2.8       c-0.1,2.9-1.2,5.7-3.3,7.7c-2.7,2.7-6.6,3.8-10.3,3.1L17.1,32.3z&quot;
+   id=&quot;path46&quot; /&gt;
+				&lt;/g&gt;
+				&lt;g
+   id=&quot;g52&quot;&gt;
+					&lt;path
+   fill=&quot;#2D97D4&quot;
+   d=&quot;M6.8,24.7C6.1,21,7.3,17.1,9.9,14.5c2.1-2.1,4.8-3.2,7.8-3.3c-0.9,0.7-1.5,1.3-2,1.8l0,0l-0.3,0.3       l-0.6,0.7c-2.1,2.4-2.6,3.9-3,5.3l-3,1l-0.6,3.2L6.8,24.7z&quot;
+   id=&quot;path50&quot; /&gt;
+				&lt;/g&gt;
+			&lt;/g&gt;
+		&lt;/g&gt;
+		&lt;polygon
+   fill=&quot;#FFFFFF&quot;
+   points=&quot;18.8,2.4 19.3,0 19.9,2.4 22.3,3 19.9,3.5 19.3,6 18.8,3.5 16.3,3   &quot;
+   id=&quot;polygon58&quot; /&gt;
+		&lt;polygon
+   fill=&quot;#FFFFFF&quot;
+   points=&quot;13.2,4.7 13.6,3.3 13.9,4.7 15.4,5 13.9,5.4 13.6,6.8 13.2,5.4 11.8,5   &quot;
+   id=&quot;polygon60&quot; /&gt;
+	&lt;/g&gt;
+&lt;path
+   id=&quot;text5101&quot;
+   style=&quot;font-style:normal;font-weight:normal;font-size:17.818px;line-height:1.25;font-family:sans-serif;fill:#2d97d4;fill-opacity:1;stroke:none;stroke-width:1.21486&quot;
+   d=&quot;M 41.509766 4.7167969 L 41.509766 16.800781 C 41.509766 17.926007 41.350257 18.705615 41.03125 19.140625 C 40.712243 19.575635 40.163936 19.792969 39.386719 19.792969 L 38.837891 19.792969 L 38.837891 21.273438 L 39.507812 21.273438 C 40.824442 21.273438 41.77948 20.918553 42.371094 20.210938 C 42.968507 19.503322 43.265625 18.366816 43.265625 16.800781 L 43.265625 4.7167969 L 41.509766 4.7167969 z M 46.763672 4.7167969 L 46.763672 17.705078 L 48.521484 17.705078 L 48.521484 12.486328 L 50.730469 12.486328 C 52.186301 12.486328 53.28688 12.157368 54.029297 11.501953 C 54.777514 10.846538 55.150391 9.877532 55.150391 8.5957031 C 55.150391 7.3254746 54.777514 6.362446 54.029297 5.7070312 C 53.28688 5.0458164 52.186301 4.7167969 50.730469 4.7167969 L 46.763672 4.7167969 z M 67.740234 5.1953125 L 67.740234 7.9609375 L 66.564453 7.9609375 L 66.564453 9.2050781 L 67.740234 9.2050781 L 67.740234 14.494141 C 67.740234 15.712168 67.975502 16.553568 68.445312 17.017578 C 68.915123 17.475788 69.766525 17.705078 71.001953 17.705078 L 72.646484 17.705078 L 72.646484 16.365234 L 71.001953 16.365234 C 70.334938 16.365234 69.89228 16.251596 69.671875 16.025391 C 69.45727 15.799186 69.349609 15.288758 69.349609 14.494141 L 69.349609 9.2050781 L 72.646484 9.2050781 L 72.646484 7.9609375 L 69.349609 7.9609375 L 69.349609 5.1953125 L 67.740234 5.1953125 z M 48.521484 6.1601562 L 50.730469 6.1601562 C 51.548287 6.1601563 52.180343 6.3715124 52.626953 6.7949219 C 53.073563 7.2183314 53.296875 7.8184856 53.296875 8.5957031 C 53.296875 9.3787207 53.073563 9.9828405 52.626953 10.40625 C 52.180343 10.82966 51.548287 11.041016 50.730469 11.041016 L 48.521484 11.041016 L 48.521484 6.1601562 z M 60.884766 7.7265625 C 59.423133 7.7265625 58.258751 8.1970976 57.394531 9.1367188 C 56.536112 10.07054 56.107422 11.334652 56.107422 12.929688 C 56.107422 14.472522 56.560023 15.694789 57.464844 16.599609 C 58.375464 17.50443 59.607674 17.957031 61.162109 17.957031 C 61.782723 17.957031 62.394833 17.893228 62.998047 17.765625 C 63.60126 17.638022 64.189459 17.45259 64.763672 17.208984 L 64.763672 15.695312 C 64.195259 15.996919 63.621029 16.224197 63.041016 16.375 C 62.466803 16.525803 61.872626 16.599609 61.257812 16.599609 C 60.196389 16.599609 59.366945 16.312494 58.769531 15.738281 C 58.177918 15.158268 57.846945 14.318822 57.777344 13.216797 L 65.138672 13.216797 L 65.138672 12.433594 C 65.138672 10.983561 64.755852 9.8371127 63.990234 8.9960938 C 63.230417 8.1492747 62.195595 7.7265625 60.884766 7.7265625 z M 60.902344 9.0839844 C 61.691161 9.0839844 62.323217 9.3451758 62.798828 9.8671875 C 63.280239 10.389199 63.525509 11.087071 63.537109 11.962891 L 57.830078 11.972656 C 57.91128 11.056236 58.218341 10.344455 58.751953 9.8398438 C 59.291365 9.3352324 60.009124 9.0839844 60.902344 9.0839844 z &quot; /&gt;&lt;path
+   id=&quot;text33311&quot;
+   style=&quot;font-style:normal;font-weight:normal;font-size:16.1981px;line-height:1.25;font-family:sans-serif;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1.21486&quot;
+   d=&quot;M 79.455078 6.0410156 C 78.163238 6.0410156 77.148351 6.3403049 76.410156 6.9414062 C 75.677234 7.5425076 75.310547 8.3661381 75.310547 9.4101562 C 75.310547 10.311808 75.57682 11.015294 76.109375 11.521484 C 76.64193 12.027675 77.503655 12.399442 78.695312 12.636719 L 79.667969 12.826172 C 80.479983 12.989629 81.062737 13.235585 81.416016 13.5625 C 81.774567 13.889415 81.953125 14.341865 81.953125 14.921875 C 81.953125 15.58625 81.706582 16.09848 81.210938 16.457031 C 80.715293 16.815583 80.009854 16.994141 79.097656 16.994141 C 78.496555 16.994141 77.885864 16.901346 77.263672 16.716797 C 76.641479 16.532248 76.005979 16.258356 75.357422 15.894531 L 75.357422 17.541016 C 76.032343 17.788838 76.683081 17.975015 77.310547 18.101562 C 77.943285 18.22811 78.538737 18.291016 79.097656 18.291016 C 80.579318 18.291016 81.702238 17.996806 82.466797 17.40625 C 83.236628 16.815694 83.623047 15.946936 83.623047 14.802734 C 83.623047 13.843081 83.337043 13.07923 82.767578 12.509766 C 82.203387 11.935028 81.326423 11.533372 80.134766 11.306641 L 79.169922 11.109375 C 78.294634 10.945918 77.699182 10.732391 77.382812 10.46875 C 77.071716 10.199836 76.916016 9.8052122 76.916016 9.2832031 C 76.916016 8.6610105 77.14986 8.1812104 77.619141 7.84375 C 78.093694 7.5062896 78.766704 7.3378906 79.636719 7.3378906 C 80.137637 7.3378906 80.655532 7.4084151 81.193359 7.5507812 C 81.731187 7.6931474 82.303782 7.9092137 82.910156 8.1992188 L 82.910156 6.640625 C 82.309055 6.4402579 81.721222 6.2896367 81.146484 6.1894531 C 80.571747 6.0892696 80.008724 6.0410156 79.455078 6.0410156 z M 86.027344 6.6894531 L 86.027344 9.203125 L 84.958984 9.203125 L 84.958984 10.333984 L 86.027344 10.333984 L 86.027344 15.144531 C 86.027344 16.251823 86.24087 17.015675 86.667969 17.4375 C 87.095067 17.854053 87.869077 18.0625 88.992188 18.0625 L 90.488281 18.0625 L 90.488281 16.84375 L 88.992188 16.84375 C 88.385813 16.84375 87.98357 16.740796 87.783203 16.535156 C 87.588109 16.329516 87.490234 15.866907 87.490234 15.144531 L 87.490234 10.333984 L 90.488281 10.333984 L 90.488281 9.203125 L 87.490234 9.203125 L 87.490234 6.6894531 L 86.027344 6.6894531 z M 95.833984 8.9902344 C 94.563235 8.9902344 93.566126 9.4020497 92.84375 10.224609 C 92.126647 11.047169 91.769531 12.185327 91.769531 13.640625 C 91.769531 15.09065 92.126647 16.230761 92.84375 17.058594 C 93.566126 17.881153 94.563235 18.291016 95.833984 18.291016 C 97.099461 18.291016 98.09403 17.881153 98.816406 17.058594 C 99.538782 16.230761 99.900391 15.09065 99.900391 13.640625 C 99.900391 12.185327 99.538782 11.047169 98.816406 10.224609 C 98.09403 9.4020497 97.099461 8.9902344 95.833984 8.9902344 z M 106.70117 8.9902344 C 105.99989 8.9902344 105.40443 9.1211247 104.91406 9.3847656 C 104.42369 9.6431337 104.02653 10.042251 103.7207 10.580078 L 103.7207 9.203125 L 102.25586 9.203125 L 102.25586 18.0625 L 103.7207 18.0625 L 103.7207 13.396484 C 103.7207 12.394649 103.93931 11.626305 104.37695 11.09375 C 104.81987 10.555922 105.45283 10.287109 106.27539 10.287109 C 106.50739 10.287109 106.71643 10.31192 106.90625 10.359375 C 107.10134 10.401558 107.28186 10.469542 107.44531 10.564453 L 107.4375 9.0683594 C 107.28986 9.0419953 107.15448 9.0242175 107.0332 9.0136719 C 106.91193 8.9978534 106.80136 8.9902344 106.70117 8.9902344 z M 112.32422 8.9902344 C 110.99547 8.9902344 109.93995 9.4172877 109.1543 10.271484 C 108.37392 11.120408 107.98242 12.270678 107.98242 13.720703 C 107.98242 15.123273 108.39424 16.236034 109.2168 17.058594 C 110.04463 17.881153 111.16501 18.291016 112.57812 18.291016 C 113.14232 18.291016 113.69772 18.23319 114.24609 18.117188 C 114.79447 18.001185 115.32955 17.832787 115.85156 17.611328 L 115.85156 16.234375 C 115.33483 16.508562 114.81439 16.714469 114.28711 16.851562 C 113.7651 16.988656 113.22493 17.058594 112.66602 17.058594 C 111.70109 17.058594 110.94544 16.7974 110.40234 16.275391 C 109.86452 15.748109 109.56523 14.982304 109.50195 13.980469 L 116.19336 13.980469 L 116.19336 13.269531 C 116.19336 11.951327 115.84445 10.90909 115.14844 10.144531 C 114.4577 9.3746997 113.51588 8.9902344 112.32422 8.9902344 z M 95.833984 10.224609 C 96.609089 10.224609 97.224272 10.533471 97.677734 11.150391 C 98.131197 11.762038 98.357422 12.591334 98.357422 13.640625 C 98.357422 14.695189 98.131197 15.528978 97.677734 16.140625 C 97.224272 16.752272 96.609089 17.058594 95.833984 17.058594 C 95.048334 17.058594 94.430025 16.754812 93.976562 16.148438 C 93.528373 15.536791 93.302734 14.700462 93.302734 13.640625 C 93.302734 12.580788 93.530913 11.746999 93.984375 11.140625 C 94.437837 10.528978 95.053607 10.224609 95.833984 10.224609 z M 112.3418 10.224609 C 113.0589 10.224609 113.63208 10.460993 114.06445 10.935547 C 114.5021 11.410101 114.72774 12.045601 114.73828 12.841797 L 109.54883 12.849609 C 109.62265 12.016504 109.90162 11.370845 110.38672 10.912109 C 110.87709 10.453374 111.52978 10.224609 112.3418 10.224609 z &quot; /&gt;&lt;path
+   id=&quot;text40869&quot;
+   style=&quot;font-style:normal;font-weight:normal;font-size:5.33333px;line-height:1.25;font-family:sans-serif;fill:#ffffff;fill-opacity:1;stroke:none&quot;
+   d=&quot;M 41.291016 30.648438 L 41.291016 34.535156 L 42.685547 34.535156 C 43.121311 34.535156 43.457248 34.441189 43.693359 34.251953 C 43.92947 34.062717 44.048828 33.794488 44.048828 33.447266 C 44.048828 33.183377 43.976128 32.96441 43.832031 32.789062 C 43.68967 32.611979 43.489149 32.495009 43.230469 32.439453 C 43.445746 32.404731 43.609592 32.316406 43.720703 32.175781 C 43.831814 32.035156 43.886719 31.847222 43.886719 31.609375 C 43.886719 31.302084 43.777561 31.065104 43.560547 30.898438 C 43.343533 30.731771 43.035807 30.648438 42.634766 30.648438 L 41.291016 30.648438 z M 41.816406 31.080078 L 42.595703 31.080078 C 42.852647 31.080078 43.042969 31.12934 43.167969 31.226562 C 43.294705 31.323785 43.357422 31.469835 43.357422 31.666016 C 43.357422 31.863932 43.294705 32.012153 43.167969 32.109375 C 43.042969 32.204861 42.852647 32.251953 42.595703 32.251953 L 41.816406 32.251953 L 41.816406 31.080078 z M 44.583984 31.619141 L 45.763672 34.488281 L 45.677734 34.707031 C 45.589193 34.93967 45.508463 35.087891 45.435547 35.150391 C 45.36263 35.212891 45.260851 35.244141 45.128906 35.244141 L 44.847656 35.244141 L 44.847656 35.644531 L 45.230469 35.644531 C 45.445746 35.644531 45.617622 35.592231 45.746094 35.486328 C 45.874566 35.380425 46.007162 35.153863 46.142578 34.806641 L 47.423828 31.619141 L 46.916016 31.619141 L 46.003906 33.900391 L 45.091797 31.619141 L 44.583984 31.619141 z M 41.816406 32.679688 L 42.660156 32.679688 C 42.943142 32.679688 43.151693 32.737196 43.287109 32.853516 C 43.424262 32.968099 43.494141 33.14757 43.494141 33.390625 C 43.494141 33.631944 43.424262 33.811632 43.287109 33.929688 C 43.151693 34.046007 42.943142 34.103516 42.660156 34.103516 L 41.816406 34.103516 L 41.816406 32.679688 z &quot; /&gt;&lt;/g&gt;
+&lt;/svg&gt;
+</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String">JSESSIONID=260767D4434A899BC772B41B8CAC9236</cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://petstore.octoperf.com/images/logo-topbar.svg</java.net.URL>
+</httpSample>
+<httpSample t="357" it="0" lt="355" ct="300" ts="1784781540928" s="true" lb="/api/report?catId=GW+estsfd+pnq-20" rc="200" rm="OK" tn="" dt="text" de="" by="326" sby="430" sc="1" ec="0" ng="0" na="0" hn="DESKTOP-FUGQNF4">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 OK
+Content-Type: text/html
+Content-Length: 7
+Date: Wed, 22 Jul 2026 11:08:24 GMT
+Connection: close
+Access-Control-Allow-Headers: content-type
+Access-Control-Allow-Credentials: false
+Access-Control-Allow-Methods: *
+Access-Control-Allow-Methods: GET, OPTIONS, POST
+Access-Control-Allow-Origin: *
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Accept-Language: en-US,en;q=0.9
+Origin: https://login.microsoft.com
+Host: identity.nel.measure.office.net
+Access-Control-Request-Headers: content-type
+Access-Control-Request-Method: POST
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+</requestHeader>
+  <responseData class="java.lang.String">OPTIONS</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String"></cookies>
+  <method class="java.lang.String">OPTIONS</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://identity.nel.measure.office.net/api/report?catId=GW+estsfd+pnq</java.net.URL>
+</httpSample>
+<httpSample t="1171" it="0" lt="1171" ct="153" ts="1784781541349" s="false" lb="/api/report?catId=GW+estsfd+pnq-21" rc="429" rm="Too Many Requests" tn="" dt="" de="" by="399" sby="816" sc="1" ec="1" ng="0" na="0" hn="DESKTOP-FUGQNF4">
+  <responseHeader class="java.lang.String">HTTP/1.1 429 Too Many Requests
+Content-Length: 0
+x-ms-middleware-request-id: 00000000-0000-0000-0000-000000000000
+Request-Context: appId=cid-v1:27277200-e19a-465d-951d-bb90a149c996
+Date: Wed, 22 Jul 2026 11:08:25 GMT
+Connection: close
+Access-Control-Allow-Credentials: false
+Access-Control-Allow-Methods: *
+Access-Control-Allow-Methods: GET, OPTIONS, POST
+Access-Control-Allow-Origin: *
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Accept-Language: en-US,en;q=0.9
+Origin: https://login.microsoft.com
+Host: identity.nel.measure.office.net
+Content-Type: application/reports+json
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Content-Length: 411
+</requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String"></cookies>
+  <method class="java.lang.String">POST</method>
+  <queryString class="java.lang.String">[{&quot;age&quot;:53091,&quot;body&quot;:{&quot;elapsed_time&quot;:776,&quot;method&quot;:&quot;GET&quot;,&quot;phase&quot;:&quot;application&quot;,&quot;protocol&quot;:&quot;http/1.1&quot;,&quot;referrer&quot;:&quot;&quot;,&quot;sampling_fraction&quot;:1.0,&quot;server_ip&quot;:&quot;2603:1046:2000:90::7&quot;,&quot;status_code&quot;:404,&quot;type&quot;:&quot;http.error&quot;},&quot;type&quot;:&quot;network-error&quot;,&quot;url&quot;:&quot;https://login.microsoft.com/favicon.ico&quot;,&quot;user_agent&quot;:&quot;Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36&quot;}]</queryString>
+  <java.net.URL>https://identity.nel.measure.office.net/api/report?catId=GW+estsfd+pnq</java.net.URL>
+</httpSample>
+<httpSample t="1820" it="0" lt="1819" ct="1341" ts="1784781550395" s="true" lb="/actions/Account.action;jsessionid=260767D4434A899BC772B41B8CAC9236-22" rc="200" rm="" tn="" dt="text" de="UTF-8" by="4090" sby="866" sc="1" ec="0" ng="0" na="0" hn="DESKTOP-FUGQNF4">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 
+Date: Wed, 22 Jul 2026 11:08:35 GMT
+Content-Type: text/html;charset=UTF-8
+Content-Length: 3858
+Connection: close
+Content-Language: en-US
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: navigate
+Referer: https://petstore.octoperf.com/actions/Catalog.action
+Sec-Fetch-Site: same-origin
+Accept-Language: en-US,en;q=0.9
+Sec-Fetch-User: ?1
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-ch-ua: &quot;Not;A=Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;150&quot;, &quot;Google Chrome&quot;;v=&quot;150&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: petstore.octoperf.com
+Upgrade-Insecure-Requests: 1
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Fetch-Dest: document
+</requestHeader>
+  <responseData class="java.lang.String">
+
+
+
+
+
+
+&lt;!DOCTYPE html PUBLIC &quot;-//W3C//DTD XHTML 1.0 Transitional//EN&quot;
+&quot;http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd&quot;&gt;
+
+&lt;html xmlns=&quot;http://www.w3.org/1999/xhtml&quot;&gt;
+
+&lt;head&gt;
+&lt;link rel=&quot;StyleSheet&quot; href=&quot;../css/jpetstore.css&quot; type=&quot;text/css&quot;
+	media=&quot;screen&quot; /&gt;
+
+&lt;meta name=&quot;generator&quot;
+	content=&quot;HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org&quot; /&gt;
+&lt;title&gt;JPetStore Demo&lt;/title&gt;
+&lt;meta content=&quot;text/html; charset=windows-1252&quot;
+	http-equiv=&quot;Content-Type&quot; /&gt;
+&lt;meta http-equiv=&quot;Cache-Control&quot; content=&quot;max-age=0&quot; /&gt;
+&lt;meta http-equiv=&quot;Cache-Control&quot; content=&quot;no-cache&quot; /&gt;
+&lt;meta http-equiv=&quot;expires&quot; content=&quot;0&quot; /&gt;
+&lt;meta http-equiv=&quot;Expires&quot; content=&quot;Tue, 01 Jan 1980 1:00:00 GMT&quot; /&gt;
+&lt;meta http-equiv=&quot;Pragma&quot; content=&quot;no-cache&quot; /&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+&lt;div id=&quot;Header&quot;&gt;
+
+&lt;div id=&quot;Logo&quot;&gt;
+&lt;div id=&quot;LogoContent&quot;&gt;
+&amp;nbsp;
+&lt;a href=&quot;/actions/Catalog.action&quot;&gt;&lt;img src=&quot;../images/logo-topbar.svg&quot; /&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Menu&quot;&gt;
+&lt;div id=&quot;MenuContent&quot;&gt;&lt;a href=&quot;/actions/Cart.action?viewCart=&quot;&gt;&lt;img align=&quot;middle&quot; name=&quot;img_cart&quot; src=&quot;../images/cart.gif&quot; /&gt;&lt;/a&gt; &lt;img align=&quot;middle&quot; src=&quot;../images/separator.gif&quot; /&gt; 
+	&lt;a href=&quot;/actions/Account.action?signonForm=&quot;&gt;Sign In&lt;/a&gt;
+   &lt;img align=&quot;middle&quot; src=&quot;../images/separator.gif&quot; /&gt; &lt;a
+	href=&quot;../help.html&quot;&gt;?&lt;/a&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Search&quot;&gt;
+&lt;div id=&quot;SearchContent&quot;&gt;&lt;form method=&quot;post&quot; action=&quot;/actions/Catalog.action&quot;&gt;
+	&lt;input size=&quot;14&quot; name=&quot;keyword&quot; type=&quot;text&quot; /&gt;
+	&lt;input name=&quot;searchProducts&quot; type=&quot;submit&quot; value=&quot;Search&quot; /&gt;
+&lt;div style=&quot;display: none;&quot;&gt;&lt;input type=&quot;hidden&quot; name=&quot;_sourcePage&quot; value=&quot;XMiMrpxkNWxRtLGFzOBlS1M_eFqnaxlECPralIW4FHKe7QOydn890RZowd0TdLq3yVpv65Bq-UPc8XDKxxCCPvPLekUcxI6N9z_IGwYi_uo=&quot; /&gt;&lt;input type=&quot;hidden&quot; name=&quot;__fp&quot; value=&quot;bm4YwwalecMSe009VBW1GQo0e05Oe50R2qBWJj04XFWGdr4dMu7sgaPbTF-zuuLs&quot; /&gt;&lt;/div&gt;&lt;/form&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;QuickLinks&quot;&gt;&lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=FISH&quot;&gt;&lt;img src=&quot;../images/sm_fish.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=DOGS&quot;&gt;&lt;img src=&quot;../images/sm_dogs.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=REPTILES&quot;&gt;&lt;img src=&quot;../images/sm_reptiles.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=CATS&quot;&gt;&lt;img src=&quot;../images/sm_cats.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=BIRDS&quot;&gt;&lt;img src=&quot;../images/sm_birds.gif&quot; /&gt;&lt;/a&gt;&lt;/div&gt;
+
+&lt;/div&gt;
+
+&lt;div id=&quot;Content&quot;&gt;
+
+
+&lt;div id=&quot;Catalog&quot;&gt;&lt;form method=&quot;post&quot; action=&quot;/actions/Account.action&quot;&gt;
+
+	&lt;p&gt;Please enter your username and password.&lt;/p&gt;
+	&lt;p&gt;Username:&lt;input name=&quot;username&quot; id=&quot;stripes-1341095539&quot; type=&quot;text&quot; /&gt;&lt;script type=&quot;text/javascript&quot;&gt;setTimeout(function(){try{var z=document.getElementById(&apos;stripes-1341095539&apos;);z.focus();z.select();}catch(e){}},1);&lt;/script&gt; &lt;br /&gt;
+	Password:&lt;input name=&quot;password&quot; type=&quot;password&quot; value=&quot;j2ee&quot; /&gt;&lt;/p&gt;
+	&lt;input name=&quot;signon&quot; type=&quot;submit&quot; value=&quot;Login&quot; /&gt;
+
+&lt;div style=&quot;display: none;&quot;&gt;&lt;input type=&quot;hidden&quot; name=&quot;_sourcePage&quot; value=&quot;cnZDTIvbAFhCyKvgyLZSmRYJhOWzI5lk6SADPW_WH1JR3NoEZyezS1O97iGmqE0aOMcy1HVD6-ZlZQp1CjX3HsaScM6vXI8pgnhy7TUE7n8=&quot; /&gt;&lt;input type=&quot;hidden&quot; name=&quot;__fp&quot; value=&quot;gR9GlwHlb-0xEwYBc5F0c5xbwHS4uqVCuaEjrFe8p9ZLpaxmTB3JeMVN_8hMwFLQ&quot; /&gt;&lt;/div&gt;&lt;/form&gt; Need a user name and password? &lt;a href=&quot;/actions/Account.action?newAccountForm=&quot;&gt;Register Now!&lt;/a&gt;&lt;/div&gt;
+
+
+&lt;/div&gt;
+
+&lt;div id=&quot;CTA&quot;&gt;
+Elevate you load-testing with &lt;a href=&quot;https://octoperf.com&quot;&gt;OctoPerf&lt;/a&gt;!
+&lt;/div&gt;
+
+&lt;div id=&quot;Footer&quot;&gt;
+
+&lt;div id=&quot;PoweredBy&quot;&gt;
+&amp;nbsp;&amp;nbsp;Hosted by &lt;a href=&quot;https://octoperf.com&quot; target=&quot;_blank&quot;&gt;https://octoperf.com&lt;/a&gt;&amp;nbsp;|&amp;nbsp;Powered by &lt;a href=&quot;https://mybatis.org/&quot; target=&quot;_blank&quot;&gt;www.mybatis.org&lt;/a&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Banner&quot;&gt;&lt;/div&gt;
+
+&lt;/div&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+
+
+</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String">JSESSIONID=260767D4434A899BC772B41B8CAC9236</cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://petstore.octoperf.com/actions/Account.action;jsessionid=260767D4434A899BC772B41B8CAC9236?signonForm=</java.net.URL>
+</httpSample>
+<httpSample t="579" it="0" lt="574" ct="392" ts="1784781552394" s="true" lb="/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSPwk8GLxUJUMd8BIPDeeNQA4qCAgEEAEYASAAEg0NzkFMeioGEAIYAiAFIfctSKKpxqqTKehjULWgQFlPMgIgAhIuCd-HvMqPGywPEg0NAo_7aCoGEAUYASAHIdHDgBaLmw9LKaznJGzeaC0bMgIgBQ==-23" rc="200" rm="OK" tn="" dt="text" de="" by="563" sby="652" sc="1" ec="0" ng="0" na="0" hn="DESKTOP-FUGQNF4">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 OK
+Cache-Control: private,max-age=604800
+Content-Type: text/plain
+X-Goog-Safety-Encoding: base64
+X-Goog-Safety-Content-Type: application/x-protobuf
+Vary: Origin
+Vary: X-Origin
+Vary: Referer
+Date: Wed, 22 Jul 2026 11:08:36 GMT
+Server: ESF
+X-XSS-Protection: 0
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+Alt-Svc: h3=&quot;:443&quot;; ma=2592000,h3-29=&quot;:443&quot;; ma=2592000
+Connection: close
+Content-Length: 97
+Content-Encoding: gzip
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: no-cors
+X-Goog-Encode-Response-If-Executable: base64
+Sec-Fetch-Site: none
+X-Goog-Api-Key: AIzaSyA2KlwBX3mkFo30om9LUFYQhpqLoa_BNhE
+Accept-Language: en-US,en;q=0.9
+Host: content-autofill.googleapis.com
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Fetch-Dest: empty
+</requestHeader>
+  <responseData class="java.lang.String">Ci0KCw3njUAOGgQIVhgCCh4NzkFMehoECEsYAioRCAooDFILCgFAEAEY/////w8KCQoHDQKP+2gaAA==</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String"></cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSPwk8GLxUJUMd8BIPDeeNQA4qCAgEEAEYASAAEg0NzkFMeioGEAIYAiAFIfctSKKpxqqTKehjULWgQFlPMgIgAhIuCd-HvMqPGywPEg0NAo_7aCoGEAUYASAHIdHDgBaLmw9LKaznJGzeaC0bMgIgBQ==?alt=proto</java.net.URL>
+</httpSample>
+<httpSample t="1511" it="0" lt="1511" ct="1211" ts="1784781568968" s="true" lb="/actions/Account.action-24" rc="302" rm="" tn="" dt="" de="" by="225" sby="1238" sc="1" ec="0" ng="0" na="0" hn="DESKTOP-FUGQNF4">
+  <responseHeader class="java.lang.String">HTTP/1.1 302 
+Date: Wed, 22 Jul 2026 11:08:53 GMT
+Content-Length: 0
+Connection: close
+Location: /actions/Catalog.action
+Content-Language: en-US
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: navigate
+Referer: https://petstore.octoperf.com/actions/Account.action;jsessionid=260767D4434A899BC772B41B8CAC9236?signonForm=
+Sec-Fetch-Site: same-origin
+Accept-Language: en-US,en;q=0.9
+Origin: https://petstore.octoperf.com
+Sec-Fetch-User: ?1
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-ch-ua: &quot;Not;A=Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;150&quot;, &quot;Google Chrome&quot;;v=&quot;150&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: petstore.octoperf.com
+Upgrade-Insecure-Requests: 1
+Content-Type: application/x-www-form-urlencoded
+Cache-Control: max-age=0
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Fetch-Dest: document
+Content-Length: 236
+</requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String">JSESSIONID=260767D4434A899BC772B41B8CAC9236</cookies>
+  <method class="java.lang.String">POST</method>
+  <queryString class="java.lang.String">username=089&amp;password=password&amp;signon=Login&amp;_sourcePage=cnZDTIvbAFhCyKvgyLZSmRYJhOWzI5lk6SADPW_WH1JR3NoEZyezS1O97iGmqE0aOMcy1HVD6-ZlZQp1CjX3HsaScM6vXI8pgnhy7TUE7n8%3D&amp;__fp=gR9GlwHlb-0xEwYBc5F0c5xbwHS4uqVCuaEjrFe8p9ZLpaxmTB3JeMVN_8hMwFLQ</queryString>
+  <redirectLocation class="java.lang.String">/actions/Catalog.action</redirectLocation>
+  <java.net.URL>https://petstore.octoperf.com/actions/Account.action</java.net.URL>
+</httpSample>
+<httpSample t="1785" it="0" lt="1784" ct="1270" ts="1784781570539" s="true" lb="/actions/Catalog.action-25" rc="200" rm="" tn="" dt="text" de="UTF-8" by="5136" sby="892" sc="1" ec="0" ng="0" na="0" hn="DESKTOP-FUGQNF4">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 
+Date: Wed, 22 Jul 2026 11:08:55 GMT
+Content-Type: text/html;charset=UTF-8
+Content-Length: 4904
+Connection: close
+Content-Language: en-US
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: navigate
+Referer: https://petstore.octoperf.com/actions/Account.action;jsessionid=260767D4434A899BC772B41B8CAC9236?signonForm=
+Sec-Fetch-Site: same-origin
+Accept-Language: en-US,en;q=0.9
+Sec-Fetch-User: ?1
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-ch-ua: &quot;Not;A=Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;150&quot;, &quot;Google Chrome&quot;;v=&quot;150&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: petstore.octoperf.com
+Upgrade-Insecure-Requests: 1
+Cache-Control: max-age=0
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Fetch-Dest: document
+</requestHeader>
+  <responseData class="java.lang.String">
+
+
+
+
+
+
+&lt;!DOCTYPE html PUBLIC &quot;-//W3C//DTD XHTML 1.0 Transitional//EN&quot;
+&quot;http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd&quot;&gt;
+
+&lt;html xmlns=&quot;http://www.w3.org/1999/xhtml&quot;&gt;
+
+&lt;head&gt;
+&lt;link rel=&quot;StyleSheet&quot; href=&quot;../css/jpetstore.css&quot; type=&quot;text/css&quot;
+	media=&quot;screen&quot; /&gt;
+
+&lt;meta name=&quot;generator&quot;
+	content=&quot;HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org&quot; /&gt;
+&lt;title&gt;JPetStore Demo&lt;/title&gt;
+&lt;meta content=&quot;text/html; charset=windows-1252&quot;
+	http-equiv=&quot;Content-Type&quot; /&gt;
+&lt;meta http-equiv=&quot;Cache-Control&quot; content=&quot;max-age=0&quot; /&gt;
+&lt;meta http-equiv=&quot;Cache-Control&quot; content=&quot;no-cache&quot; /&gt;
+&lt;meta http-equiv=&quot;expires&quot; content=&quot;0&quot; /&gt;
+&lt;meta http-equiv=&quot;Expires&quot; content=&quot;Tue, 01 Jan 1980 1:00:00 GMT&quot; /&gt;
+&lt;meta http-equiv=&quot;Pragma&quot; content=&quot;no-cache&quot; /&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+&lt;div id=&quot;Header&quot;&gt;
+
+&lt;div id=&quot;Logo&quot;&gt;
+&lt;div id=&quot;LogoContent&quot;&gt;
+&amp;nbsp;
+&lt;a href=&quot;/actions/Catalog.action&quot;&gt;&lt;img src=&quot;../images/logo-topbar.svg&quot; /&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Menu&quot;&gt;
+&lt;div id=&quot;MenuContent&quot;&gt;&lt;a href=&quot;/actions/Cart.action?viewCart=&quot;&gt;&lt;img align=&quot;middle&quot; name=&quot;img_cart&quot; src=&quot;../images/cart.gif&quot; /&gt;&lt;/a&gt; &lt;img align=&quot;middle&quot; src=&quot;../images/separator.gif&quot; /&gt;  
+	
+ 
+	
+		&lt;a href=&quot;/actions/Account.action?signoff=&quot;&gt;Sign Out&lt;/a&gt;
+		&lt;img align=&quot;middle&quot; src=&quot;../images/separator.gif&quot; /&gt;
+		&lt;a href=&quot;/actions/Account.action?editAccountForm=&quot;&gt;My Account&lt;/a&gt;
+	
+ &lt;img align=&quot;middle&quot; src=&quot;../images/separator.gif&quot; /&gt; &lt;a
+	href=&quot;../help.html&quot;&gt;?&lt;/a&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Search&quot;&gt;
+&lt;div id=&quot;SearchContent&quot;&gt;&lt;form method=&quot;post&quot; action=&quot;/actions/Catalog.action&quot;&gt;
+	&lt;input size=&quot;14&quot; name=&quot;keyword&quot; type=&quot;text&quot; /&gt;
+	&lt;input name=&quot;searchProducts&quot; type=&quot;submit&quot; value=&quot;Search&quot; /&gt;
+&lt;div style=&quot;display: none;&quot;&gt;&lt;input type=&quot;hidden&quot; name=&quot;_sourcePage&quot; value=&quot;utFnEK-Kx2qLseumZpXGoaLnSmn4TdDrOlDlavexncx39geHtt15iDnQQaPW1t_BAPjhmTYWn7HESRKZZ2d7G9J7gVlzsJtu&quot; /&gt;&lt;input type=&quot;hidden&quot; name=&quot;__fp&quot; value=&quot;cwR4_wV_VvOZcgykr8hxh1fLa_wG55aAgLBGpzyHt1YaS3Re1zY0JqosVr3w0QE5&quot; /&gt;&lt;/div&gt;&lt;/form&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;QuickLinks&quot;&gt;&lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=FISH&quot;&gt;&lt;img src=&quot;../images/sm_fish.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=DOGS&quot;&gt;&lt;img src=&quot;../images/sm_dogs.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=REPTILES&quot;&gt;&lt;img src=&quot;../images/sm_reptiles.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=CATS&quot;&gt;&lt;img src=&quot;../images/sm_cats.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=BIRDS&quot;&gt;&lt;img src=&quot;../images/sm_birds.gif&quot; /&gt;&lt;/a&gt;&lt;/div&gt;
+
+&lt;/div&gt;
+
+&lt;div id=&quot;Content&quot;&gt;
+
+
+&lt;div id=&quot;Welcome&quot;&gt;
+&lt;div id=&quot;WelcomeContent&quot;&gt;
+	
+        Welcome Sho!
+      
+&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Main&quot;&gt;
+&lt;div id=&quot;Sidebar&quot;&gt;
+&lt;div id=&quot;SidebarContent&quot;&gt;&lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=FISH&quot;&gt;&lt;img src=&quot;../images/fish_icon.gif&quot; /&gt;&lt;/a&gt; &lt;br /&gt;
+Saltwater, Freshwater &lt;br /&gt;
+&lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=DOGS&quot;&gt;&lt;img src=&quot;../images/dogs_icon.gif&quot; /&gt;&lt;/a&gt; &lt;br /&gt;
+Various Breeds &lt;br /&gt;
+&lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=CATS&quot;&gt;&lt;img src=&quot;../images/cats_icon.gif&quot; /&gt;&lt;/a&gt; &lt;br /&gt;
+Various Breeds, Exotic Varieties &lt;br /&gt;
+&lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=REPTILES&quot;&gt;&lt;img src=&quot;../images/reptiles_icon.gif&quot; /&gt;&lt;/a&gt; &lt;br /&gt;
+Lizards, Turtles, Snakes &lt;br /&gt;
+&lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=BIRDS&quot;&gt;&lt;img src=&quot;../images/birds_icon.gif&quot; /&gt;&lt;/a&gt; &lt;br /&gt;
+Exotic Varieties&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;MainImage&quot;&gt;
+&lt;div id=&quot;MainImageContent&quot;&gt;
+  &lt;map name=&quot;estoremap&quot;&gt;
+	&lt;area alt=&quot;Birds&quot; coords=&quot;72,2,280,250&quot;
+		href=&quot;Catalog.action?viewCategory=&amp;categoryId=BIRDS&quot; shape=&quot;RECT&quot; /&gt;
+	&lt;area alt=&quot;Fish&quot; coords=&quot;2,180,72,250&quot;
+		href=&quot;Catalog.action?viewCategory=&amp;categoryId=FISH&quot; shape=&quot;RECT&quot; /&gt;
+	&lt;area alt=&quot;Dogs&quot; coords=&quot;60,250,130,320&quot;
+		href=&quot;Catalog.action?viewCategory=&amp;categoryId=DOGS&quot; shape=&quot;RECT&quot; /&gt;
+	&lt;area alt=&quot;Reptiles&quot; coords=&quot;140,270,210,340&quot;
+		href=&quot;Catalog.action?viewCategory=&amp;categoryId=REPTILES&quot; shape=&quot;RECT&quot; /&gt;
+	&lt;area alt=&quot;Cats&quot; coords=&quot;225,240,295,310&quot;
+		href=&quot;Catalog.action?viewCategory=&amp;categoryId=CATS&quot; shape=&quot;RECT&quot; /&gt;
+	&lt;area alt=&quot;Birds&quot; coords=&quot;280,180,350,250&quot;
+		href=&quot;Catalog.action?viewCategory=&amp;categoryId=BIRDS&quot; shape=&quot;RECT&quot; /&gt;
+  &lt;/map&gt;
+  &lt;img height=&quot;355&quot; src=&quot;../images/splash.gif&quot; align=&quot;middle&quot;
+	usemap=&quot;#estoremap&quot; width=&quot;350&quot; /&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Separator&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;/div&gt;
+
+
+&lt;/div&gt;
+
+&lt;div id=&quot;CTA&quot;&gt;
+Elevate you load-testing with &lt;a href=&quot;https://octoperf.com&quot;&gt;OctoPerf&lt;/a&gt;!
+&lt;/div&gt;
+
+&lt;div id=&quot;Footer&quot;&gt;
+
+&lt;div id=&quot;PoweredBy&quot;&gt;
+&amp;nbsp;&amp;nbsp;Hosted by &lt;a href=&quot;https://octoperf.com&quot; target=&quot;_blank&quot;&gt;https://octoperf.com&lt;/a&gt;&amp;nbsp;|&amp;nbsp;Powered by &lt;a href=&quot;https://mybatis.org/&quot; target=&quot;_blank&quot;&gt;www.mybatis.org&lt;/a&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Banner&quot;&gt;
+	
+		
+	
+&lt;/div&gt;
+
+&lt;/div&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+
+
+</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String">JSESSIONID=260767D4434A899BC772B41B8CAC9236</cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://petstore.octoperf.com/actions/Catalog.action</java.net.URL>
+</httpSample>
+<httpSample t="628" it="0" lt="628" ct="327" ts="1784781573840" s="true" lb="/fd/auth/signin/v2-26" rc="200" rm="OK" tn="" dt="text" de="" by="3090" sby="5405" sc="1" ec="0" ng="0" na="0" hn="DESKTOP-FUGQNF4">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 OK
+Content-Type: text/html
+Cache-Control: no-cache,no-store
+Expires: Thu, 01 Jan 1970 00:00:00 GMT
+Pragma: no-cache
+Vary: Accept-Encoding
+X-EventID: 6a60a4c9b58b404daa5efd554081e269
+UserAgentReductionOptOut: A7kgTC5xdZ2WIVGZEfb1hUoNuvjzOZX3VIV/BA6C18kQOOF50Q0D3oWoAm49k3BQImkujKILc7JmPysWk3CSjwUAAACMeyJvcmlnaW4iOiJodHRwczovL3d3dy5iaW5nLmNvbTo0NDMiLCJmZWF0dXJlIjoiU2VuZEZ1bGxVc2VyQWdlbnRBZnRlclJlZHVjdGlvbiIsImV4cGlyeSI6MTY4NDg4NjM5OSwiaXNTdWJkb21haW4iOnRydWUsImlzVGhpcmRQYXJ0eSI6dHJ1ZX0=
+Permissions-Policy: unload=()
+Content-Security-Policy: script-src https: &apos;strict-dynamic&apos; &apos;report-sample&apos; &apos;wasm-unsafe-eval&apos; &apos;nonce-Pf0LQOh1s5O0xL60/TSjxhQKS8/Bhk8e40kmZGiC8+o=&apos;; base-uri &apos;self&apos;;report-to csp-endpoint
+Report-To: {&quot;group&quot;:&quot;csp-endpoint&quot;,&quot;max_age&quot;:86400,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://aefd.nelreports.net/api/report?cat=bingcsp&quot;}]}
+P3P: CP=&quot;NON UNI COM NAV STA LOC CURa DEVa PSAa PSDa OUR IND&quot;
+Date: Wed, 22 Jul 2026 11:08:57 GMT
+Connection: close
+Set-Cookie: .MSA.Auth=CfDJ8A8rLfEh4ZdMhJ19YNJ4FtSHBBYN1oAB59EyXDd8rIl3C7PaxXuLumiAjOoau6kEUJoou0Krzk5C6S-xSSliKbdBlyr4TUsxJyfh-VvrLTUiXniqNS0d90Lw0FBJxlaMMSWPToqPCVXYmpgP6uIeJm5ROfiQYv5ndmWRKCc99pFEycQ4u8v4gfsIW4o7vazIJ5rg4TpXXNnrcJNH_3F9w0K2XBYz4G15AXU-rllx1vCjPkw00_J3TiqyEhZZGJ8Y4woLUe87iwn-cDo4YWlay2CMxKGF4OKBCibjbLUglqBrQMdzQGqzAXJV_cYeWPk_OiCBUO87fg0N4LZ6wQ1ms1wSRV4J7G0EpIR_DQDpW3dFVbNGascb9iu1MyvBNTlArt6bS3tXLhSJNYvbx4z1LQMDp1MsU3XbIvQfd6jxKdMc; expires=Thu, 23 Jul 2026 11:08:57 GMT; max-age=86400; domain=.bing.com; path=/; secure; samesite=lax; httponly
+Set-Cookie: MUIDB=357775963B6266F9263A620F3A0667D0; expires=Mon, 16-Aug-2027 11:08:57 GMT; path=/; HttpOnly
+Set-Cookie: WLS=C=00000000-0000-0000-6199-085846ca2169&amp;N=Pradeep+Maluu; domain=.bing.com; path=/; secure; SameSite=None
+Set-Cookie: SRCHHPGUSR=SRCHLANG=en&amp;IG=17EC284F288547EE836ADBD8CACADC50&amp;PV=10.0.0&amp;HV=1784769989&amp;HVE=CfDJ8A8rLfEh4ZdMhJ19YNJ4FtQvgjXJ4OdSlMLdP5MBfcSVHcV6uI6vPLB5_U75SI1qPiMVxDoRuGOdo0G7FEVG5llk2899YiEtYrhrA_1UL0LqsFiuxpLRSJfp8e7Ww7pWEPVCjFkjy-fabJq6Vioyb7nq4PoDFt7eP4os3Nn-2veJlQDWBKEjghz0K-86clBncA&amp;PREFCOL=0&amp;BRW=S&amp;BRH=S&amp;CW=980&amp;CH=616&amp;SCW=965&amp;SCH=786&amp;DPR=1.0&amp;UTC=-720&amp;P=CfDJ8A8rLfEh4ZdMhJ19YNJ4FtSGaLYSV3VeiwSROgJEyI43V5yx-zhcLsn12j9EgXnL8e6WrUEE9UG0oDP-KfAhUMe5cSviIZEofBgXQt_JH5unMf0_tO9F8vlBjF0JiAMtIuU7KcpxDJk8kmTg8kCpJmHCbhDUayVLpAmmsN7IxVMNvCAffKtcPGq9bH92X9dcmQ1&amp;EXLTT=4&amp;PRVCW=980&amp;PRVCH=616&amp;B=0&amp;AV=14&amp;ADV=14&amp;RB=0&amp;MB=0; domain=.bing.com; expires=Sat, 22-Jul-2028 11:08:57 GMT; path=/; secure; SameSite=None
+Set-Cookie: _U=19fLZxmAox0t19NOlh3X625nJBuIKFwLXBvs7IM5E5uXO-41PjPJoXqzqI1AuJ1tHzg25pAfj9tSKOHrpadXN08CCzPDWFcS_rcRCEinHooTveonsnmP-wbslQNLon_FPO8Q5ZecGVXPuNI5mQwTLbfmSfqdaIErPpM2Rw1Ns9vv3uphxn1LpGApx583T_UCp2pHGcCC_XXAkOPhL-Gx5u3W8fXo83t4WEXNGEH2Plj8; domain=.bing.com; expires=Wed, 05-Aug-2026 11:08:57 GMT; path=/; secure; SameSite=None
+Set-Cookie: ANON=A=2C5AF56DBDD432ADF11FD025FFFFFFFF; domain=.bing.com; expires=Fri, 22-Jan-2027 11:08:57 GMT; path=/; secure; SameSite=None
+Alt-Svc: h3=&quot;:443&quot;; ma=93600
+X-CDN-TraceID: 0.bfbc5668.1784718537.d9ccd3a
+Content-Length: 1
+Content-Encoding: br
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Site: none
+Accept-Language: en-US,en;q=0.9
+Sec-Mesh-Client-Arch: x86_64
+Sec-Mesh-Client-OS: Windows
+Sec-Mesh-Client-Edge-Version: 150.0.4078.83
+Sec-Mesh-Client-Edge-Channel: stable
+Host: www.bing.com
+X-Search-MsaV2Token: eyJhbGciOiJSU0EtT0FFUCIsImVuYyI6IkExMjhDQkMtSFMyNTYiLCJ4NXQiOiJycVpYaWRKRUxnUTB6TzNCcUtjU2lKNHBqa3MiLCJ6aXAiOiJERUYifQ.Lp7gcGdboWz3ofqQATi4Pu-NKVjXm2zxHeZhWrnvdP5h_ZfEZYFai1HSxeefu8tPpgr-uYJNYrtJQOYgm-Ipfr7whsNlEz8kl7Uj7KPv2P1jRUX1YlQphV7c6r1fphBA5lvWA4jxBojaki5QxzyWYK-8PPbUTQSSCmdnBqDZd7MTJ35B3oByMaMoZ6nkdtZqDuYOBn-RPuI3mBigZAV3VVZbTlAx64lgJkMg4rUuKLR8P5V4F7JUIPZ53payh5SdDp2MAIOl9WJD4zIKHnyIPxJN30nXCLDBkNjv2UdLNJyu9yXorPHtQmNCUPOUBg775fnBgym0kBflUDqS93vvqQ.UeNRNdsv2UDq3kJu7M6ZzQ.RgScTeo-ftwpnHgQskmHJt0dEQB7PgOU9izchVK1_Nugyj1FY-qVSn5PK3Phb3Kj0cAt_T0UMZez3kPfmcK5_e6yzWClZhfpg9HWO9je5-9tgDKp7BNN9c23RMgeNhIvxfsHAC-bZkASsAgG58vytCXDe_s010WtG2mnvJGfIu4PejuRXvmOa3Iu6BGFhcoSDi9ULuSFEXyAsiokGkRR3K3eQrwEZWb7LL-zwh8YKmr9C_v2mYObB68mXpkT-WZxVuMbYoKsDW5Ju59Hi7_CN1aMaQ8rPEvC_B1ravp3ROrb4pEAvE6LmWdiR8ZipJxhwgnGzRtKyII1ZeEguIuC0nu7zQfErYDXC8TIKNa3CTmuRB3UvtkqbxApFjFlcR8C3Cvi_amyfW4-iKulyC8ExONH-Oq_hx52DTgCXjiH-DyPNWGxD96PBH2C_gSxXaP5zhDFjji1Bcq1W4WcWnGpQZlW_JrHu7hQPDG6cEBcqiZMziqfgetF_fqJB12j_o_dc86_k7vuDdQZZzJ9RzhRERzmwoqdaN3ty97mvV-l8LJGd1odTUagfLA2KSm91vINsGWkxq_fPT7Dw3NmG5ZixTpQ8hf9Gsdso_yHkQTPmLYELtxubF0lMxEw-Pv8NVndrxQN_AJ0W-vjzqu-PAJ8-WOV6hWvKoR604cpdJFmcrtEyUnZWhwYZTp9BgEy4OYvBrwGL6eqIwVK6NWTM1CL-ADhaxQjm-PZIS8EYgBzvXIBukT4VrLGyIZyhsnsodVZljGMGZJEo_w0adE7xHyaZG3E9ODYu3T_evJ9B3JVJrTBhQ1EjEgOl8VNN4ard49Lwf0EcFTom4Z-Pstapo0DpskEKIKnQdX-im14fkwz5vNN6qbbBb_BBWKpz05aFqvbbzI_NTgh-K8tlWZ_fWQd5k_mcIplSvAZp-ZuKUC3p_FIyDe_L_Au-S28C9TC-R-X2D_VY410m6MJum_jFUk-PmzYN1qkAwNfuJog_pcN9A6SpP_f9HY4BXpeCfQ2UV17VVen928XPCfe_u3CkSfTv3OGplIxIniUzIFfb0jfEkru0O8JDWx7U-T9vmL6K6YbO_lYT3qxGyc8lcQr5w1RJApUWeQKv6_08Yr5VFrbUgnB_rmWaqHcZURC5HdJMh_UqbXFcSLvs4yfDXAEHAv4OiOq3CV4dNhYBNuTeQyGRbBuuWET97pbXjYzRzNg5oteJFoPjQbcbHEb8tLjyCVSHKIk9lY9AlMfHWs0HpYB22ksQjMnxjmfCYofKRCA0oXaK8pobxFq-czaoa1ex4MsDQM6oNM4XFXT48-UudaXfdOe4m033p9szF2f1Rz8LDXAPGm88Gcah_mB7oTVaZ5bloSxQxGSFlaGs59ZxIiUt9lnJjShbAurMzQ666emIQWXi4icGk098cdlPbdVtkvWoeNuwl2udcWUwZk7SKAskkuNBZtqU_fIzUnNbup_kZyWV4R2ShoRi9gq1k3cSBUDFA.tK8UfcVrark7jprOFvST4w
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+Sec-Mesh-Client-OS-Version: 10.0.19045
+Sec-Mesh-Client-WebView: 0
+Sec-Fetch-Dest: empty
+</requestHeader>
+  <responseData class="java.lang.String"></responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String">_EDGE_V=1; SRCHD=AF=B00032; SRCHUID=V=2&amp;GUID=599F480D51D244DFB54F115CA57D325D&amp;dmnchg=1; SRCHUSR=DOB=20260717&amp;DS=1&amp;POEX=W; ANON=A=2C5AF56DBDD432ADF11FD025FFFFFFFF; MUID=357775963B6266F9263A620F3A0667D0; MUIDB=357775963B6266F9263A620F3A0667D0; MUIDB=357775963B6266F9263A620F3A0667D0; _clck=1aexxnn%5E2%5Eg7u%5E0%5E2390; USRLOC=HS=1&amp;ELOC=LAT=10.989416122436523|LON=76.95989227294922|N=Coimbatore%2C%20Tamil%20Nadu|ELT=1|&amp;BID=MjYwNzIyMTMzODM5XzgyNDYzZjA3MTM1OTk0MGUxODAwZjAyOWZkYTY2NTdjNzRlNTFlZTEwNTIxMzg1NmM0MzVkNDM3NWRhZTE5NWQ=; __Host-XY=CfDJ8A8rLfEh4ZdMhJ19YNJ4FtTRLSTkZhKq98VpYAs1Kp-9Q0TheQjRb6IcxlruBubymVSDvUtW5-EphIt4ydNRnR3-dVRHJCjVHH8qkv_a3rFb14rZcnwEwrJHMh8QC0oOKVnTVvbENWkI4w--778hPphLTuJSWuTZ_0SwDsBzFlpY0PyrYuJpaNeoRdl_LcTL2i6RLDtajRN_4n1yDm1HB_ftEMC7uEwzJRUXQNAJtVh7oSWk98H08cy3_kCG9TZVfSuamj78B0_1bvyhbz-ZjYU; SRCHHPGUSR=SRCHLANG=en&amp;IG=17EC284F288547EE836ADBD8CACADC50&amp;PV=10.0.0&amp;HV=1784769989&amp;HVE=CfDJ8A8rLfEh4ZdMhJ19YNJ4FtQvgjXJ4OdSlMLdP5MBfcSVHcV6uI6vPLB5_U75SI1qPiMVxDoRuGOdo0G7FEVG5llk2899YiEtYrhrA_1UL0LqsFiuxpLRSJfp8e7Ww7pWEPVCjFkjy-fabJq6Vioyb7nq4PoDFt7eP4os3Nn-2veJlQDWBKEjghz0K-86clBncA&amp;PREFCOL=0&amp;BRW=S&amp;BRH=S&amp;CW=980&amp;CH=616&amp;SCW=965&amp;SCH=786&amp;DPR=1.0&amp;UTC=-720&amp;P=CfDJ8A8rLfEh4ZdMhJ19YNJ4FtSGaLYSV3VeiwSROgJEyI43V5yx-zhcLsn12j9EgXnL8e6WrUEE9UG0oDP-KfAhUMe5cSviIZEofBgXQt_JH5unMf0_tO9F8vlBjF0JiAMtIuU7KcpxDJk8kmTg8kCpJmHCbhDUayVLpAmmsN7IxVMNvCAffKtcPGq9bH92X9dcmQ1&amp;EXLTT=4&amp;PRVCW=980&amp;PRVCH=616&amp;B=0&amp;AV=14&amp;ADV=14&amp;RB=0&amp;MB=0; _RwBf=r=0&amp;ilt=2&amp;ihpd=0&amp;ispd=2&amp;rc=6&amp;rb=6&amp;rg=0&amp;pc=6&amp;mtu=0&amp;rbb=0.0&amp;clo=0&amp;v=2&amp;l=2026-07-22T07:00:00.0000000Z&amp;lft=0001-01-01T00:00:00.0000000&amp;aof=0&amp;ard=0001-01-01T00:00:00.0000000&amp;rwdbt=-62135539200&amp;rwflt=-62135539200&amp;rwaul2=0&amp;g=newLevel1&amp;o=0&amp;p=MSAAUTOENROLL&amp;c=MR000T&amp;t=5433&amp;s=2025-05-28T13:29:44.6536755+00:00&amp;ts=2026-07-22T07:55:56.2380344+00:00&amp;rwred=0&amp;wls=2&amp;wlb=0&amp;wle=0&amp;ccp=2&amp;cpt=0&amp;lka=0&amp;lkt=0&amp;aad=0&amp;TH=&amp;cid=9&amp;gb=2025w24_u&amp;mta=0&amp;e=dRhq9SH-9i65MdtSshn4KiKkKql2dsFtY17uCscyMSMcgVwNKNGtIuXBK7FuFBw00r9MxqoZU-6KrGly3TIhyA&amp;A=; _EDGE_S=SID=27A912A8032965B333640536028F64BF; WLS=C=00000000-0000-0000-6199-085846ca2169&amp;N=Pradeep+Maluu; _SS=SID=27A912A8032965B333640536028F64BF; .MSA.Auth=CfDJ8A8rLfEh4ZdMhJ19YNJ4FtTWIFPTYWVLSSLncxyiU6KqjkNm8Hjuw5bnoj_pOKl4tkBNVwVlHCQsQPcfHmOyYvF77RsP6n3mgC2mVQcpwg09acnbZz3mDjkVVcq6-bv42M3WkC7vk-DLIloQq1PdeSFJ9aFs6wHYgSoeZcgXwGRZde9Ouba27VPN7w8DJfoP1jfq71Q9RejJmnjpovyRzl3qdYD9x29JURHy-bVzTk9gq49HyKag2CQOjxSnovrXSkR_YJTFiwN7oy24n7ZZaLmBD_2uBP7Z0WJ5MkkwflMCQ9m9kI2mA62UXgrEizXYLp5umCYYEniRR2ubbpPqfmelkdYV2jt6WT86SkVQtGRCWBMY1EdGHRR7Uvg5ptJPv5UqwLTm0279r_IqdL6U02Mnm1d2tOSb_Dgj78JblWK0; _U=1xEMqV6iI9IpnT5V8siVSEY8cP8lcJI7qcXC2DlTbxU6PUw_zvioLGpTymZXTW7-ZZCqScTLtmuYJ0_dp7apEzYgW_ZHxR7g6Q_Vekeu3UjczaHUzFWrsH4OcX82CQdID7HtjYpn9hBwTFDN2K6I4O6N8OnzYjXAqrhktLd1FkIcrX74lzIQJrS2Y680KD1q6AyJkmg0JImeF44mecMlqhtonqIkjIwwK2cj0bmDJFXU</cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://www.bing.com/fd/auth/signin/v2?action=header</java.net.URL>
+</httpSample>
+<httpSample t="548" it="0" lt="548" ct="407" ts="1784781586857" s="true" lb="/identity/api/v3/msa-27" rc="200" rm="OK" tn="" dt="text" de="" by="3662" sby="2094" sc="1" ec="0" ng="0" na="0" hn="DESKTOP-FUGQNF4">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 OK
+Cache-Control: max-age=0, no-cache, no-store, must-revalidate
+Content-Length: 3067
+Content-Type: application/json
+X-FALCON-REF: Ref A: E45173F0616641A2ABE0785E1CC5B4C3 Ref B: SC-KORS-4ONYK_AKS-GEN10-18679786-VMSS00000D_FABRICROUTER-AZUREGLOBALPRIVATE-7B6F57BCF4-TZ6DV Ref C: 2026-07-22T11:09:10Z
+X-Falcon-RouterStatusCode: SuccessfullyForwarded (200)
+X-Content-Type-Options: nosniff
+X-Cache: CONFIG_NOCACHE
+X-MSEdge-Ref: Ref A: E45173F0616641A2ABE0785E1CC5B4C3 Ref B: MAA211070113040 Ref C: 2026-07-22T11:09:10Z
+Date: Wed, 22 Jul 2026 11:09:10 GMT
+Connection: close
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Storage-Access: active
+Sec-Fetch-Site: none
+Accept-Language: en-US,en;q=0.9
+Sec-Mesh-Client-Arch: x86_64
+Sec-Mesh-Client-OS: Windows
+Sec-Mesh-Client-Edge-Version: 150.0.4078.83
+Sec-Mesh-Client-Edge-Channel: stable
+Host: edge.microsoft.com
+Content-Type: application/json
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+Sec-Mesh-Client-OS-Version: 10.0.19045
+Sec-Mesh-Client-WebView: 0
+Sec-Fetch-Dest: empty
+Content-Length: 1045
+</requestHeader>
+  <responseData class="java.lang.String">{&quot;ttl&quot;:3600,&quot;clients&quot;:[{&quot;name&quot;:&quot;Bing&quot;,&quot;types&quot;:[&quot;msa&quot;],&quot;group&quot;:&quot;default&quot;,&quot;hosts&quot;:[&quot;www.bing.com&quot;],&quot;tokens&quot;:{&quot;root&quot;:{&quot;clientId&quot;:&quot;82864fa0-ed49-4711-8395-a0e6003dca1f&quot;,&quot;scopes&quot;:&quot;077c9b95-2f57-4442-8872-134fcc08fcb3/Bing.MSA.Default&quot;,&quot;useMsaV2Api&quot;:true}},&quot;loginActions&quot;:{&quot;networkRequests&quot;:[{&quot;url&quot;:&quot;https://www.bing.com/fd/auth/signin/v2?action=header&quot;,&quot;method&quot;:&quot;GET&quot;,&quot;headers&quot;:{&quot;X-Search-MsaV2Token&quot;:&quot;${root}&quot;}}]},&quot;logoutActions&quot;:{&quot;networkRequests&quot;:[{&quot;url&quot;:&quot;https://www.bing.com/logoutgif.asp&quot;,&quot;method&quot;:&quot;GET&quot;}]},&quot;watch&quot;:[{&quot;trigger&quot;:&quot;cookie&quot;,&quot;host&quot;:&quot;www.bing.com&quot;,&quot;name&quot;:&quot;_U&quot;,&quot;value&quot;:&quot;&quot;,&quot;action&quot;:&quot;logout&quot;}]},{&quot;name&quot;:&quot;MSN&quot;,&quot;types&quot;:[&quot;msa&quot;],&quot;group&quot;:&quot;default&quot;,&quot;hosts&quot;:[&quot;localhost.msn.com&quot;,&quot;ntp.msn.com&quot;,&quot;www.msn.com&quot;,&quot;ntp.msn.cn&quot;],&quot;tokens&quot;:{&quot;msn&quot;:{&quot;clientId&quot;:&quot;f3222e55-ab35-49de-81f3-88a3be08cf77&quot;,&quot;scopes&quot;:&quot;service::www.msn.com::mbi_ssl&quot;}},&quot;loginActions&quot;:{&quot;cookies&quot;:{&quot;add&quot;:[{&quot;url&quot;:&quot;https://www.msn.com/&quot;,&quot;line&quot;:&quot;lt=${msn}; domain=msn.com; path=/; max-age=2592000; secure; samesite=none&quot;}]}},&quot;logoutActions&quot;:{&quot;networkRequests&quot;:[{&quot;url&quot;:&quot;https://api.msn.com/auth/cookie/EdgeProfile?apikey=0QfOX3Vn51YCzitbLaRkTTBadtWpgTN8NZLW0C1SEM&amp;ocid=edge&quot;,&quot;method&quot;:&quot;DELETE&quot;}],&quot;cookies&quot;:{&quot;add&quot;:[{&quot;url&quot;:&quot;https://www.msn.com/&quot;,&quot;line&quot;:&quot;lt=; domain=msn.com; path=/; expires=Thu, 23 Jan 1970 00:00:01 GMT; secure; samesite=none&quot;}]}}},{&quot;name&quot;:&quot;MSNV2_CN&quot;,&quot;types&quot;:[&quot;msa&quot;],&quot;group&quot;:&quot;default&quot;,&quot;hosts&quot;:[],&quot;tokens&quot;:{&quot;oneservice&quot;:{&quot;clientId&quot;:&quot;d7b530a4-7680-4c23-a8bf-c52c121d2e87&quot;,&quot;resource&quot;:&quot;https://oneservice.microsoft.com/OneService.Read&quot;,&quot;useMsaV2Api&quot;:true}},&quot;loginActions&quot;:{&quot;cookies&quot;:{&quot;add&quot;:[{&quot;url&quot;:&quot;https://www.msn.cn/&quot;,&quot;line&quot;:&quot;elt=%7B%22access_token%22%3A%22${oneservice}%22%2C%22account_type%22%3A%22MSA%22%2C%22login_hint%22%3A%22${oneservice.login_hint}%22%2C%22e%22%3A%22${oneservice.email_hash}%22%7D; domain=msn.cn; path=/; secure; samesite=none&quot;}]}},&quot;logoutActions&quot;:{&quot;networkRequests&quot;:[{&quot;url&quot;:&quot;https://api.msn.com/auth/cookie/EdgeProfile?apikey=0QfOX3Vn51YCzitbLaRkTTBadtWpgTN8NZLW0C1SEM&amp;ocid=edge&quot;,&quot;method&quot;:&quot;DELETE&quot;}],&quot;cookies&quot;:{&quot;add&quot;:[{&quot;url&quot;:&quot;https://www.msn.cn/&quot;,&quot;line&quot;:&quot;elt=; domain=msn.cn; path=/; secure; expires=Thu, 23 Jan 1970 00:00:01 GMT; samesite=none&quot;}]}},&quot;filter&quot;:{&quot;country&quot;:[&quot;CN&quot;],&quot;version&quot;:{&quot;min&quot;:&quot;125.0.2535.0&quot;}}},{&quot;name&quot;:&quot;MSNV2&quot;,&quot;types&quot;:[&quot;msa&quot;],&quot;group&quot;:&quot;default&quot;,&quot;hosts&quot;:[],&quot;tokens&quot;:{&quot;oneservice&quot;:{&quot;clientId&quot;:&quot;d7b530a4-7680-4c23-a8bf-c52c121d2e87&quot;,&quot;resource&quot;:&quot;https://oneservice.microsoft.com/OneService.Read&quot;,&quot;useMsaV2Api&quot;:true}},&quot;loginActions&quot;:{&quot;cookies&quot;:{&quot;add&quot;:[{&quot;url&quot;:&quot;https://www.msn.com/&quot;,&quot;line&quot;:&quot;elt=%7B%22access_token%22%3A%22${oneservice}%22%2C%22account_type%22%3A%22MSA%22%2C%22login_hint%22%3A%22${oneservice.login_hint}%22%2C%22e%22%3A%22${oneservice.email_hash}%22%7D; domain=msn.com; path=/; max-age=604800; secure; samesite=none&quot;}]}},&quot;logoutActions&quot;:{&quot;networkRequests&quot;:[{&quot;url&quot;:&quot;https://api.msn.com/auth/cookie/EdgeProfile?apikey=0QfOX3Vn51YCzitbLaRkTTBadtWpgTN8NZLW0C1SEM&amp;ocid=edge&quot;,&quot;method&quot;:&quot;DELETE&quot;}],&quot;cookies&quot;:{&quot;add&quot;:[{&quot;url&quot;:&quot;https://www.msn.com/&quot;,&quot;line&quot;:&quot;elt=; domain=msn.com; path=/; secure; expires=Thu, 23 Jan 1970 00:00:01 GMT; samesite=none&quot;}]}}}]}</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String">display-culture=en-US; MC1=GUID=45ea15bb5df842a99d7edc92cfab54ba&amp;HASH=45ea&amp;LV=202607&amp;V=4&amp;LU=1784363781900; __gads=ID=5ff2cd85404e3cbc:T=1784707021:RT=1784707021:S=ALNI_MZDLEiW1LIcD-rde7bmBYgiGq1HiA; __gpi=UID=000014d210e6c0ee:T=1784707021:RT=1784707021:S=ALNI_MYm4AqPyn9qHJN4i9CRZBKtpuiDVQ; __eoi=ID=40dcdef9afcee59e:T=1784707021:RT=1784707021:S=AA-AfjbQ6cz76ykesFdnV7wsvYkc</cookies>
+  <method class="java.lang.String">POST</method>
+  <queryString class="java.lang.String">{&quot;disable_features&quot;:&quot;350d8d88,6231a2c,a7ebb679,f40dd80c,9016c43c,6549d0d9,d6e86f8e,f77be41b,c883a9e1,d20037d8,fbbe90c8,84e76b2b,e6cb651f,9b42372&quot;,&quot;enable_features&quot;:&quot;982d40a7,5937c249,c532719a,422c613a,61da859c,4d360602,8e025f7a,36e08b64,68756f44,94fd730b,4dba0481,97f2a1,49bb88f2,8beffa8c,679d1a6b,5920a7a,96986692,ca3e150a,5c04a507,67ed34ba,dd6aeae9,ddfd6cd3,d8475dc5,f93d1392,e28e66a,fa02242b,27e96171,f22e8def,82ba5025,59b2acdd,9df1b21b,ee12f998,95c9e3e8,75b1b341,40781148,5649efc3,e5dfa3e1,3b060bb,f6e73e9,1009bf4a,1207cc22,3891021f,2373949a,e2bc8776,55a5f854,21714a50,9e8c649c,1cb7bd90,fbee8c48,723e8d09,6ed7bcf6,e28a1926,f8f430d4,d2279a12,c44ef1ed,ace2c02,62fd93b7,f44e49cb,866d5317,1c10837e,2fe969f,c1a41ff,951654f3,8160b990,de6be500,d3dcbbe5,902b12ef,bab9ed83,4da78b64,e02966fa,86b5a241,e1afc98,e57a4904,1ccbc1c,308f476c,e86d3d08,b05c236d,126803bb,8f5ff88b,8cc8dcf4,766eb917,4eb068e,8e10e82a,b905a3b3,3e1e1ad1,3061cce0,75b4dbd6,57df5455,52006c6,e6245753,ea1da90a,48885bc6,25485ab7,e3ce9af1,8c6c76e5&quot;,&quot;filter&quot;:{&quot;version&quot;:&quot;150.0.4078.83&quot;}}</queryString>
+  <java.net.URL>https://edge.microsoft.com/identity/api/v3/msa</java.net.URL>
+</httpSample>
+<httpSample t="733" it="0" lt="733" ct="458" ts="1784781587461" s="true" lb="/fd/auth/signin/v2-28" rc="200" rm="OK" tn="" dt="text" de="" by="3090" sby="5405" sc="1" ec="0" ng="0" na="0" hn="DESKTOP-FUGQNF4">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 OK
+Content-Type: text/html
+Cache-Control: no-cache,no-store
+Expires: Thu, 01 Jan 1970 00:00:00 GMT
+Pragma: no-cache
+Vary: Accept-Encoding
+X-EventID: 6a60a4d718bf45228cebe5df4f14bcee
+UserAgentReductionOptOut: A7kgTC5xdZ2WIVGZEfb1hUoNuvjzOZX3VIV/BA6C18kQOOF50Q0D3oWoAm49k3BQImkujKILc7JmPysWk3CSjwUAAACMeyJvcmlnaW4iOiJodHRwczovL3d3dy5iaW5nLmNvbTo0NDMiLCJmZWF0dXJlIjoiU2VuZEZ1bGxVc2VyQWdlbnRBZnRlclJlZHVjdGlvbiIsImV4cGlyeSI6MTY4NDg4NjM5OSwiaXNTdWJkb21haW4iOnRydWUsImlzVGhpcmRQYXJ0eSI6dHJ1ZX0=
+Permissions-Policy: unload=()
+Content-Security-Policy: script-src https: &apos;strict-dynamic&apos; &apos;report-sample&apos; &apos;wasm-unsafe-eval&apos; &apos;nonce-vQs1xPkYEZsr8bO9lf7qBo17mP9DvX/a4pfF1qd3xNg=&apos;; base-uri &apos;self&apos;;report-to csp-endpoint
+Report-To: {&quot;group&quot;:&quot;csp-endpoint&quot;,&quot;max_age&quot;:86400,&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https://aefd.nelreports.net/api/report?cat=bingcsp&quot;}]}
+P3P: CP=&quot;NON UNI COM NAV STA LOC CURa DEVa PSAa PSDa OUR IND&quot;
+Date: Wed, 22 Jul 2026 11:09:11 GMT
+Connection: close
+Set-Cookie: .MSA.Auth=CfDJ8A8rLfEh4ZdMhJ19YNJ4FtS7rYxrgn6wnl9gD5b_JgKwGj_MhX_vEgZMvvjDqsbxNOe61rvp-UBtwu7PAjUOBqspgYcPJiuFCwEetFzQlstgu2yflydH-NfX83Ug6PUKxbJsff4ZHdp7Fb8mbCGwZIYbHDBF-aLvsmefcFYqj3-1tSiVImaOnB0-p-5F_LMXjlcNj0q_l9pF3kkNPE-wtIwEkWVJBPHJLjMfBA8yRmdG7ffOgM-Lr4yuZxpp8Qz0MmlGwWsG7SfwB50p2zkOFCcCkNG3MTA5dx9hKtD2yVNjL3aUs0Sc2d8VMgKhqxStJrZW_7nfGvFgM4M5h5a9ZoBa6Zm5OHf4beOPQLYLsIqozW0eeQH43Uc96xllMv_27J6TyP3nqEbqMd3nAXo8uQ4Yr01_2Z0QcMa2NNea7ytj; expires=Thu, 23 Jul 2026 11:09:11 GMT; max-age=86400; domain=.bing.com; path=/; secure; samesite=lax; httponly
+Set-Cookie: MUIDB=357775963B6266F9263A620F3A0667D0; expires=Mon, 16-Aug-2027 11:09:11 GMT; path=/; HttpOnly
+Set-Cookie: WLS=C=00000000-0000-0000-6199-085846ca2169&amp;N=Pradeep+Maluu; domain=.bing.com; path=/; secure; SameSite=None
+Set-Cookie: SRCHHPGUSR=SRCHLANG=en&amp;IG=17EC284F288547EE836ADBD8CACADC50&amp;PV=10.0.0&amp;HV=1784769989&amp;HVE=CfDJ8A8rLfEh4ZdMhJ19YNJ4FtQvgjXJ4OdSlMLdP5MBfcSVHcV6uI6vPLB5_U75SI1qPiMVxDoRuGOdo0G7FEVG5llk2899YiEtYrhrA_1UL0LqsFiuxpLRSJfp8e7Ww7pWEPVCjFkjy-fabJq6Vioyb7nq4PoDFt7eP4os3Nn-2veJlQDWBKEjghz0K-86clBncA&amp;PREFCOL=0&amp;BRW=S&amp;BRH=S&amp;CW=980&amp;CH=616&amp;SCW=965&amp;SCH=786&amp;DPR=1.0&amp;UTC=-720&amp;P=CfDJ8A8rLfEh4ZdMhJ19YNJ4FtSGaLYSV3VeiwSROgJEyI43V5yx-zhcLsn12j9EgXnL8e6WrUEE9UG0oDP-KfAhUMe5cSviIZEofBgXQt_JH5unMf0_tO9F8vlBjF0JiAMtIuU7KcpxDJk8kmTg8kCpJmHCbhDUayVLpAmmsN7IxVMNvCAffKtcPGq9bH92X9dcmQ1&amp;EXLTT=4&amp;PRVCW=980&amp;PRVCH=616&amp;B=0&amp;AV=14&amp;ADV=14&amp;RB=0&amp;MB=0; domain=.bing.com; expires=Sat, 22-Jul-2028 11:09:11 GMT; path=/; secure; SameSite=None
+Set-Cookie: _U=15qDtnM-i0m9Om07B7SNEwxg4xKxTF5EYiXOfS_eZjRWzmCs36ChnfGxFForh3bEbspX5Og9Ug8paTZ3gN7UsBA-HR1G_bEbElOrcyLdEjhRtkt3_pt580Gwegj_Q3cYJjEEIKy7qGiZjFULBdvYCq_lgV2XoOtJRhySFJTPtLTQZIlmYCWKwCv_6-b4xsrIVOXanrEwiH2fxPAGM1cShRE2SYv_Z8Z3xHC69f_6u7kI; domain=.bing.com; expires=Wed, 05-Aug-2026 11:09:11 GMT; path=/; secure; SameSite=None
+Set-Cookie: ANON=A=2C5AF56DBDD432ADF11FD025FFFFFFFF; domain=.bing.com; expires=Fri, 22-Jan-2027 11:09:11 GMT; path=/; secure; SameSite=None
+Alt-Svc: h3=&quot;:443&quot;; ma=93600
+X-CDN-TraceID: 0.8ebc5668.1784718551.8f3be16
+Content-Length: 1
+Content-Encoding: br
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Site: none
+Accept-Language: en-US,en;q=0.9
+Sec-Mesh-Client-Arch: x86_64
+Sec-Mesh-Client-OS: Windows
+Sec-Mesh-Client-Edge-Version: 150.0.4078.83
+Sec-Mesh-Client-Edge-Channel: stable
+Host: www.bing.com
+X-Search-MsaV2Token: eyJhbGciOiJSU0EtT0FFUCIsImVuYyI6IkExMjhDQkMtSFMyNTYiLCJ4NXQiOiJycVpYaWRKRUxnUTB6TzNCcUtjU2lKNHBqa3MiLCJ6aXAiOiJERUYifQ.Lp7gcGdboWz3ofqQATi4Pu-NKVjXm2zxHeZhWrnvdP5h_ZfEZYFai1HSxeefu8tPpgr-uYJNYrtJQOYgm-Ipfr7whsNlEz8kl7Uj7KPv2P1jRUX1YlQphV7c6r1fphBA5lvWA4jxBojaki5QxzyWYK-8PPbUTQSSCmdnBqDZd7MTJ35B3oByMaMoZ6nkdtZqDuYOBn-RPuI3mBigZAV3VVZbTlAx64lgJkMg4rUuKLR8P5V4F7JUIPZ53payh5SdDp2MAIOl9WJD4zIKHnyIPxJN30nXCLDBkNjv2UdLNJyu9yXorPHtQmNCUPOUBg775fnBgym0kBflUDqS93vvqQ.UeNRNdsv2UDq3kJu7M6ZzQ.RgScTeo-ftwpnHgQskmHJt0dEQB7PgOU9izchVK1_Nugyj1FY-qVSn5PK3Phb3Kj0cAt_T0UMZez3kPfmcK5_e6yzWClZhfpg9HWO9je5-9tgDKp7BNN9c23RMgeNhIvxfsHAC-bZkASsAgG58vytCXDe_s010WtG2mnvJGfIu4PejuRXvmOa3Iu6BGFhcoSDi9ULuSFEXyAsiokGkRR3K3eQrwEZWb7LL-zwh8YKmr9C_v2mYObB68mXpkT-WZxVuMbYoKsDW5Ju59Hi7_CN1aMaQ8rPEvC_B1ravp3ROrb4pEAvE6LmWdiR8ZipJxhwgnGzRtKyII1ZeEguIuC0nu7zQfErYDXC8TIKNa3CTmuRB3UvtkqbxApFjFlcR8C3Cvi_amyfW4-iKulyC8ExONH-Oq_hx52DTgCXjiH-DyPNWGxD96PBH2C_gSxXaP5zhDFjji1Bcq1W4WcWnGpQZlW_JrHu7hQPDG6cEBcqiZMziqfgetF_fqJB12j_o_dc86_k7vuDdQZZzJ9RzhRERzmwoqdaN3ty97mvV-l8LJGd1odTUagfLA2KSm91vINsGWkxq_fPT7Dw3NmG5ZixTpQ8hf9Gsdso_yHkQTPmLYELtxubF0lMxEw-Pv8NVndrxQN_AJ0W-vjzqu-PAJ8-WOV6hWvKoR604cpdJFmcrtEyUnZWhwYZTp9BgEy4OYvBrwGL6eqIwVK6NWTM1CL-ADhaxQjm-PZIS8EYgBzvXIBukT4VrLGyIZyhsnsodVZljGMGZJEo_w0adE7xHyaZG3E9ODYu3T_evJ9B3JVJrTBhQ1EjEgOl8VNN4ard49Lwf0EcFTom4Z-Pstapo0DpskEKIKnQdX-im14fkwz5vNN6qbbBb_BBWKpz05aFqvbbzI_NTgh-K8tlWZ_fWQd5k_mcIplSvAZp-ZuKUC3p_FIyDe_L_Au-S28C9TC-R-X2D_VY410m6MJum_jFUk-PmzYN1qkAwNfuJog_pcN9A6SpP_f9HY4BXpeCfQ2UV17VVen928XPCfe_u3CkSfTv3OGplIxIniUzIFfb0jfEkru0O8JDWx7U-T9vmL6K6YbO_lYT3qxGyc8lcQr5w1RJApUWeQKv6_08Yr5VFrbUgnB_rmWaqHcZURC5HdJMh_UqbXFcSLvs4yfDXAEHAv4OiOq3CV4dNhYBNuTeQyGRbBuuWET97pbXjYzRzNg5oteJFoPjQbcbHEb8tLjyCVSHKIk9lY9AlMfHWs0HpYB22ksQjMnxjmfCYofKRCA0oXaK8pobxFq-czaoa1ex4MsDQM6oNM4XFXT48-UudaXfdOe4m033p9szF2f1Rz8LDXAPGm88Gcah_mB7oTVaZ5bloSxQxGSFlaGs59ZxIiUt9lnJjShbAurMzQ666emIQWXi4icGk098cdlPbdVtkvWoeNuwl2udcWUwZk7SKAskkuNBZtqU_fIzUnNbup_kZyWV4R2ShoRi9gq1k3cSBUDFA.tK8UfcVrark7jprOFvST4w
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+Sec-Mesh-Client-OS-Version: 10.0.19045
+Sec-Mesh-Client-WebView: 0
+Sec-Fetch-Dest: empty
+</requestHeader>
+  <responseData class="java.lang.String"></responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String">_EDGE_V=1; SRCHD=AF=B00032; SRCHUID=V=2&amp;GUID=599F480D51D244DFB54F115CA57D325D&amp;dmnchg=1; SRCHUSR=DOB=20260717&amp;DS=1&amp;POEX=W; ANON=A=2C5AF56DBDD432ADF11FD025FFFFFFFF; MUID=357775963B6266F9263A620F3A0667D0; MUIDB=357775963B6266F9263A620F3A0667D0; MUIDB=357775963B6266F9263A620F3A0667D0; _clck=1aexxnn%5E2%5Eg7u%5E0%5E2390; USRLOC=HS=1&amp;ELOC=LAT=10.989416122436523|LON=76.95989227294922|N=Coimbatore%2C%20Tamil%20Nadu|ELT=1|&amp;BID=MjYwNzIyMTMzODM5XzgyNDYzZjA3MTM1OTk0MGUxODAwZjAyOWZkYTY2NTdjNzRlNTFlZTEwNTIxMzg1NmM0MzVkNDM3NWRhZTE5NWQ=; __Host-XY=CfDJ8A8rLfEh4ZdMhJ19YNJ4FtTRLSTkZhKq98VpYAs1Kp-9Q0TheQjRb6IcxlruBubymVSDvUtW5-EphIt4ydNRnR3-dVRHJCjVHH8qkv_a3rFb14rZcnwEwrJHMh8QC0oOKVnTVvbENWkI4w--778hPphLTuJSWuTZ_0SwDsBzFlpY0PyrYuJpaNeoRdl_LcTL2i6RLDtajRN_4n1yDm1HB_ftEMC7uEwzJRUXQNAJtVh7oSWk98H08cy3_kCG9TZVfSuamj78B0_1bvyhbz-ZjYU; SRCHHPGUSR=SRCHLANG=en&amp;IG=17EC284F288547EE836ADBD8CACADC50&amp;PV=10.0.0&amp;HV=1784769989&amp;HVE=CfDJ8A8rLfEh4ZdMhJ19YNJ4FtQvgjXJ4OdSlMLdP5MBfcSVHcV6uI6vPLB5_U75SI1qPiMVxDoRuGOdo0G7FEVG5llk2899YiEtYrhrA_1UL0LqsFiuxpLRSJfp8e7Ww7pWEPVCjFkjy-fabJq6Vioyb7nq4PoDFt7eP4os3Nn-2veJlQDWBKEjghz0K-86clBncA&amp;PREFCOL=0&amp;BRW=S&amp;BRH=S&amp;CW=980&amp;CH=616&amp;SCW=965&amp;SCH=786&amp;DPR=1.0&amp;UTC=-720&amp;P=CfDJ8A8rLfEh4ZdMhJ19YNJ4FtSGaLYSV3VeiwSROgJEyI43V5yx-zhcLsn12j9EgXnL8e6WrUEE9UG0oDP-KfAhUMe5cSviIZEofBgXQt_JH5unMf0_tO9F8vlBjF0JiAMtIuU7KcpxDJk8kmTg8kCpJmHCbhDUayVLpAmmsN7IxVMNvCAffKtcPGq9bH92X9dcmQ1&amp;EXLTT=4&amp;PRVCW=980&amp;PRVCH=616&amp;B=0&amp;AV=14&amp;ADV=14&amp;RB=0&amp;MB=0; _RwBf=r=0&amp;ilt=2&amp;ihpd=0&amp;ispd=2&amp;rc=6&amp;rb=6&amp;rg=0&amp;pc=6&amp;mtu=0&amp;rbb=0.0&amp;clo=0&amp;v=2&amp;l=2026-07-22T07:00:00.0000000Z&amp;lft=0001-01-01T00:00:00.0000000&amp;aof=0&amp;ard=0001-01-01T00:00:00.0000000&amp;rwdbt=-62135539200&amp;rwflt=-62135539200&amp;rwaul2=0&amp;g=newLevel1&amp;o=0&amp;p=MSAAUTOENROLL&amp;c=MR000T&amp;t=5433&amp;s=2025-05-28T13:29:44.6536755+00:00&amp;ts=2026-07-22T07:55:56.2380344+00:00&amp;rwred=0&amp;wls=2&amp;wlb=0&amp;wle=0&amp;ccp=2&amp;cpt=0&amp;lka=0&amp;lkt=0&amp;aad=0&amp;TH=&amp;cid=9&amp;gb=2025w24_u&amp;mta=0&amp;e=dRhq9SH-9i65MdtSshn4KiKkKql2dsFtY17uCscyMSMcgVwNKNGtIuXBK7FuFBw00r9MxqoZU-6KrGly3TIhyA&amp;A=; _EDGE_S=SID=27A912A8032965B333640536028F64BF; WLS=C=00000000-0000-0000-6199-085846ca2169&amp;N=Pradeep+Maluu; _SS=SID=27A912A8032965B333640536028F64BF; .MSA.Auth=CfDJ8A8rLfEh4ZdMhJ19YNJ4FtSHBBYN1oAB59EyXDd8rIl3C7PaxXuLumiAjOoau6kEUJoou0Krzk5C6S-xSSliKbdBlyr4TUsxJyfh-VvrLTUiXniqNS0d90Lw0FBJxlaMMSWPToqPCVXYmpgP6uIeJm5ROfiQYv5ndmWRKCc99pFEycQ4u8v4gfsIW4o7vazIJ5rg4TpXXNnrcJNH_3F9w0K2XBYz4G15AXU-rllx1vCjPkw00_J3TiqyEhZZGJ8Y4woLUe87iwn-cDo4YWlay2CMxKGF4OKBCibjbLUglqBrQMdzQGqzAXJV_cYeWPk_OiCBUO87fg0N4LZ6wQ1ms1wSRV4J7G0EpIR_DQDpW3dFVbNGascb9iu1MyvBNTlArt6bS3tXLhSJNYvbx4z1LQMDp1MsU3XbIvQfd6jxKdMc; _U=19fLZxmAox0t19NOlh3X625nJBuIKFwLXBvs7IM5E5uXO-41PjPJoXqzqI1AuJ1tHzg25pAfj9tSKOHrpadXN08CCzPDWFcS_rcRCEinHooTveonsnmP-wbslQNLon_FPO8Q5ZecGVXPuNI5mQwTLbfmSfqdaIErPpM2Rw1Ns9vv3uphxn1LpGApx583T_UCp2pHGcCC_XXAkOPhL-Gx5u3W8fXo83t4WEXNGEH2Plj8</cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://www.bing.com/fd/auth/signin/v2?action=header</java.net.URL>
+</httpSample>
+<httpSample t="1873" it="0" lt="1872" ct="1556" ts="1784781590112" s="true" lb="/actions/Catalog.action-29" rc="200" rm="" tn="" dt="text" de="UTF-8" by="4060" sby="840" sc="1" ec="0" ng="0" na="0" hn="DESKTOP-FUGQNF4">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 
+Date: Wed, 22 Jul 2026 11:09:15 GMT
+Content-Type: text/html;charset=UTF-8
+Content-Length: 3828
+Connection: close
+Content-Language: en-US
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: navigate
+Referer: https://petstore.octoperf.com/actions/Catalog.action
+Sec-Fetch-Site: same-origin
+Accept-Language: en-US,en;q=0.9
+Sec-Fetch-User: ?1
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-ch-ua: &quot;Not;A=Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;150&quot;, &quot;Google Chrome&quot;;v=&quot;150&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: petstore.octoperf.com
+Upgrade-Insecure-Requests: 1
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Fetch-Dest: document
+</requestHeader>
+  <responseData class="java.lang.String">
+
+
+
+
+
+
+&lt;!DOCTYPE html PUBLIC &quot;-//W3C//DTD XHTML 1.0 Transitional//EN&quot;
+&quot;http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd&quot;&gt;
+
+&lt;html xmlns=&quot;http://www.w3.org/1999/xhtml&quot;&gt;
+
+&lt;head&gt;
+&lt;link rel=&quot;StyleSheet&quot; href=&quot;../css/jpetstore.css&quot; type=&quot;text/css&quot;
+	media=&quot;screen&quot; /&gt;
+
+&lt;meta name=&quot;generator&quot;
+	content=&quot;HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org&quot; /&gt;
+&lt;title&gt;JPetStore Demo&lt;/title&gt;
+&lt;meta content=&quot;text/html; charset=windows-1252&quot;
+	http-equiv=&quot;Content-Type&quot; /&gt;
+&lt;meta http-equiv=&quot;Cache-Control&quot; content=&quot;max-age=0&quot; /&gt;
+&lt;meta http-equiv=&quot;Cache-Control&quot; content=&quot;no-cache&quot; /&gt;
+&lt;meta http-equiv=&quot;expires&quot; content=&quot;0&quot; /&gt;
+&lt;meta http-equiv=&quot;Expires&quot; content=&quot;Tue, 01 Jan 1980 1:00:00 GMT&quot; /&gt;
+&lt;meta http-equiv=&quot;Pragma&quot; content=&quot;no-cache&quot; /&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+&lt;div id=&quot;Header&quot;&gt;
+
+&lt;div id=&quot;Logo&quot;&gt;
+&lt;div id=&quot;LogoContent&quot;&gt;
+&amp;nbsp;
+&lt;a href=&quot;/actions/Catalog.action&quot;&gt;&lt;img src=&quot;../images/logo-topbar.svg&quot; /&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Menu&quot;&gt;
+&lt;div id=&quot;MenuContent&quot;&gt;&lt;a href=&quot;/actions/Cart.action?viewCart=&quot;&gt;&lt;img align=&quot;middle&quot; name=&quot;img_cart&quot; src=&quot;../images/cart.gif&quot; /&gt;&lt;/a&gt; &lt;img align=&quot;middle&quot; src=&quot;../images/separator.gif&quot; /&gt;  
+	
+ 
+	
+		&lt;a href=&quot;/actions/Account.action?signoff=&quot;&gt;Sign Out&lt;/a&gt;
+		&lt;img align=&quot;middle&quot; src=&quot;../images/separator.gif&quot; /&gt;
+		&lt;a href=&quot;/actions/Account.action?editAccountForm=&quot;&gt;My Account&lt;/a&gt;
+	
+ &lt;img align=&quot;middle&quot; src=&quot;../images/separator.gif&quot; /&gt; &lt;a
+	href=&quot;../help.html&quot;&gt;?&lt;/a&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Search&quot;&gt;
+&lt;div id=&quot;SearchContent&quot;&gt;&lt;form method=&quot;post&quot; action=&quot;/actions/Catalog.action&quot;&gt;
+	&lt;input size=&quot;14&quot; name=&quot;keyword&quot; type=&quot;text&quot; /&gt;
+	&lt;input name=&quot;searchProducts&quot; type=&quot;submit&quot; value=&quot;Search&quot; /&gt;
+&lt;div style=&quot;display: none;&quot;&gt;&lt;input type=&quot;hidden&quot; name=&quot;_sourcePage&quot; value=&quot;g3Y92c2QgECSCB36-24knVlEDP5iA47YhfXWXcIPNIaXyiJb0pDHzRu15Y9EZtC7lhM8D_OE9-YKo0tbSi1Fn8xvShV5D4DjYYdJ7xSrNeY=&quot; /&gt;&lt;input type=&quot;hidden&quot; name=&quot;__fp&quot; value=&quot;kTl-Gh5-gL4bJzRKAFNJRbkNhUK92LpWhGgE8wMVMxGa_UH_3inRm5u7O8rMlWVy&quot; /&gt;&lt;/div&gt;&lt;/form&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;QuickLinks&quot;&gt;&lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=FISH&quot;&gt;&lt;img src=&quot;../images/sm_fish.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=DOGS&quot;&gt;&lt;img src=&quot;../images/sm_dogs.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=REPTILES&quot;&gt;&lt;img src=&quot;../images/sm_reptiles.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=CATS&quot;&gt;&lt;img src=&quot;../images/sm_cats.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=BIRDS&quot;&gt;&lt;img src=&quot;../images/sm_birds.gif&quot; /&gt;&lt;/a&gt;&lt;/div&gt;
+
+&lt;/div&gt;
+
+&lt;div id=&quot;Content&quot;&gt;
+
+
+&lt;div id=&quot;BackLink&quot;&gt;&lt;a href=&quot;/actions/Catalog.action&quot;&gt;Return to Main Menu&lt;/a&gt;&lt;/div&gt;
+
+&lt;div id=&quot;Catalog&quot;&gt;
+
+&lt;h2&gt;Fish&lt;/h2&gt;
+
+&lt;table&gt;
+	&lt;tr&gt;
+		&lt;th&gt;Product ID&lt;/th&gt;
+		&lt;th&gt;Name&lt;/th&gt;
+	&lt;/tr&gt;
+	
+		&lt;tr&gt;
+			&lt;td&gt;&lt;a href=&quot;/actions/Catalog.action?viewProduct=&amp;amp;productId=FI-SW-01&quot;&gt;FI-SW-01&lt;/a&gt;&lt;/td&gt;
+			&lt;td&gt;Angelfish&lt;/td&gt;
+		&lt;/tr&gt;
+	
+		&lt;tr&gt;
+			&lt;td&gt;&lt;a href=&quot;/actions/Catalog.action?viewProduct=&amp;amp;productId=FI-SW-02&quot;&gt;FI-SW-02&lt;/a&gt;&lt;/td&gt;
+			&lt;td&gt;Tiger Shark&lt;/td&gt;
+		&lt;/tr&gt;
+	
+		&lt;tr&gt;
+			&lt;td&gt;&lt;a href=&quot;/actions/Catalog.action?viewProduct=&amp;amp;productId=FI-FW-01&quot;&gt;FI-FW-01&lt;/a&gt;&lt;/td&gt;
+			&lt;td&gt;Koi&lt;/td&gt;
+		&lt;/tr&gt;
+	
+		&lt;tr&gt;
+			&lt;td&gt;&lt;a href=&quot;/actions/Catalog.action?viewProduct=&amp;amp;productId=FI-FW-02&quot;&gt;FI-FW-02&lt;/a&gt;&lt;/td&gt;
+			&lt;td&gt;Goldfish&lt;/td&gt;
+		&lt;/tr&gt;
+	
+&lt;/table&gt;
+
+&lt;/div&gt;
+
+
+&lt;/div&gt;
+
+&lt;div id=&quot;CTA&quot;&gt;
+Elevate you load-testing with &lt;a href=&quot;https://octoperf.com&quot;&gt;OctoPerf&lt;/a&gt;!
+&lt;/div&gt;
+
+&lt;div id=&quot;Footer&quot;&gt;
+
+&lt;div id=&quot;PoweredBy&quot;&gt;
+&amp;nbsp;&amp;nbsp;Hosted by &lt;a href=&quot;https://octoperf.com&quot; target=&quot;_blank&quot;&gt;https://octoperf.com&lt;/a&gt;&amp;nbsp;|&amp;nbsp;Powered by &lt;a href=&quot;https://mybatis.org/&quot; target=&quot;_blank&quot;&gt;www.mybatis.org&lt;/a&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Banner&quot;&gt;
+	
+		
+	
+&lt;/div&gt;
+
+&lt;/div&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+
+
+
+</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String">JSESSIONID=260767D4434A899BC772B41B8CAC9236</cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://petstore.octoperf.com/actions/Catalog.action?viewCategory=&amp;categoryId=FISH</java.net.URL>
+</httpSample>
+<httpSample t="1562" it="0" lt="1560" ct="1151" ts="1784781601584" s="true" lb="/actions/Catalog.action-30" rc="200" rm="" tn="" dt="text" de="UTF-8" by="4238" sby="872" sc="1" ec="0" ng="0" na="0" hn="DESKTOP-FUGQNF4">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 
+Date: Wed, 22 Jul 2026 11:09:26 GMT
+Content-Type: text/html;charset=UTF-8
+Content-Length: 4006
+Connection: close
+Content-Language: en-US
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: navigate
+Referer: https://petstore.octoperf.com/actions/Catalog.action?viewCategory=&amp;categoryId=FISH
+Sec-Fetch-Site: same-origin
+Accept-Language: en-US,en;q=0.9
+Sec-Fetch-User: ?1
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-ch-ua: &quot;Not;A=Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;150&quot;, &quot;Google Chrome&quot;;v=&quot;150&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: petstore.octoperf.com
+Upgrade-Insecure-Requests: 1
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Fetch-Dest: document
+</requestHeader>
+  <responseData class="java.lang.String">
+
+
+
+
+
+
+&lt;!DOCTYPE html PUBLIC &quot;-//W3C//DTD XHTML 1.0 Transitional//EN&quot;
+&quot;http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd&quot;&gt;
+
+&lt;html xmlns=&quot;http://www.w3.org/1999/xhtml&quot;&gt;
+
+&lt;head&gt;
+&lt;link rel=&quot;StyleSheet&quot; href=&quot;../css/jpetstore.css&quot; type=&quot;text/css&quot;
+	media=&quot;screen&quot; /&gt;
+
+&lt;meta name=&quot;generator&quot;
+	content=&quot;HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org&quot; /&gt;
+&lt;title&gt;JPetStore Demo&lt;/title&gt;
+&lt;meta content=&quot;text/html; charset=windows-1252&quot;
+	http-equiv=&quot;Content-Type&quot; /&gt;
+&lt;meta http-equiv=&quot;Cache-Control&quot; content=&quot;max-age=0&quot; /&gt;
+&lt;meta http-equiv=&quot;Cache-Control&quot; content=&quot;no-cache&quot; /&gt;
+&lt;meta http-equiv=&quot;expires&quot; content=&quot;0&quot; /&gt;
+&lt;meta http-equiv=&quot;Expires&quot; content=&quot;Tue, 01 Jan 1980 1:00:00 GMT&quot; /&gt;
+&lt;meta http-equiv=&quot;Pragma&quot; content=&quot;no-cache&quot; /&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+&lt;div id=&quot;Header&quot;&gt;
+
+&lt;div id=&quot;Logo&quot;&gt;
+&lt;div id=&quot;LogoContent&quot;&gt;
+&amp;nbsp;
+&lt;a href=&quot;/actions/Catalog.action&quot;&gt;&lt;img src=&quot;../images/logo-topbar.svg&quot; /&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Menu&quot;&gt;
+&lt;div id=&quot;MenuContent&quot;&gt;&lt;a href=&quot;/actions/Cart.action?viewCart=&quot;&gt;&lt;img align=&quot;middle&quot; name=&quot;img_cart&quot; src=&quot;../images/cart.gif&quot; /&gt;&lt;/a&gt; &lt;img align=&quot;middle&quot; src=&quot;../images/separator.gif&quot; /&gt;  
+	
+ 
+	
+		&lt;a href=&quot;/actions/Account.action?signoff=&quot;&gt;Sign Out&lt;/a&gt;
+		&lt;img align=&quot;middle&quot; src=&quot;../images/separator.gif&quot; /&gt;
+		&lt;a href=&quot;/actions/Account.action?editAccountForm=&quot;&gt;My Account&lt;/a&gt;
+	
+ &lt;img align=&quot;middle&quot; src=&quot;../images/separator.gif&quot; /&gt; &lt;a
+	href=&quot;../help.html&quot;&gt;?&lt;/a&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Search&quot;&gt;
+&lt;div id=&quot;SearchContent&quot;&gt;&lt;form method=&quot;post&quot; action=&quot;/actions/Catalog.action&quot;&gt;
+	&lt;input size=&quot;14&quot; name=&quot;keyword&quot; type=&quot;text&quot; /&gt;
+	&lt;input name=&quot;searchProducts&quot; type=&quot;submit&quot; value=&quot;Search&quot; /&gt;
+&lt;div style=&quot;display: none;&quot;&gt;&lt;input type=&quot;hidden&quot; name=&quot;_sourcePage&quot; value=&quot;6zEUu8fVvDgNFfiGl6AX_ZEeEJGmKIWkzepxr99C_FmOGNKOv7eI6_Hw52F9NReI0pT6rRa4MFzx6rrcOJlR2OikqQRZ3ZIm9q-KY2wKguI=&quot; /&gt;&lt;input type=&quot;hidden&quot; name=&quot;__fp&quot; value=&quot;kWvlSiPHLUc7fHZeivg6g0luLf-AT9sxDXvCE79YaOIpxlsMEeqYguCiA3KG9Wh1&quot; /&gt;&lt;/div&gt;&lt;/form&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;QuickLinks&quot;&gt;&lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=FISH&quot;&gt;&lt;img src=&quot;../images/sm_fish.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=DOGS&quot;&gt;&lt;img src=&quot;../images/sm_dogs.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=REPTILES&quot;&gt;&lt;img src=&quot;../images/sm_reptiles.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=CATS&quot;&gt;&lt;img src=&quot;../images/sm_cats.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=BIRDS&quot;&gt;&lt;img src=&quot;../images/sm_birds.gif&quot; /&gt;&lt;/a&gt;&lt;/div&gt;
+
+&lt;/div&gt;
+
+&lt;div id=&quot;Content&quot;&gt;
+
+
+
+
+&lt;div id=&quot;BackLink&quot;&gt;&lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=FISH&quot;&gt;Return to FISH&lt;/a&gt;&lt;/div&gt;
+
+&lt;div id=&quot;Catalog&quot;&gt;
+
+&lt;h2&gt;Angelfish&lt;/h2&gt;
+
+&lt;table&gt;
+	&lt;tr&gt;
+		&lt;th&gt;Item ID&lt;/th&gt;
+		&lt;th&gt;Product ID&lt;/th&gt;
+		&lt;th&gt;Description&lt;/th&gt;
+		&lt;th&gt;List Price&lt;/th&gt;
+		&lt;th&gt;&amp;nbsp;&lt;/th&gt;
+	&lt;/tr&gt;
+	
+		&lt;tr&gt;
+			&lt;td&gt;&lt;a href=&quot;/actions/Catalog.action?viewItem=&amp;amp;itemId=EST-1&quot;&gt;EST-1&lt;/a&gt;&lt;/td&gt;
+			&lt;td&gt;FI-SW-01&lt;/td&gt;
+			&lt;td&gt;Large  
+			  Angelfish&lt;/td&gt;
+			&lt;td&gt;$16.50&lt;/td&gt;
+			&lt;td&gt;&lt;a href=&quot;/actions/Cart.action?addItemToCart=&amp;amp;workingItemId=EST-1&quot; class=&quot;Button&quot;&gt;Add to Cart&lt;/a&gt;&lt;/td&gt;
+		&lt;/tr&gt;
+	
+		&lt;tr&gt;
+			&lt;td&gt;&lt;a href=&quot;/actions/Catalog.action?viewItem=&amp;amp;itemId=EST-2&quot;&gt;EST-2&lt;/a&gt;&lt;/td&gt;
+			&lt;td&gt;FI-SW-01&lt;/td&gt;
+			&lt;td&gt;Small  
+			  Angelfish&lt;/td&gt;
+			&lt;td&gt;$16.50&lt;/td&gt;
+			&lt;td&gt;&lt;a href=&quot;/actions/Cart.action?addItemToCart=&amp;amp;workingItemId=EST-2&quot; class=&quot;Button&quot;&gt;Add to Cart&lt;/a&gt;&lt;/td&gt;
+		&lt;/tr&gt;
+	
+	&lt;tr&gt;
+		&lt;td&gt;
+		&lt;/td&gt;
+	&lt;/tr&gt;
+&lt;/table&gt;
+
+&lt;/div&gt;
+
+
+&lt;/div&gt;
+
+&lt;div id=&quot;CTA&quot;&gt;
+Elevate you load-testing with &lt;a href=&quot;https://octoperf.com&quot;&gt;OctoPerf&lt;/a&gt;!
+&lt;/div&gt;
+
+&lt;div id=&quot;Footer&quot;&gt;
+
+&lt;div id=&quot;PoweredBy&quot;&gt;
+&amp;nbsp;&amp;nbsp;Hosted by &lt;a href=&quot;https://octoperf.com&quot; target=&quot;_blank&quot;&gt;https://octoperf.com&lt;/a&gt;&amp;nbsp;|&amp;nbsp;Powered by &lt;a href=&quot;https://mybatis.org/&quot; target=&quot;_blank&quot;&gt;www.mybatis.org&lt;/a&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Banner&quot;&gt;
+	
+		
+	
+&lt;/div&gt;
+
+&lt;/div&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+
+
+
+
+
+
+</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String">JSESSIONID=260767D4434A899BC772B41B8CAC9236</cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://petstore.octoperf.com/actions/Catalog.action?viewProduct=&amp;productId=FI-SW-01</java.net.URL>
+</httpSample>
+<httpSample t="1732" it="0" lt="1729" ct="1268" ts="1784781611765" s="true" lb="/actions/Catalog.action-31" rc="200" rm="" tn="" dt="text" de="UTF-8" by="3936" sby="865" sc="1" ec="0" ng="0" na="0" hn="DESKTOP-FUGQNF4">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 
+Date: Wed, 22 Jul 2026 11:09:36 GMT
+Content-Type: text/html;charset=UTF-8
+Content-Length: 3704
+Connection: close
+Content-Language: en-US
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: navigate
+Referer: https://petstore.octoperf.com/actions/Catalog.action?viewProduct=&amp;productId=FI-SW-01
+Sec-Fetch-Site: same-origin
+Accept-Language: en-US,en;q=0.9
+Sec-Fetch-User: ?1
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-ch-ua: &quot;Not;A=Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;150&quot;, &quot;Google Chrome&quot;;v=&quot;150&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: petstore.octoperf.com
+Upgrade-Insecure-Requests: 1
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Fetch-Dest: document
+</requestHeader>
+  <responseData class="java.lang.String">
+
+
+
+
+
+
+&lt;!DOCTYPE html PUBLIC &quot;-//W3C//DTD XHTML 1.0 Transitional//EN&quot;
+&quot;http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd&quot;&gt;
+
+&lt;html xmlns=&quot;http://www.w3.org/1999/xhtml&quot;&gt;
+
+&lt;head&gt;
+&lt;link rel=&quot;StyleSheet&quot; href=&quot;../css/jpetstore.css&quot; type=&quot;text/css&quot;
+	media=&quot;screen&quot; /&gt;
+
+&lt;meta name=&quot;generator&quot;
+	content=&quot;HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org&quot; /&gt;
+&lt;title&gt;JPetStore Demo&lt;/title&gt;
+&lt;meta content=&quot;text/html; charset=windows-1252&quot;
+	http-equiv=&quot;Content-Type&quot; /&gt;
+&lt;meta http-equiv=&quot;Cache-Control&quot; content=&quot;max-age=0&quot; /&gt;
+&lt;meta http-equiv=&quot;Cache-Control&quot; content=&quot;no-cache&quot; /&gt;
+&lt;meta http-equiv=&quot;expires&quot; content=&quot;0&quot; /&gt;
+&lt;meta http-equiv=&quot;Expires&quot; content=&quot;Tue, 01 Jan 1980 1:00:00 GMT&quot; /&gt;
+&lt;meta http-equiv=&quot;Pragma&quot; content=&quot;no-cache&quot; /&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+&lt;div id=&quot;Header&quot;&gt;
+
+&lt;div id=&quot;Logo&quot;&gt;
+&lt;div id=&quot;LogoContent&quot;&gt;
+&amp;nbsp;
+&lt;a href=&quot;/actions/Catalog.action&quot;&gt;&lt;img src=&quot;../images/logo-topbar.svg&quot; /&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Menu&quot;&gt;
+&lt;div id=&quot;MenuContent&quot;&gt;&lt;a href=&quot;/actions/Cart.action?viewCart=&quot;&gt;&lt;img align=&quot;middle&quot; name=&quot;img_cart&quot; src=&quot;../images/cart.gif&quot; /&gt;&lt;/a&gt; &lt;img align=&quot;middle&quot; src=&quot;../images/separator.gif&quot; /&gt;  
+	
+ 
+	
+		&lt;a href=&quot;/actions/Account.action?signoff=&quot;&gt;Sign Out&lt;/a&gt;
+		&lt;img align=&quot;middle&quot; src=&quot;../images/separator.gif&quot; /&gt;
+		&lt;a href=&quot;/actions/Account.action?editAccountForm=&quot;&gt;My Account&lt;/a&gt;
+	
+ &lt;img align=&quot;middle&quot; src=&quot;../images/separator.gif&quot; /&gt; &lt;a
+	href=&quot;../help.html&quot;&gt;?&lt;/a&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Search&quot;&gt;
+&lt;div id=&quot;SearchContent&quot;&gt;&lt;form method=&quot;post&quot; action=&quot;/actions/Catalog.action&quot;&gt;
+	&lt;input size=&quot;14&quot; name=&quot;keyword&quot; type=&quot;text&quot; /&gt;
+	&lt;input name=&quot;searchProducts&quot; type=&quot;submit&quot; value=&quot;Search&quot; /&gt;
+&lt;div style=&quot;display: none;&quot;&gt;&lt;input type=&quot;hidden&quot; name=&quot;_sourcePage&quot; value=&quot;bStwbjgr0M6aXJ_ivm6103_3kfqWmaR42AMGbnQkSbMdcK5AQxwT2dvwed_Cmpq-7u1jzYSqcpyzd--OqZlwu70yFCgkjS-V&quot; /&gt;&lt;input type=&quot;hidden&quot; name=&quot;__fp&quot; value=&quot;0A0BApB8WySGI1akHEeSifF9fAn_H0oqlwgG8rBtCf6746VT0hKj0LS9xguOwM3j&quot; /&gt;&lt;/div&gt;&lt;/form&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;QuickLinks&quot;&gt;&lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=FISH&quot;&gt;&lt;img src=&quot;../images/sm_fish.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=DOGS&quot;&gt;&lt;img src=&quot;../images/sm_dogs.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=REPTILES&quot;&gt;&lt;img src=&quot;../images/sm_reptiles.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=CATS&quot;&gt;&lt;img src=&quot;../images/sm_cats.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=BIRDS&quot;&gt;&lt;img src=&quot;../images/sm_birds.gif&quot; /&gt;&lt;/a&gt;&lt;/div&gt;
+
+&lt;/div&gt;
+
+&lt;div id=&quot;Content&quot;&gt;
+
+
+&lt;div id=&quot;BackLink&quot;&gt;&lt;a href=&quot;/actions/Catalog.action?viewProduct=&amp;amp;productId=FI-SW-01&quot;&gt;Return to FI-SW-01&lt;/a&gt;&lt;/div&gt;
+
+&lt;div id=&quot;Catalog&quot;&gt;
+
+&lt;table&gt;
+	&lt;tr&gt;
+		&lt;td&gt;&lt;image src=&quot;../images/fish1.gif&quot;&gt;Salt Water fish from Australia&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;&lt;b&gt; EST-1 &lt;/b&gt;&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;&lt;b&gt;&lt;font size=&quot;4&quot;&gt; Large
+		 
+		 
+		Angelfish &lt;/font&gt;&lt;/b&gt;&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;Angelfish&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt; 
+      	4081 in stock.
+	  &lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;$16.50&lt;/td&gt;
+	&lt;/tr&gt;
+
+	&lt;tr&gt;
+		&lt;td&gt;&lt;a href=&quot;/actions/Cart.action?addItemToCart=&amp;amp;workingItemId=EST-1&quot; class=&quot;Button&quot;&gt;Add to Cart&lt;/a&gt;&lt;/td&gt;
+	&lt;/tr&gt;
+&lt;/table&gt;
+
+&lt;/div&gt;
+
+
+&lt;/div&gt;
+
+&lt;div id=&quot;CTA&quot;&gt;
+Elevate you load-testing with &lt;a href=&quot;https://octoperf.com&quot;&gt;OctoPerf&lt;/a&gt;!
+&lt;/div&gt;
+
+&lt;div id=&quot;Footer&quot;&gt;
+
+&lt;div id=&quot;PoweredBy&quot;&gt;
+&amp;nbsp;&amp;nbsp;Hosted by &lt;a href=&quot;https://octoperf.com&quot; target=&quot;_blank&quot;&gt;https://octoperf.com&lt;/a&gt;&amp;nbsp;|&amp;nbsp;Powered by &lt;a href=&quot;https://mybatis.org/&quot; target=&quot;_blank&quot;&gt;www.mybatis.org&lt;/a&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Banner&quot;&gt;
+	
+		
+	
+&lt;/div&gt;
+
+&lt;/div&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+
+
+
+
+</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String">JSESSIONID=260767D4434A899BC772B41B8CAC9236</cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://petstore.octoperf.com/actions/Catalog.action?viewItem=&amp;itemId=EST-1</java.net.URL>
+</httpSample>
+<httpSample t="1411" it="0" lt="1409" ct="984" ts="1784781622125" s="true" lb="/actions/Cart.action-33" rc="200" rm="" tn="" dt="text" de="UTF-8" by="4800" sby="865" sc="1" ec="0" ng="0" na="0" hn="DESKTOP-FUGQNF4">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 
+Date: Wed, 22 Jul 2026 11:09:46 GMT
+Content-Type: text/html;charset=UTF-8
+Content-Length: 4568
+Connection: close
+Content-Language: en-US
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: navigate
+Referer: https://petstore.octoperf.com/actions/Catalog.action?viewItem=&amp;itemId=EST-1
+Sec-Fetch-Site: same-origin
+Accept-Language: en-US,en;q=0.9
+Sec-Fetch-User: ?1
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-ch-ua: &quot;Not;A=Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;150&quot;, &quot;Google Chrome&quot;;v=&quot;150&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: petstore.octoperf.com
+Upgrade-Insecure-Requests: 1
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Fetch-Dest: document
+</requestHeader>
+  <responseData class="java.lang.String">
+
+
+
+
+
+
+&lt;!DOCTYPE html PUBLIC &quot;-//W3C//DTD XHTML 1.0 Transitional//EN&quot;
+&quot;http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd&quot;&gt;
+
+&lt;html xmlns=&quot;http://www.w3.org/1999/xhtml&quot;&gt;
+
+&lt;head&gt;
+&lt;link rel=&quot;StyleSheet&quot; href=&quot;../css/jpetstore.css&quot; type=&quot;text/css&quot;
+	media=&quot;screen&quot; /&gt;
+
+&lt;meta name=&quot;generator&quot;
+	content=&quot;HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org&quot; /&gt;
+&lt;title&gt;JPetStore Demo&lt;/title&gt;
+&lt;meta content=&quot;text/html; charset=windows-1252&quot;
+	http-equiv=&quot;Content-Type&quot; /&gt;
+&lt;meta http-equiv=&quot;Cache-Control&quot; content=&quot;max-age=0&quot; /&gt;
+&lt;meta http-equiv=&quot;Cache-Control&quot; content=&quot;no-cache&quot; /&gt;
+&lt;meta http-equiv=&quot;expires&quot; content=&quot;0&quot; /&gt;
+&lt;meta http-equiv=&quot;Expires&quot; content=&quot;Tue, 01 Jan 1980 1:00:00 GMT&quot; /&gt;
+&lt;meta http-equiv=&quot;Pragma&quot; content=&quot;no-cache&quot; /&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+&lt;div id=&quot;Header&quot;&gt;
+
+&lt;div id=&quot;Logo&quot;&gt;
+&lt;div id=&quot;LogoContent&quot;&gt;
+&amp;nbsp;
+&lt;a href=&quot;/actions/Catalog.action&quot;&gt;&lt;img src=&quot;../images/logo-topbar.svg&quot; /&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Menu&quot;&gt;
+&lt;div id=&quot;MenuContent&quot;&gt;&lt;a href=&quot;/actions/Cart.action?viewCart=&quot;&gt;&lt;img align=&quot;middle&quot; name=&quot;img_cart&quot; src=&quot;../images/cart.gif&quot; /&gt;&lt;/a&gt; &lt;img align=&quot;middle&quot; src=&quot;../images/separator.gif&quot; /&gt;  
+	
+ 
+	
+		&lt;a href=&quot;/actions/Account.action?signoff=&quot;&gt;Sign Out&lt;/a&gt;
+		&lt;img align=&quot;middle&quot; src=&quot;../images/separator.gif&quot; /&gt;
+		&lt;a href=&quot;/actions/Account.action?editAccountForm=&quot;&gt;My Account&lt;/a&gt;
+	
+ &lt;img align=&quot;middle&quot; src=&quot;../images/separator.gif&quot; /&gt; &lt;a
+	href=&quot;../help.html&quot;&gt;?&lt;/a&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Search&quot;&gt;
+&lt;div id=&quot;SearchContent&quot;&gt;&lt;form method=&quot;post&quot; action=&quot;/actions/Catalog.action&quot;&gt;
+	&lt;input size=&quot;14&quot; name=&quot;keyword&quot; type=&quot;text&quot; /&gt;
+	&lt;input name=&quot;searchProducts&quot; type=&quot;submit&quot; value=&quot;Search&quot; /&gt;
+&lt;div style=&quot;display: none;&quot;&gt;&lt;input type=&quot;hidden&quot; name=&quot;_sourcePage&quot; value=&quot;OLmmetQKNKY9sWhbRyynTOffTyVJ0_0XKJfaXB-tJ-urf40dW6xahrnhjiU5s0y_Oktky_2cVL5cOBsUXntofaOY7uCMnc65&quot; /&gt;&lt;input type=&quot;hidden&quot; name=&quot;__fp&quot; value=&quot;S0K3BCqr9G_OsdtuR_z8xX_U8LkM_-_VRrozDtl8tqP_Mu_cICdjRNH47ItlAe8F&quot; /&gt;&lt;/div&gt;&lt;/form&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;QuickLinks&quot;&gt;&lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=FISH&quot;&gt;&lt;img src=&quot;../images/sm_fish.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=DOGS&quot;&gt;&lt;img src=&quot;../images/sm_dogs.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=REPTILES&quot;&gt;&lt;img src=&quot;../images/sm_reptiles.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=CATS&quot;&gt;&lt;img src=&quot;../images/sm_cats.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=BIRDS&quot;&gt;&lt;img src=&quot;../images/sm_birds.gif&quot; /&gt;&lt;/a&gt;&lt;/div&gt;
+
+&lt;/div&gt;
+
+&lt;div id=&quot;Content&quot;&gt;
+
+
+&lt;div id=&quot;BackLink&quot;&gt;&lt;a href=&quot;/actions/Catalog.action&quot;&gt;Return to Main Menu&lt;/a&gt;&lt;/div&gt;
+
+&lt;div id=&quot;Catalog&quot;&gt;
+
+&lt;div id=&quot;Cart&quot;&gt;
+
+&lt;h2&gt;Shopping Cart&lt;/h2&gt;
+&lt;form method=&quot;post&quot; action=&quot;/actions/Cart.action&quot;&gt;
+	&lt;table&gt;
+		&lt;tr&gt;
+			&lt;th&gt;&lt;b&gt;Item ID&lt;/b&gt;&lt;/th&gt;
+			&lt;th&gt;&lt;b&gt;Product ID&lt;/b&gt;&lt;/th&gt;
+			&lt;th&gt;&lt;b&gt;Description&lt;/b&gt;&lt;/th&gt;
+			&lt;th&gt;&lt;b&gt;In Stock?&lt;/b&gt;&lt;/th&gt;
+			&lt;th&gt;&lt;b&gt;Quantity&lt;/b&gt;&lt;/th&gt;
+			&lt;th&gt;&lt;b&gt;List Price&lt;/b&gt;&lt;/th&gt;
+			&lt;th&gt;&lt;b&gt;Total Cost&lt;/b&gt;&lt;/th&gt;
+			&lt;th&gt;&amp;nbsp;&lt;/th&gt;
+		&lt;/tr&gt;
+
+		
+
+		
+			&lt;tr&gt;
+				&lt;td&gt;&lt;a href=&quot;/actions/Catalog.action?viewItem=&amp;amp;itemId=EST-1&quot;&gt;EST-1&lt;/a&gt;&lt;/td&gt;
+				&lt;td&gt;FI-SW-01&lt;/td&gt;
+				&lt;td&gt;Large 
+				 
+				 Angelfish&lt;/td&gt;
+				&lt;td&gt;true&lt;/td&gt;
+				&lt;td&gt;&lt;input size=&quot;3&quot; name=&quot;EST-1&quot; type=&quot;text&quot; value=&quot;1&quot; /&gt;&lt;/td&gt;
+				&lt;td&gt;$16.50&lt;/td&gt;
+				&lt;td&gt;$16.50&lt;/td&gt;
+				&lt;td&gt;&lt;a href=&quot;/actions/Cart.action?removeItemFromCart=&amp;amp;workingItemId=EST-1&quot; class=&quot;Button&quot;&gt;Remove&lt;/a&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+		
+		&lt;tr&gt;
+			&lt;td colspan=&quot;7&quot;&gt;Sub Total: $16.50 &lt;input name=&quot;updateCartQuantities&quot; type=&quot;submit&quot; value=&quot;Update Cart&quot; /&gt;&lt;/td&gt;
+			&lt;td&gt;&amp;nbsp;&lt;/td&gt;
+		&lt;/tr&gt;
+	&lt;/table&gt;
+
+&lt;div style=&quot;display: none;&quot;&gt;&lt;input type=&quot;hidden&quot; name=&quot;_sourcePage&quot; value=&quot;gc4JZgC74hCXcxct6H_zf6zkInkM_J7UdHAR_kto3P8z4MooUVyICnSrADmW0MJXvhhBNqssTLkIm5hVQeRm5OrXnhliSlE7&quot; /&gt;&lt;input type=&quot;hidden&quot; name=&quot;__fp&quot; value=&quot;uBjb0JhBAVSkjkRTS9laAABee7_1YhOWEloZaesVEhq5tVCjz0XnjiNEzATSJd4l&quot; /&gt;&lt;/div&gt;&lt;/form&gt; 
+	&lt;a href=&quot;/actions/Order.action?newOrderForm=&quot; class=&quot;Button&quot;&gt;Proceed to Checkout&lt;/a&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;MyList&quot;&gt;
+  
+	
+  
+&lt;/div&gt;
+
+&lt;div id=&quot;Separator&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;/div&gt;
+
+
+&lt;/div&gt;
+
+&lt;div id=&quot;CTA&quot;&gt;
+Elevate you load-testing with &lt;a href=&quot;https://octoperf.com&quot;&gt;OctoPerf&lt;/a&gt;!
+&lt;/div&gt;
+
+&lt;div id=&quot;Footer&quot;&gt;
+
+&lt;div id=&quot;PoweredBy&quot;&gt;
+&amp;nbsp;&amp;nbsp;Hosted by &lt;a href=&quot;https://octoperf.com&quot; target=&quot;_blank&quot;&gt;https://octoperf.com&lt;/a&gt;&amp;nbsp;|&amp;nbsp;Powered by &lt;a href=&quot;https://mybatis.org/&quot; target=&quot;_blank&quot;&gt;www.mybatis.org&lt;/a&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Banner&quot;&gt;
+	
+		
+	
+&lt;/div&gt;
+
+&lt;/div&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+
+</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String">JSESSIONID=260767D4434A899BC772B41B8CAC9236</cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://petstore.octoperf.com/actions/Cart.action?addItemToCart=&amp;workingItemId=EST-1</java.net.URL>
+</httpSample>
+<httpSample t="396" it="0" lt="392" ct="263" ts="1784781623674" s="true" lb="/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSLgnfh7zKjxssDxINDQKP-2gqBhAFGAEgAyHdxkNw1VL_Iyms5yRs3mgtGzICIAUSLgkjZ-_jGnPyeBINDXK71t8qBhAHGAEgAiHdxkNw1VL_Iyms5yRs3mgtGzICIAI=-34" rc="200" rm="OK" tn="" dt="text" de="" by="518" sby="628" sc="1" ec="0" ng="0" na="0" hn="DESKTOP-FUGQNF4">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 OK
+Cache-Control: private,max-age=604800
+Content-Type: text/plain
+X-Goog-Safety-Encoding: base64
+X-Goog-Safety-Content-Type: application/x-protobuf
+Vary: Origin
+Vary: X-Origin
+Vary: Referer
+Date: Wed, 22 Jul 2026 11:09:47 GMT
+Server: ESF
+X-XSS-Protection: 0
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+Alt-Svc: h3=&quot;:443&quot;; ma=2592000,h3-29=&quot;:443&quot;; ma=2592000
+Connection: close
+Content-Length: 52
+Content-Encoding: gzip
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: no-cors
+X-Goog-Encode-Response-If-Executable: base64
+Sec-Fetch-Site: none
+X-Goog-Api-Key: AIzaSyA2KlwBX3mkFo30om9LUFYQhpqLoa_BNhE
+Accept-Language: en-US,en;q=0.9
+Host: content-autofill.googleapis.com
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Fetch-Dest: empty
+</requestHeader>
+  <responseData class="java.lang.String">CgkKBw0Cj/toGgAKCQoHDXK71t8aAA==</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String"></cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSLgnfh7zKjxssDxINDQKP-2gqBhAFGAEgAyHdxkNw1VL_Iyms5yRs3mgtGzICIAUSLgkjZ-_jGnPyeBINDXK71t8qBhAHGAEgAiHdxkNw1VL_Iyms5yRs3mgtGzICIAI=?alt=proto</java.net.URL>
+</httpSample>
+<httpSample t="289" it="0" lt="0" ct="178" ts="1784781626922" s="true" lb="/msdownload/update/v3/static/trustedr/en/disallowedcertstl.cab-35" rc="304" rm="Not Modified" tn="" dt="text" de="" by="263" sby="283" sc="1" ec="0" ng="0" na="0" hn="DESKTOP-FUGQNF4">
+  <responseHeader class="java.lang.String">HTTP/1.1 304 Not Modified
+Content-Type: application/vnd.ms-cab-compressed
+Last-Modified: Fri, 05 Sep 2025 17:00:56 GMT
+ETag: &quot;77413ba5861edc1:0&quot;
+Cache-Control: public,max-age=900
+Date: Wed, 22 Jul 2026 11:09:50 GMT
+Connection: close
+X-CCC: IN
+X-CID: 2
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+If-Modified-Since: Fri, 05 Sep 2025 17:00:56 GMT
+If-None-Match: &quot;77413ba5861edc1:0&quot;
+Host: ctldl.windowsupdate.com
+Accept: */*
+User-Agent: Microsoft-CryptoAPI/10.0
+</requestHeader>
+  <responseData class="java.lang.String"></responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String"></cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>http://ctldl.windowsupdate.com/msdownload/update/v3/static/trustedr/en/disallowedcertstl.cab?77443d9363d8d724</java.net.URL>
+</httpSample>
+<httpSample t="165" it="0" lt="0" ct="30" ts="1784781627246" s="true" lb="/msdownload/update/v3/static/trustedr/en/pinrulesstl.cab-36" rc="304" rm="Not Modified" tn="" dt="text" de="" by="263" sby="277" sc="1" ec="0" ng="0" na="0" hn="DESKTOP-FUGQNF4">
+  <responseHeader class="java.lang.String">HTTP/1.1 304 Not Modified
+Content-Type: application/vnd.ms-cab-compressed
+Last-Modified: Fri, 02 Jun 2017 17:39:05 GMT
+ETag: &quot;80424021c7dbd21:0&quot;
+Cache-Control: public,max-age=900
+Date: Wed, 22 Jul 2026 11:09:50 GMT
+Connection: close
+X-CCC: IN
+X-CID: 2
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+If-Modified-Since: Fri, 02 Jun 2017 17:39:05 GMT
+If-None-Match: &quot;80424021c7dbd21:0&quot;
+Host: ctldl.windowsupdate.com
+Accept: */*
+User-Agent: Microsoft-CryptoAPI/10.0
+</requestHeader>
+  <responseData class="java.lang.String"></responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String"></cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>http://ctldl.windowsupdate.com/msdownload/update/v3/static/trustedr/en/pinrulesstl.cab?b257c3573d7c8435</java.net.URL>
+</httpSample>
+<httpSample t="1770" it="0" lt="1768" ct="1450" ts="1784781632001" s="true" lb="/actions/Order.action-37" rc="200" rm="" tn="" dt="text" de="UTF-8" by="5525" sby="854" sc="1" ec="0" ng="0" na="0" hn="DESKTOP-FUGQNF4">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 
+Date: Wed, 22 Jul 2026 11:09:56 GMT
+Content-Type: text/html;charset=UTF-8
+Content-Length: 5293
+Connection: close
+Content-Language: en-US
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: navigate
+Referer: https://petstore.octoperf.com/actions/Cart.action?addItemToCart=&amp;workingItemId=EST-1
+Sec-Fetch-Site: same-origin
+Accept-Language: en-US,en;q=0.9
+Sec-Fetch-User: ?1
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-ch-ua: &quot;Not;A=Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;150&quot;, &quot;Google Chrome&quot;;v=&quot;150&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: petstore.octoperf.com
+Upgrade-Insecure-Requests: 1
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Fetch-Dest: document
+</requestHeader>
+  <responseData class="java.lang.String">
+
+
+
+
+
+
+&lt;!DOCTYPE html PUBLIC &quot;-//W3C//DTD XHTML 1.0 Transitional//EN&quot;
+&quot;http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd&quot;&gt;
+
+&lt;html xmlns=&quot;http://www.w3.org/1999/xhtml&quot;&gt;
+
+&lt;head&gt;
+&lt;link rel=&quot;StyleSheet&quot; href=&quot;../css/jpetstore.css&quot; type=&quot;text/css&quot;
+	media=&quot;screen&quot; /&gt;
+
+&lt;meta name=&quot;generator&quot;
+	content=&quot;HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org&quot; /&gt;
+&lt;title&gt;JPetStore Demo&lt;/title&gt;
+&lt;meta content=&quot;text/html; charset=windows-1252&quot;
+	http-equiv=&quot;Content-Type&quot; /&gt;
+&lt;meta http-equiv=&quot;Cache-Control&quot; content=&quot;max-age=0&quot; /&gt;
+&lt;meta http-equiv=&quot;Cache-Control&quot; content=&quot;no-cache&quot; /&gt;
+&lt;meta http-equiv=&quot;expires&quot; content=&quot;0&quot; /&gt;
+&lt;meta http-equiv=&quot;Expires&quot; content=&quot;Tue, 01 Jan 1980 1:00:00 GMT&quot; /&gt;
+&lt;meta http-equiv=&quot;Pragma&quot; content=&quot;no-cache&quot; /&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+&lt;div id=&quot;Header&quot;&gt;
+
+&lt;div id=&quot;Logo&quot;&gt;
+&lt;div id=&quot;LogoContent&quot;&gt;
+&amp;nbsp;
+&lt;a href=&quot;/actions/Catalog.action&quot;&gt;&lt;img src=&quot;../images/logo-topbar.svg&quot; /&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Menu&quot;&gt;
+&lt;div id=&quot;MenuContent&quot;&gt;&lt;a href=&quot;/actions/Cart.action?viewCart=&quot;&gt;&lt;img align=&quot;middle&quot; name=&quot;img_cart&quot; src=&quot;../images/cart.gif&quot; /&gt;&lt;/a&gt; &lt;img align=&quot;middle&quot; src=&quot;../images/separator.gif&quot; /&gt;  
+	
+ 
+	
+		&lt;a href=&quot;/actions/Account.action?signoff=&quot;&gt;Sign Out&lt;/a&gt;
+		&lt;img align=&quot;middle&quot; src=&quot;../images/separator.gif&quot; /&gt;
+		&lt;a href=&quot;/actions/Account.action?editAccountForm=&quot;&gt;My Account&lt;/a&gt;
+	
+ &lt;img align=&quot;middle&quot; src=&quot;../images/separator.gif&quot; /&gt; &lt;a
+	href=&quot;../help.html&quot;&gt;?&lt;/a&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Search&quot;&gt;
+&lt;div id=&quot;SearchContent&quot;&gt;&lt;form method=&quot;post&quot; action=&quot;/actions/Catalog.action&quot;&gt;
+	&lt;input size=&quot;14&quot; name=&quot;keyword&quot; type=&quot;text&quot; /&gt;
+	&lt;input name=&quot;searchProducts&quot; type=&quot;submit&quot; value=&quot;Search&quot; /&gt;
+&lt;div style=&quot;display: none;&quot;&gt;&lt;input type=&quot;hidden&quot; name=&quot;_sourcePage&quot; value=&quot;ilZboSa7ZZkbxJEOrI_0HLLg5kn_JLLNim6FOvEL9po8ucZ7LjxRO1n7qCLdTjCSrSNvITcyLOVlMNp0xGgtQOLWSw2csKlj3l90ldjkm_U=&quot; /&gt;&lt;input type=&quot;hidden&quot; name=&quot;__fp&quot; value=&quot;mv2nRFCy4Ceh9xvtAR892ag2izNvzTs1Ybi0jR99EWMstlefIEHVjv92e85zIn5q&quot; /&gt;&lt;/div&gt;&lt;/form&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;QuickLinks&quot;&gt;&lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=FISH&quot;&gt;&lt;img src=&quot;../images/sm_fish.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=DOGS&quot;&gt;&lt;img src=&quot;../images/sm_dogs.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=REPTILES&quot;&gt;&lt;img src=&quot;../images/sm_reptiles.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=CATS&quot;&gt;&lt;img src=&quot;../images/sm_cats.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=BIRDS&quot;&gt;&lt;img src=&quot;../images/sm_birds.gif&quot; /&gt;&lt;/a&gt;&lt;/div&gt;
+
+&lt;/div&gt;
+
+&lt;div id=&quot;Content&quot;&gt;
+
+
+&lt;div id=&quot;Catalog&quot;&gt;&lt;form method=&quot;post&quot; action=&quot;/actions/Order.action&quot;&gt;
+
+	&lt;table&gt;
+		&lt;tr&gt;
+			&lt;th colspan=2&gt;Payment Details&lt;/th&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;td&gt;Card Type:&lt;/td&gt;
+			&lt;td&gt;&lt;select name=&quot;order.cardType&quot;&gt;
+				&lt;option value=&quot;Visa&quot; selected=&quot;selected&quot;&gt;Visa&lt;/option&gt;&lt;option value=&quot;MasterCard&quot;&gt;MasterCard&lt;/option&gt;&lt;option value=&quot;American Express&quot;&gt;American Express&lt;/option&gt;
+			&lt;/select&gt;&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;td&gt;Card Number:&lt;/td&gt;
+			&lt;td&gt;&lt;input name=&quot;order.creditCard&quot; type=&quot;text&quot; value=&quot;999 9999 9999 9999&quot; /&gt; * Use a fake
+			number!&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;td&gt;Expiry Date (MM/YYYY):&lt;/td&gt;
+			&lt;td&gt;&lt;input name=&quot;order.expiryDate&quot; type=&quot;text&quot; value=&quot;12/03&quot; /&gt;&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;th colspan=2&gt;Billing Address&lt;/th&gt;
+		&lt;/tr&gt;
+
+		&lt;tr&gt;
+			&lt;td&gt;First name:&lt;/td&gt;
+			&lt;td&gt;&lt;input name=&quot;order.billToFirstName&quot; type=&quot;text&quot; value=&quot;Sho&quot; /&gt;&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;td&gt;Last name:&lt;/td&gt;
+			&lt;td&gt;&lt;input name=&quot;order.billToLastName&quot; type=&quot;text&quot; value=&quot;S&quot; /&gt;&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;td&gt;Address 1:&lt;/td&gt;
+			&lt;td&gt;&lt;input size=&quot;40&quot; name=&quot;order.billAddress1&quot; type=&quot;text&quot; value=&quot;ABC&quot; /&gt;&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;td&gt;Address 2:&lt;/td&gt;
+			&lt;td&gt;&lt;input size=&quot;40&quot; name=&quot;order.billAddress2&quot; type=&quot;text&quot; /&gt;&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;td&gt;City:&lt;/td&gt;
+			&lt;td&gt;&lt;input name=&quot;order.billCity&quot; type=&quot;text&quot; value=&quot;Trichy&quot; /&gt;&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;td&gt;State:&lt;/td&gt;
+			&lt;td&gt;&lt;input size=&quot;4&quot; name=&quot;order.billState&quot; type=&quot;text&quot; value=&quot;TN&quot; /&gt;&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;td&gt;Zip:&lt;/td&gt;
+			&lt;td&gt;&lt;input size=&quot;10&quot; name=&quot;order.billZip&quot; type=&quot;text&quot; value=&quot;635421&quot; /&gt;&lt;/td&gt;
+		&lt;/tr&gt;
+		&lt;tr&gt;
+			&lt;td&gt;Country:&lt;/td&gt;
+			&lt;td&gt;&lt;input size=&quot;15&quot; name=&quot;order.billCountry&quot; type=&quot;text&quot; value=&quot;India&quot; /&gt;&lt;/td&gt;
+		&lt;/tr&gt;
+
+		&lt;tr&gt;
+			&lt;td colspan=2&gt;&lt;input name=&quot;shippingAddressRequired&quot; type=&quot;checkbox&quot; value=&quot;true&quot; /&gt;
+			Ship to different address...&lt;/td&gt;
+		&lt;/tr&gt;
+
+	&lt;/table&gt;
+
+	&lt;input name=&quot;newOrder&quot; type=&quot;submit&quot; value=&quot;Continue&quot; /&gt;
+
+&lt;div style=&quot;display: none;&quot;&gt;&lt;input type=&quot;hidden&quot; name=&quot;_sourcePage&quot; value=&quot;zcNM_zGr356U5VMH6KeZk_K_jj-dLcvloBSDECBmnYTCvRrjRiwwHdswEJCk7Nqh_FQ7g1e_Os3dM6wJSdYHhqop0Oz3Cy18UsDWyiGiw9g=&quot; /&gt;&lt;input type=&quot;hidden&quot; name=&quot;__fp&quot; value=&quot;O_EIQQgSnsCFdYkudsRR3CJdOVdNjfLxTTqrvzM0xYYv279vi5R8uIV8MTq0XmllOdoJyOmUi8bpQUgbT0t0GsGJp9t-M4yWiqJUL3qmzL8nsbAW6Txxuw==&quot; /&gt;&lt;/div&gt;&lt;/form&gt;&lt;/div&gt;
+
+
+&lt;/div&gt;
+
+&lt;div id=&quot;CTA&quot;&gt;
+Elevate you load-testing with &lt;a href=&quot;https://octoperf.com&quot;&gt;OctoPerf&lt;/a&gt;!
+&lt;/div&gt;
+
+&lt;div id=&quot;Footer&quot;&gt;
+
+&lt;div id=&quot;PoweredBy&quot;&gt;
+&amp;nbsp;&amp;nbsp;Hosted by &lt;a href=&quot;https://octoperf.com&quot; target=&quot;_blank&quot;&gt;https://octoperf.com&lt;/a&gt;&amp;nbsp;|&amp;nbsp;Powered by &lt;a href=&quot;https://mybatis.org/&quot; target=&quot;_blank&quot;&gt;www.mybatis.org&lt;/a&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Banner&quot;&gt;
+	
+		
+	
+&lt;/div&gt;
+
+&lt;/div&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+
+</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String">JSESSIONID=260767D4434A899BC772B41B8CAC9236</cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://petstore.octoperf.com/actions/Order.action?newOrderForm=</java.net.URL>
+</httpSample>
+<httpSample t="670" it="0" lt="669" ct="489" ts="1784781633912" s="true" lb="/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSxAEJ2G2dRPW1LEcSDQ2MZ-ueKgYQBBgFIAYSDQ1e7ZgZKgYQBhgBIAASDQ2-uCgXKgYQBhgBIAASDQ3xUZdYKgYQABgBIAESDQ2xytC9KgYQABgBIAASDQ03ZM-bKgYQBBgBIAISDQ28Em2HKgYQAxgBIAcSDQ0FTHTSKgYQBRgBIAYSDQ0Kfh-4KgYQBxgBIAQSDQ1yfQF8KgYQBRgBIAISDQ1ESB_fKgYQAxgBIAQheVeRKGejRHEpeVeRKGejRHEyAiABEi4J34e8yo8bLA8SDQ0Cj_toKgYQBRgBIAMhNr5CrPFVeqAprOckbN5oLRsyAiAF-38" rc="200" rm="OK" tn="" dt="text" de="" by="592" sby="828" sc="1" ec="0" ng="0" na="0" hn="DESKTOP-FUGQNF4">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 OK
+Cache-Control: private,max-age=604800
+Content-Type: text/plain
+X-Goog-Safety-Encoding: base64
+X-Goog-Safety-Content-Type: application/x-protobuf
+Vary: Origin
+Vary: X-Origin
+Vary: Referer
+Date: Wed, 22 Jul 2026 11:09:57 GMT
+Server: ESF
+X-XSS-Protection: 0
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+Alt-Svc: h3=&quot;:443&quot;; ma=2592000,h3-29=&quot;:443&quot;; ma=2592000
+Connection: close
+Content-Length: 125
+Content-Encoding: gzip
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: no-cors
+X-Goog-Encode-Response-If-Executable: base64
+Sec-Fetch-Site: none
+X-Goog-Api-Key: AIzaSyA2KlwBX3mkFo30om9LUFYQhpqLoa_BNhE
+Accept-Language: en-US,en;q=0.9
+Host: content-autofill.googleapis.com
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Fetch-Dest: empty
+</requestHeader>
+  <responseData class="java.lang.String">CmMKBw2MZ+ueGgAKBw1e7ZgZGgAKBw2+uCgXGgAKBw3xUZdYGgAKBw2xytC9GgAKBw03ZM+bGgAKBw28Em2HGgAKBw0FTHTSGgAKBw0Kfh+4GgAKBw1yfQF8GgAKBw1ESB/fGgAKCQoHDQKP+2gaAA==</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String"></cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSxAEJ2G2dRPW1LEcSDQ2MZ-ueKgYQBBgFIAYSDQ1e7ZgZKgYQBhgBIAASDQ2-uCgXKgYQBhgBIAASDQ3xUZdYKgYQABgBIAESDQ2xytC9KgYQABgBIAASDQ03ZM-bKgYQBBgBIAISDQ28Em2HKgYQAxgBIAcSDQ0FTHTSKgYQBRgBIAYSDQ0Kfh-4KgYQBxgBIAQSDQ1yfQF8KgYQBRgBIAISDQ1ESB_fKgYQAxgBIAQheVeRKGejRHEpeVeRKGejRHEyAiABEi4J34e8yo8bLA8SDQ0Cj_toKgYQBRgBIAMhNr5CrPFVeqAprOckbN5oLRsyAiAF?alt=proto</java.net.URL>
+</httpSample>
+<httpSample t="383" it="0" lt="382" ct="293" ts="1784781638096" s="true" lb="/api/report?catId=GW+estsfd+pnq-39" rc="200" rm="OK" tn="" dt="text" de="" by="326" sby="430" sc="1" ec="0" ng="0" na="0" hn="DESKTOP-FUGQNF4">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 OK
+Content-Type: text/html
+Content-Length: 7
+Date: Wed, 22 Jul 2026 11:10:01 GMT
+Connection: close
+Access-Control-Allow-Headers: content-type
+Access-Control-Allow-Credentials: false
+Access-Control-Allow-Methods: *
+Access-Control-Allow-Methods: GET, OPTIONS, POST
+Access-Control-Allow-Origin: *
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Accept-Language: en-US,en;q=0.9
+Origin: https://login.microsoft.com
+Host: identity.nel.measure.office.net
+Access-Control-Request-Headers: content-type
+Access-Control-Request-Method: POST
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+</requestHeader>
+  <responseData class="java.lang.String">OPTIONS</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String"></cookies>
+  <method class="java.lang.String">OPTIONS</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://identity.nel.measure.office.net/api/report?catId=GW+estsfd+pnq</java.net.URL>
+</httpSample>
+<httpSample t="435" it="0" lt="435" ct="188" ts="1784781638508" s="false" lb="/api/report?catId=GW+estsfd+pnq-40" rc="429" rm="Too Many Requests" tn="" dt="" de="" by="399" sby="817" sc="1" ec="1" ng="0" na="0" hn="DESKTOP-FUGQNF4">
+  <responseHeader class="java.lang.String">HTTP/1.1 429 Too Many Requests
+Content-Length: 0
+x-ms-middleware-request-id: 00000000-0000-0000-0000-000000000000
+Request-Context: appId=cid-v1:27277200-e19a-465d-951d-bb90a149c996
+Date: Wed, 22 Jul 2026 11:10:02 GMT
+Connection: close
+Access-Control-Allow-Credentials: false
+Access-Control-Allow-Methods: *
+Access-Control-Allow-Methods: GET, OPTIONS, POST
+Access-Control-Allow-Origin: *
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Accept-Language: en-US,en;q=0.9
+Origin: https://login.microsoft.com
+Host: identity.nel.measure.office.net
+Content-Type: application/reports+json
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Content-Length: 412
+</requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String"></cookies>
+  <method class="java.lang.String">POST</method>
+  <queryString class="java.lang.String">[{&quot;age&quot;:173795,&quot;body&quot;:{&quot;elapsed_time&quot;:776,&quot;method&quot;:&quot;GET&quot;,&quot;phase&quot;:&quot;application&quot;,&quot;protocol&quot;:&quot;http/1.1&quot;,&quot;referrer&quot;:&quot;&quot;,&quot;sampling_fraction&quot;:1.0,&quot;server_ip&quot;:&quot;2603:1046:2000:90::7&quot;,&quot;status_code&quot;:404,&quot;type&quot;:&quot;http.error&quot;},&quot;type&quot;:&quot;network-error&quot;,&quot;url&quot;:&quot;https://login.microsoft.com/favicon.ico&quot;,&quot;user_agent&quot;:&quot;Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36&quot;}]</queryString>
+  <java.net.URL>https://identity.nel.measure.office.net/api/report?catId=GW+estsfd+pnq</java.net.URL>
+</httpSample>
+<httpSample t="2090" it="0" lt="2089" ct="1563" ts="1784781646736" s="true" lb="/actions/Order.action-41" rc="200" rm="" tn="" dt="text" de="UTF-8" by="4643" sby="1485" sc="1" ec="0" ng="0" na="0" hn="DESKTOP-FUGQNF4">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 
+Date: Wed, 22 Jul 2026 11:10:11 GMT
+Content-Type: text/html;charset=UTF-8
+Content-Length: 4411
+Connection: close
+Content-Language: en-US
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: navigate
+Referer: https://petstore.octoperf.com/actions/Order.action?newOrderForm=
+Sec-Fetch-Site: same-origin
+Accept-Language: en-US,en;q=0.9
+Origin: https://petstore.octoperf.com
+Sec-Fetch-User: ?1
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-ch-ua: &quot;Not;A=Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;150&quot;, &quot;Google Chrome&quot;;v=&quot;150&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: petstore.octoperf.com
+Upgrade-Insecure-Requests: 1
+Content-Type: application/x-www-form-urlencoded
+Cache-Control: max-age=0
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Fetch-Dest: document
+Content-Length: 529
+</requestHeader>
+  <responseData class="java.lang.String">
+
+
+
+
+
+
+&lt;!DOCTYPE html PUBLIC &quot;-//W3C//DTD XHTML 1.0 Transitional//EN&quot;
+&quot;http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd&quot;&gt;
+
+&lt;html xmlns=&quot;http://www.w3.org/1999/xhtml&quot;&gt;
+
+&lt;head&gt;
+&lt;link rel=&quot;StyleSheet&quot; href=&quot;../css/jpetstore.css&quot; type=&quot;text/css&quot;
+	media=&quot;screen&quot; /&gt;
+
+&lt;meta name=&quot;generator&quot;
+	content=&quot;HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org&quot; /&gt;
+&lt;title&gt;JPetStore Demo&lt;/title&gt;
+&lt;meta content=&quot;text/html; charset=windows-1252&quot;
+	http-equiv=&quot;Content-Type&quot; /&gt;
+&lt;meta http-equiv=&quot;Cache-Control&quot; content=&quot;max-age=0&quot; /&gt;
+&lt;meta http-equiv=&quot;Cache-Control&quot; content=&quot;no-cache&quot; /&gt;
+&lt;meta http-equiv=&quot;expires&quot; content=&quot;0&quot; /&gt;
+&lt;meta http-equiv=&quot;Expires&quot; content=&quot;Tue, 01 Jan 1980 1:00:00 GMT&quot; /&gt;
+&lt;meta http-equiv=&quot;Pragma&quot; content=&quot;no-cache&quot; /&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+&lt;div id=&quot;Header&quot;&gt;
+
+&lt;div id=&quot;Logo&quot;&gt;
+&lt;div id=&quot;LogoContent&quot;&gt;
+&amp;nbsp;
+&lt;a href=&quot;/actions/Catalog.action&quot;&gt;&lt;img src=&quot;../images/logo-topbar.svg&quot; /&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Menu&quot;&gt;
+&lt;div id=&quot;MenuContent&quot;&gt;&lt;a href=&quot;/actions/Cart.action?viewCart=&quot;&gt;&lt;img align=&quot;middle&quot; name=&quot;img_cart&quot; src=&quot;../images/cart.gif&quot; /&gt;&lt;/a&gt; &lt;img align=&quot;middle&quot; src=&quot;../images/separator.gif&quot; /&gt;  
+	
+ 
+	
+		&lt;a href=&quot;/actions/Account.action?signoff=&quot;&gt;Sign Out&lt;/a&gt;
+		&lt;img align=&quot;middle&quot; src=&quot;../images/separator.gif&quot; /&gt;
+		&lt;a href=&quot;/actions/Account.action?editAccountForm=&quot;&gt;My Account&lt;/a&gt;
+	
+ &lt;img align=&quot;middle&quot; src=&quot;../images/separator.gif&quot; /&gt; &lt;a
+	href=&quot;../help.html&quot;&gt;?&lt;/a&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Search&quot;&gt;
+&lt;div id=&quot;SearchContent&quot;&gt;&lt;form method=&quot;post&quot; action=&quot;/actions/Catalog.action&quot;&gt;
+	&lt;input size=&quot;14&quot; name=&quot;keyword&quot; type=&quot;text&quot; /&gt;
+	&lt;input name=&quot;searchProducts&quot; type=&quot;submit&quot; value=&quot;Search&quot; /&gt;
+&lt;div style=&quot;display: none;&quot;&gt;&lt;input type=&quot;hidden&quot; name=&quot;_sourcePage&quot; value=&quot;okNnPUixw76c6TaQD_gn3rD7YrSwwL_crui_snmv5PA_gAt9DSD2eE_GvJJDw-1tbIWxPW6KTdFQ6RbzyUtD5zIwE8HhpXZnGagzHDcsMfA=&quot; /&gt;&lt;input type=&quot;hidden&quot; name=&quot;__fp&quot; value=&quot;v0N6r_rI5PcMktaoK1oVg0wv3tpa1LF5AHCgODHlQETf-xdcTxcO3dsBuUY3f4EJ&quot; /&gt;&lt;/div&gt;&lt;/form&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;QuickLinks&quot;&gt;&lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=FISH&quot;&gt;&lt;img src=&quot;../images/sm_fish.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=DOGS&quot;&gt;&lt;img src=&quot;../images/sm_dogs.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=REPTILES&quot;&gt;&lt;img src=&quot;../images/sm_reptiles.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=CATS&quot;&gt;&lt;img src=&quot;../images/sm_cats.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=BIRDS&quot;&gt;&lt;img src=&quot;../images/sm_birds.gif&quot; /&gt;&lt;/a&gt;&lt;/div&gt;
+
+&lt;/div&gt;
+
+&lt;div id=&quot;Content&quot;&gt;
+
+
+&lt;div id=&quot;BackLink&quot;&gt;&lt;a href=&quot;/actions/Catalog.action&quot;&gt;Return to Main Menu&lt;/a&gt;&lt;/div&gt;
+
+&lt;div id=&quot;Catalog&quot;&gt;Please confirm the information below and then
+press continue...
+
+&lt;table&gt;
+	&lt;tr&gt;
+		&lt;th align=&quot;center&quot; colspan=&quot;2&quot;&gt;&lt;font size=&quot;4&quot;&gt;&lt;b&gt;Order&lt;/b&gt;&lt;/font&gt;
+		&lt;br /&gt;
+		&lt;font size=&quot;3&quot;&gt;&lt;b&gt; 2026/07/22 11:09:56&lt;/b&gt;&lt;/font&gt;
+		&lt;/th&gt;
+	&lt;/tr&gt;
+
+	&lt;tr&gt;
+		&lt;th colspan=&quot;2&quot;&gt;Billing Address&lt;/th&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;First name:&lt;/td&gt;
+		&lt;td&gt;Sho&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;Last name:&lt;/td&gt;
+		&lt;td&gt;S&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;Address 1:&lt;/td&gt;
+		&lt;td&gt;ABC&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;Address 2:&lt;/td&gt;
+		&lt;td&gt;&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;City:&lt;/td&gt;
+		&lt;td&gt;Trichy&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;State:&lt;/td&gt;
+		&lt;td&gt;TN&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;Zip:&lt;/td&gt;
+		&lt;td&gt;635421&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;Country:&lt;/td&gt;
+		&lt;td&gt;India&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;th colspan=&quot;2&quot;&gt;Shipping Address&lt;/th&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;First name:&lt;/td&gt;
+		&lt;td&gt;Sho&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;Last name:&lt;/td&gt;
+		&lt;td&gt;S&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;Address 1:&lt;/td&gt;
+		&lt;td&gt;ABC&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;Address 2:&lt;/td&gt;
+		&lt;td&gt;&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;City:&lt;/td&gt;
+		&lt;td&gt;Trichy&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;State:&lt;/td&gt;
+		&lt;td&gt;TN&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;Zip:&lt;/td&gt;
+		&lt;td&gt;635421&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;Country:&lt;/td&gt;
+		&lt;td&gt;India&lt;/td&gt;
+	&lt;/tr&gt;
+
+&lt;/table&gt;
+
+&lt;a href=&quot;/actions/Order.action?newOrder=&amp;amp;confirmed=true&quot; class=&quot;Button&quot;&gt;Confirm&lt;/a&gt;&lt;/div&gt;
+
+
+&lt;/div&gt;
+
+&lt;div id=&quot;CTA&quot;&gt;
+Elevate you load-testing with &lt;a href=&quot;https://octoperf.com&quot;&gt;OctoPerf&lt;/a&gt;!
+&lt;/div&gt;
+
+&lt;div id=&quot;Footer&quot;&gt;
+
+&lt;div id=&quot;PoweredBy&quot;&gt;
+&amp;nbsp;&amp;nbsp;Hosted by &lt;a href=&quot;https://octoperf.com&quot; target=&quot;_blank&quot;&gt;https://octoperf.com&lt;/a&gt;&amp;nbsp;|&amp;nbsp;Powered by &lt;a href=&quot;https://mybatis.org/&quot; target=&quot;_blank&quot;&gt;www.mybatis.org&lt;/a&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Banner&quot;&gt;
+	
+		
+	
+&lt;/div&gt;
+
+&lt;/div&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+
+
+
+
+
+
+</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String">JSESSIONID=260767D4434A899BC772B41B8CAC9236</cookies>
+  <method class="java.lang.String">POST</method>
+  <queryString class="java.lang.String">order.cardType=Visa&amp;order.creditCard=999+9999+9999+9999&amp;order.expiryDate=12%2F03&amp;order.billToFirstName=Sho&amp;order.billToLastName=S&amp;order.billAddress1=ABC&amp;order.billAddress2=&amp;order.billCity=Trichy&amp;order.billState=TN&amp;order.billZip=635421&amp;order.billCountry=India&amp;newOrder=Continue&amp;_sourcePage=zcNM_zGr356U5VMH6KeZk_K_jj-dLcvloBSDECBmnYTCvRrjRiwwHdswEJCk7Nqh_FQ7g1e_Os3dM6wJSdYHhqop0Oz3Cy18UsDWyiGiw9g%3D&amp;__fp=O_EIQQgSnsCFdYkudsRR3CJdOVdNjfLxTTqrvzM0xYYv279vi5R8uIV8MTq0XmllOdoJyOmUi8bpQUgbT0t0GsGJp9t-M4yWiqJUL3qmzL8nsbAW6Txxuw%3D%3D</queryString>
+  <java.net.URL>https://petstore.octoperf.com/actions/Order.action</java.net.URL>
+</httpSample>
+<httpSample t="1763" it="0" lt="1761" ct="1343" ts="1784781651768" s="true" lb="/actions/Order.action-42" rc="200" rm="" tn="" dt="text" de="UTF-8" by="5338" sby="831" sc="1" ec="0" ng="0" na="0" hn="DESKTOP-FUGQNF4">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 
+Date: Wed, 22 Jul 2026 11:10:16 GMT
+Content-Type: text/html;charset=UTF-8
+Content-Length: 5106
+Connection: close
+Content-Language: en-US
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: navigate
+Referer: https://petstore.octoperf.com/actions/Order.action
+Sec-Fetch-Site: same-origin
+Accept-Language: en-US,en;q=0.9
+Sec-Fetch-User: ?1
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-ch-ua: &quot;Not;A=Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;150&quot;, &quot;Google Chrome&quot;;v=&quot;150&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: petstore.octoperf.com
+Upgrade-Insecure-Requests: 1
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Fetch-Dest: document
+</requestHeader>
+  <responseData class="java.lang.String">
+
+
+
+
+
+
+&lt;!DOCTYPE html PUBLIC &quot;-//W3C//DTD XHTML 1.0 Transitional//EN&quot;
+&quot;http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd&quot;&gt;
+
+&lt;html xmlns=&quot;http://www.w3.org/1999/xhtml&quot;&gt;
+
+&lt;head&gt;
+&lt;link rel=&quot;StyleSheet&quot; href=&quot;../css/jpetstore.css&quot; type=&quot;text/css&quot;
+	media=&quot;screen&quot; /&gt;
+
+&lt;meta name=&quot;generator&quot;
+	content=&quot;HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org&quot; /&gt;
+&lt;title&gt;JPetStore Demo&lt;/title&gt;
+&lt;meta content=&quot;text/html; charset=windows-1252&quot;
+	http-equiv=&quot;Content-Type&quot; /&gt;
+&lt;meta http-equiv=&quot;Cache-Control&quot; content=&quot;max-age=0&quot; /&gt;
+&lt;meta http-equiv=&quot;Cache-Control&quot; content=&quot;no-cache&quot; /&gt;
+&lt;meta http-equiv=&quot;expires&quot; content=&quot;0&quot; /&gt;
+&lt;meta http-equiv=&quot;Expires&quot; content=&quot;Tue, 01 Jan 1980 1:00:00 GMT&quot; /&gt;
+&lt;meta http-equiv=&quot;Pragma&quot; content=&quot;no-cache&quot; /&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+&lt;div id=&quot;Header&quot;&gt;
+
+&lt;div id=&quot;Logo&quot;&gt;
+&lt;div id=&quot;LogoContent&quot;&gt;
+&amp;nbsp;
+&lt;a href=&quot;/actions/Catalog.action&quot;&gt;&lt;img src=&quot;../images/logo-topbar.svg&quot; /&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Menu&quot;&gt;
+&lt;div id=&quot;MenuContent&quot;&gt;&lt;a href=&quot;/actions/Cart.action?viewCart=&quot;&gt;&lt;img align=&quot;middle&quot; name=&quot;img_cart&quot; src=&quot;../images/cart.gif&quot; /&gt;&lt;/a&gt; &lt;img align=&quot;middle&quot; src=&quot;../images/separator.gif&quot; /&gt;  
+	
+ 
+	
+		&lt;a href=&quot;/actions/Account.action?signoff=&quot;&gt;Sign Out&lt;/a&gt;
+		&lt;img align=&quot;middle&quot; src=&quot;../images/separator.gif&quot; /&gt;
+		&lt;a href=&quot;/actions/Account.action?editAccountForm=&quot;&gt;My Account&lt;/a&gt;
+	
+ &lt;img align=&quot;middle&quot; src=&quot;../images/separator.gif&quot; /&gt; &lt;a
+	href=&quot;../help.html&quot;&gt;?&lt;/a&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Search&quot;&gt;
+&lt;div id=&quot;SearchContent&quot;&gt;&lt;form method=&quot;post&quot; action=&quot;/actions/Catalog.action&quot;&gt;
+	&lt;input size=&quot;14&quot; name=&quot;keyword&quot; type=&quot;text&quot; /&gt;
+	&lt;input name=&quot;searchProducts&quot; type=&quot;submit&quot; value=&quot;Search&quot; /&gt;
+&lt;div style=&quot;display: none;&quot;&gt;&lt;input type=&quot;hidden&quot; name=&quot;_sourcePage&quot; value=&quot;wxK87aSrE-sKT6H7yXXTKkzHcKoPr2D66ZDfGyKblGmXKc7rcR8zx1aUSUY0cqzrx28teiORryc2Wz9iQbR1RxqIedu4vTAiCzQ87dc1wlA=&quot; /&gt;&lt;input type=&quot;hidden&quot; name=&quot;__fp&quot; value=&quot;5WENWPmGhHD8gkvi5tiuvJJ8p4FvnTFhJac3yePY4XyjSqmHNPbWZJSYli9PV8VG&quot; /&gt;&lt;/div&gt;&lt;/form&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;QuickLinks&quot;&gt;&lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=FISH&quot;&gt;&lt;img src=&quot;../images/sm_fish.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=DOGS&quot;&gt;&lt;img src=&quot;../images/sm_dogs.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=REPTILES&quot;&gt;&lt;img src=&quot;../images/sm_reptiles.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=CATS&quot;&gt;&lt;img src=&quot;../images/sm_cats.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=BIRDS&quot;&gt;&lt;img src=&quot;../images/sm_birds.gif&quot; /&gt;&lt;/a&gt;&lt;/div&gt;
+
+&lt;/div&gt;
+
+&lt;div id=&quot;Content&quot;&gt;&lt;ul class=&quot;messages&quot;&gt;&lt;li&gt;Thank you, your order has been submitted.&lt;/li&gt;&lt;/ul&gt;
+
+
+&lt;div id=&quot;BackLink&quot;&gt;&lt;a href=&quot;/actions/Catalog.action&quot;&gt;Return to Main Menu&lt;/a&gt;&lt;/div&gt;
+
+&lt;div id=&quot;Catalog&quot;&gt;
+
+&lt;table&gt;
+	&lt;tr&gt;
+		&lt;th align=&quot;center&quot; colspan=&quot;2&quot;&gt;Order #30266
+		2026/07/22 11:09:56&lt;/th&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;th colspan=&quot;2&quot;&gt;Payment Details&lt;/th&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;Card Type:&lt;/td&gt;
+		&lt;td&gt;Visa&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;Card Number:&lt;/td&gt;
+		&lt;td&gt;999 9999 9999 9999 * Fake
+		number!&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;Expiry Date (MM/YYYY):&lt;/td&gt;
+		&lt;td&gt;12/03&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;th colspan=&quot;2&quot;&gt;Billing Address&lt;/th&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;First name:&lt;/td&gt;
+		&lt;td&gt;Sho&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;Last name:&lt;/td&gt;
+		&lt;td&gt;S&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;Address 1:&lt;/td&gt;
+		&lt;td&gt;ABC&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;Address 2:&lt;/td&gt;
+		&lt;td&gt;&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;City:&lt;/td&gt;
+		&lt;td&gt;Trichy&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;State:&lt;/td&gt;
+		&lt;td&gt;TN&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;Zip:&lt;/td&gt;
+		&lt;td&gt;635421&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;Country:&lt;/td&gt;
+		&lt;td&gt;India&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;th colspan=&quot;2&quot;&gt;Shipping Address&lt;/th&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;First name:&lt;/td&gt;
+		&lt;td&gt;Sho&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;Last name:&lt;/td&gt;
+		&lt;td&gt;S&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;Address 1:&lt;/td&gt;
+		&lt;td&gt;ABC&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;Address 2:&lt;/td&gt;
+		&lt;td&gt;&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;City:&lt;/td&gt;
+		&lt;td&gt;Trichy&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;State:&lt;/td&gt;
+		&lt;td&gt;TN&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;Zip:&lt;/td&gt;
+		&lt;td&gt;635421&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;Country:&lt;/td&gt;
+		&lt;td&gt;India&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td&gt;Courier:&lt;/td&gt;
+		&lt;td&gt;UPS&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td colspan=&quot;2&quot;&gt;Status: P&lt;/td&gt;
+	&lt;/tr&gt;
+	&lt;tr&gt;
+		&lt;td colspan=&quot;2&quot;&gt;
+		&lt;table&gt;
+			&lt;tr&gt;
+				&lt;th&gt;Item ID&lt;/th&gt;
+				&lt;th&gt;Description&lt;/th&gt;
+				&lt;th&gt;Quantity&lt;/th&gt;
+				&lt;th&gt;Price&lt;/th&gt;
+				&lt;th&gt;Total Cost&lt;/th&gt;
+			&lt;/tr&gt;
+			
+				&lt;tr&gt;
+					&lt;td&gt;&lt;a href=&quot;/actions/Catalog.action?viewItem=&amp;amp;itemId=EST-1&quot;&gt;EST-1&lt;/a&gt;&lt;/td&gt;
+					&lt;td&gt;
+						Large
+						
+						
+						
+						
+						Angelfish
+					 &lt;/td&gt;
+
+					&lt;td&gt;1&lt;/td&gt;
+					&lt;td&gt;$16.50&lt;/td&gt;
+					&lt;td&gt;$16.50&lt;/td&gt;
+				&lt;/tr&gt;
+			
+			&lt;tr&gt;
+				&lt;th colspan=&quot;5&quot;&gt;Total: $16.50&lt;/th&gt;
+			&lt;/tr&gt;
+		&lt;/table&gt;
+		&lt;/td&gt;
+	&lt;/tr&gt;
+
+&lt;/table&gt;
+
+&lt;/div&gt;
+
+
+&lt;/div&gt;
+
+&lt;div id=&quot;CTA&quot;&gt;
+Elevate you load-testing with &lt;a href=&quot;https://octoperf.com&quot;&gt;OctoPerf&lt;/a&gt;!
+&lt;/div&gt;
+
+&lt;div id=&quot;Footer&quot;&gt;
+
+&lt;div id=&quot;PoweredBy&quot;&gt;
+&amp;nbsp;&amp;nbsp;Hosted by &lt;a href=&quot;https://octoperf.com&quot; target=&quot;_blank&quot;&gt;https://octoperf.com&lt;/a&gt;&amp;nbsp;|&amp;nbsp;Powered by &lt;a href=&quot;https://mybatis.org/&quot; target=&quot;_blank&quot;&gt;www.mybatis.org&lt;/a&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Banner&quot;&gt;
+	
+		
+	
+&lt;/div&gt;
+
+&lt;/div&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+
+</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String">JSESSIONID=260767D4434A899BC772B41B8CAC9236</cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://petstore.octoperf.com/actions/Order.action?newOrder=&amp;confirmed=true</java.net.URL>
+</httpSample>
+<httpSample t="1424" it="0" lt="1424" ct="1114" ts="1784781664798" s="true" lb="/actions/Account.action-43" rc="302" rm="" tn="" dt="" de="" by="225" sby="842" sc="1" ec="0" ng="0" na="0" hn="DESKTOP-FUGQNF4">
+  <responseHeader class="java.lang.String">HTTP/1.1 302 
+Date: Wed, 22 Jul 2026 11:10:29 GMT
+Content-Length: 0
+Connection: close
+Location: /actions/Catalog.action
+Content-Language: en-US
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: navigate
+Referer: https://petstore.octoperf.com/actions/Order.action?newOrder=&amp;confirmed=true
+Sec-Fetch-Site: same-origin
+Accept-Language: en-US,en;q=0.9
+Sec-Fetch-User: ?1
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-ch-ua: &quot;Not;A=Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;150&quot;, &quot;Google Chrome&quot;;v=&quot;150&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: petstore.octoperf.com
+Upgrade-Insecure-Requests: 1
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Fetch-Dest: document
+</requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String">JSESSIONID=260767D4434A899BC772B41B8CAC9236</cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <redirectLocation class="java.lang.String">/actions/Catalog.action</redirectLocation>
+  <java.net.URL>https://petstore.octoperf.com/actions/Account.action?signoff=</java.net.URL>
+</httpSample>
+<httpSample t="1811" it="0" lt="1810" ct="1407" ts="1784781666252" s="true" lb="/actions/Catalog.action-44" rc="200" rm="" tn="" dt="text" de="UTF-8" by="5043" sby="833" sc="1" ec="0" ng="0" na="0" hn="DESKTOP-FUGQNF4">
+  <responseHeader class="java.lang.String">HTTP/1.1 200 
+Date: Wed, 22 Jul 2026 11:10:31 GMT
+Content-Type: text/html;charset=UTF-8
+Content-Length: 4736
+Connection: close
+Set-Cookie: JSESSIONID=B9078413FD1E0250C20330AF6EAC431A; Path=/; HttpOnly
+Content-Language: en-US
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: navigate
+Referer: https://petstore.octoperf.com/actions/Order.action?newOrder=&amp;confirmed=true
+Sec-Fetch-Site: same-origin
+Accept-Language: en-US,en;q=0.9
+Sec-Fetch-User: ?1
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+sec-ch-ua: &quot;Not;A=Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;150&quot;, &quot;Google Chrome&quot;;v=&quot;150&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: petstore.octoperf.com
+Upgrade-Insecure-Requests: 1
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+Sec-Fetch-Dest: document
+</requestHeader>
+  <responseData class="java.lang.String">
+
+
+
+
+
+
+&lt;!DOCTYPE html PUBLIC &quot;-//W3C//DTD XHTML 1.0 Transitional//EN&quot;
+&quot;http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd&quot;&gt;
+
+&lt;html xmlns=&quot;http://www.w3.org/1999/xhtml&quot;&gt;
+
+&lt;head&gt;
+&lt;link rel=&quot;StyleSheet&quot; href=&quot;../css/jpetstore.css&quot; type=&quot;text/css&quot;
+	media=&quot;screen&quot; /&gt;
+
+&lt;meta name=&quot;generator&quot;
+	content=&quot;HTML Tidy for Linux/x86 (vers 1st November 2002), see www.w3.org&quot; /&gt;
+&lt;title&gt;JPetStore Demo&lt;/title&gt;
+&lt;meta content=&quot;text/html; charset=windows-1252&quot;
+	http-equiv=&quot;Content-Type&quot; /&gt;
+&lt;meta http-equiv=&quot;Cache-Control&quot; content=&quot;max-age=0&quot; /&gt;
+&lt;meta http-equiv=&quot;Cache-Control&quot; content=&quot;no-cache&quot; /&gt;
+&lt;meta http-equiv=&quot;expires&quot; content=&quot;0&quot; /&gt;
+&lt;meta http-equiv=&quot;Expires&quot; content=&quot;Tue, 01 Jan 1980 1:00:00 GMT&quot; /&gt;
+&lt;meta http-equiv=&quot;Pragma&quot; content=&quot;no-cache&quot; /&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+&lt;div id=&quot;Header&quot;&gt;
+
+&lt;div id=&quot;Logo&quot;&gt;
+&lt;div id=&quot;LogoContent&quot;&gt;
+&amp;nbsp;
+&lt;a href=&quot;/actions/Catalog.action&quot;&gt;&lt;img src=&quot;../images/logo-topbar.svg&quot; /&gt;&lt;/a&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Menu&quot;&gt;
+&lt;div id=&quot;MenuContent&quot;&gt;&lt;a href=&quot;/actions/Cart.action?viewCart=&quot;&gt;&lt;img align=&quot;middle&quot; name=&quot;img_cart&quot; src=&quot;../images/cart.gif&quot; /&gt;&lt;/a&gt; &lt;img align=&quot;middle&quot; src=&quot;../images/separator.gif&quot; /&gt; 
+	&lt;a href=&quot;/actions/Account.action?signonForm=&quot;&gt;Sign In&lt;/a&gt;
+   &lt;img align=&quot;middle&quot; src=&quot;../images/separator.gif&quot; /&gt; &lt;a
+	href=&quot;../help.html&quot;&gt;?&lt;/a&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Search&quot;&gt;
+&lt;div id=&quot;SearchContent&quot;&gt;&lt;form method=&quot;post&quot; action=&quot;/actions/Catalog.action&quot;&gt;
+	&lt;input size=&quot;14&quot; name=&quot;keyword&quot; type=&quot;text&quot; /&gt;
+	&lt;input name=&quot;searchProducts&quot; type=&quot;submit&quot; value=&quot;Search&quot; /&gt;
+&lt;div style=&quot;display: none;&quot;&gt;&lt;input type=&quot;hidden&quot; name=&quot;_sourcePage&quot; value=&quot;VSpbTFtM8PpWDicksgRQhhAqT0JxegpzJCk2umH6GvHVyD87D1RHxKwSvqoEHK6VHEbzLVO8uXa6eYKbQPejt5xcGnssHMCt&quot; /&gt;&lt;input type=&quot;hidden&quot; name=&quot;__fp&quot; value=&quot;DNfCi0cpIy7_fvh_eikGHM6BoryThLJEWRxDMxhYLQmBwkhLi0OHd6bpqxkPzjrL&quot; /&gt;&lt;/div&gt;&lt;/form&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;QuickLinks&quot;&gt;&lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=FISH&quot;&gt;&lt;img src=&quot;../images/sm_fish.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=DOGS&quot;&gt;&lt;img src=&quot;../images/sm_dogs.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=REPTILES&quot;&gt;&lt;img src=&quot;../images/sm_reptiles.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=CATS&quot;&gt;&lt;img src=&quot;../images/sm_cats.gif&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;../images/separator.gif&quot; /&gt; &lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=BIRDS&quot;&gt;&lt;img src=&quot;../images/sm_birds.gif&quot; /&gt;&lt;/a&gt;&lt;/div&gt;
+
+&lt;/div&gt;
+
+&lt;div id=&quot;Content&quot;&gt;
+
+
+&lt;div id=&quot;Welcome&quot;&gt;
+&lt;div id=&quot;WelcomeContent&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Main&quot;&gt;
+&lt;div id=&quot;Sidebar&quot;&gt;
+&lt;div id=&quot;SidebarContent&quot;&gt;&lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=FISH&quot;&gt;&lt;img src=&quot;../images/fish_icon.gif&quot; /&gt;&lt;/a&gt; &lt;br /&gt;
+Saltwater, Freshwater &lt;br /&gt;
+&lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=DOGS&quot;&gt;&lt;img src=&quot;../images/dogs_icon.gif&quot; /&gt;&lt;/a&gt; &lt;br /&gt;
+Various Breeds &lt;br /&gt;
+&lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=CATS&quot;&gt;&lt;img src=&quot;../images/cats_icon.gif&quot; /&gt;&lt;/a&gt; &lt;br /&gt;
+Various Breeds, Exotic Varieties &lt;br /&gt;
+&lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=REPTILES&quot;&gt;&lt;img src=&quot;../images/reptiles_icon.gif&quot; /&gt;&lt;/a&gt; &lt;br /&gt;
+Lizards, Turtles, Snakes &lt;br /&gt;
+&lt;a href=&quot;/actions/Catalog.action?viewCategory=&amp;amp;categoryId=BIRDS&quot;&gt;&lt;img src=&quot;../images/birds_icon.gif&quot; /&gt;&lt;/a&gt; &lt;br /&gt;
+Exotic Varieties&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;MainImage&quot;&gt;
+&lt;div id=&quot;MainImageContent&quot;&gt;
+  &lt;map name=&quot;estoremap&quot;&gt;
+	&lt;area alt=&quot;Birds&quot; coords=&quot;72,2,280,250&quot;
+		href=&quot;Catalog.action?viewCategory=&amp;categoryId=BIRDS&quot; shape=&quot;RECT&quot; /&gt;
+	&lt;area alt=&quot;Fish&quot; coords=&quot;2,180,72,250&quot;
+		href=&quot;Catalog.action?viewCategory=&amp;categoryId=FISH&quot; shape=&quot;RECT&quot; /&gt;
+	&lt;area alt=&quot;Dogs&quot; coords=&quot;60,250,130,320&quot;
+		href=&quot;Catalog.action?viewCategory=&amp;categoryId=DOGS&quot; shape=&quot;RECT&quot; /&gt;
+	&lt;area alt=&quot;Reptiles&quot; coords=&quot;140,270,210,340&quot;
+		href=&quot;Catalog.action?viewCategory=&amp;categoryId=REPTILES&quot; shape=&quot;RECT&quot; /&gt;
+	&lt;area alt=&quot;Cats&quot; coords=&quot;225,240,295,310&quot;
+		href=&quot;Catalog.action?viewCategory=&amp;categoryId=CATS&quot; shape=&quot;RECT&quot; /&gt;
+	&lt;area alt=&quot;Birds&quot; coords=&quot;280,180,350,250&quot;
+		href=&quot;Catalog.action?viewCategory=&amp;categoryId=BIRDS&quot; shape=&quot;RECT&quot; /&gt;
+  &lt;/map&gt;
+  &lt;img height=&quot;355&quot; src=&quot;../images/splash.gif&quot; align=&quot;middle&quot;
+	usemap=&quot;#estoremap&quot; width=&quot;350&quot; /&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Separator&quot;&gt;&amp;nbsp;&lt;/div&gt;
+&lt;/div&gt;
+
+
+&lt;/div&gt;
+
+&lt;div id=&quot;CTA&quot;&gt;
+Elevate you load-testing with &lt;a href=&quot;https://octoperf.com&quot;&gt;OctoPerf&lt;/a&gt;!
+&lt;/div&gt;
+
+&lt;div id=&quot;Footer&quot;&gt;
+
+&lt;div id=&quot;PoweredBy&quot;&gt;
+&amp;nbsp;&amp;nbsp;Hosted by &lt;a href=&quot;https://octoperf.com&quot; target=&quot;_blank&quot;&gt;https://octoperf.com&lt;/a&gt;&amp;nbsp;|&amp;nbsp;Powered by &lt;a href=&quot;https://mybatis.org/&quot; target=&quot;_blank&quot;&gt;www.mybatis.org&lt;/a&gt;
+&lt;/div&gt;
+
+&lt;div id=&quot;Banner&quot;&gt;&lt;/div&gt;
+
+&lt;/div&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+
+
+</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String">JSESSIONID=260767D4434A899BC772B41B8CAC9236</cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://petstore.octoperf.com/actions/Catalog.action</java.net.URL>
+</httpSample>
+
+</testResults>
